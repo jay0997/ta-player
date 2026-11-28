@@ -91,7 +91,7 @@
     var q = new URLSearchParams(location.search), at = parseFloat(q.get('t'));
     if (!this.compact && (q.get('watch') || this.hero) && (d.video || d.youtube)) this.switchTo('watch');
     if (!isNaN(at) && at > 0 && at < d.duration) this.landing(at);
-    var loop = function () { self.frame(); self.raf = requestAnimationFrame(loop); };
+    var loop = function () { try { self.frame(); } catch (e) { if (!self.ferr) { self.ferr = 1; console.warn('[ta-player]', e); } } self.raf = requestAnimationFrame(loop); };
     this.raf = requestAnimationFrame(loop);
     var ro = new ResizeObserver(function () { self.layout(); }); ro.observe(this.root);
     this.layout();
