@@ -874,7 +874,8 @@
     injectCSS();
     // home-page slot: Podpage's editor keeps only id/class on divs, so <div class="ta-home-hero"></div> = newest episode, hero mode
     Array.prototype.forEach.call(document.querySelectorAll('.ta-home-hero:not([data-ta-player])'), function (e) { e.setAttribute('data-ta-player', 'latest'); e.setAttribute('data-ta-mode', 'hero'); });
-    try { podpageLite(); } catch (e) {}
+    // archive lite players only where the site-wide loader asks for them (window.TA_LITE = true)
+    if (window.TA_LITE || /[?&]talite=1/.test(location.search)) { try { podpageLite(); } catch (e) {} }
     var els = document.querySelectorAll('[data-ta-player]');
     if (!els.length && SCRIPT && SCRIPT.dataset.episode) { var e = document.createElement('div'); e.setAttribute('data-ta-player', SCRIPT.dataset.episode); SCRIPT.parentNode.insertBefore(e, SCRIPT); els = [e]; }
     Array.prototype.forEach.call(els, function (el) { if (!el._ta) { var sl = el.getAttribute('data-ta-player'); if (sl === 'latest') { el._ta = 1; fetch(BASE + 'latest.json', { cache: 'no-cache' }).then(function (x) { return x.json(); }).then(function (L) { if (L.page && !el.getAttribute('data-ta-page')) el.setAttribute('data-ta-page', L.page); el._ta = new Player(el, L.ep); }); } else el._ta = new Player(el, sl); } try { podpageDrawer(el); podpageSidebar(el); } catch (e) {} });
