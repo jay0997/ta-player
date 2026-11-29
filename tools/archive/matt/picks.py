@@ -158,4 +158,6 @@ PH = [
 (4191,"I can't thank you enough for being on the show"),(4200,"the opportunity to be a lighthouse in our life"),(4210,"what we were supposed to be"),
 (4214,"you are doing that, sir"),(4216,"I genuinely appreciate you"),(4216,"You're welcome back anytime"),(4219,"where in the the world is Carmen San Diego?"),
 (4223,"I'm gonna put a Matt Dawson, get a little pin"),(4227,"dude, you're an amazing man"),(4230,"I appreciate you"),(4233,"be cool and keep learning"),
+
+(45,"a fucking lifetime of misspelled documents"),(562,"at a extremely dark place in my life"),(570,"I'd battled just kind of personal demons and a darkness"),(575,"how big my bank account was"),(581,"I wouldn't share it with anybody"),(587,"I'd had enough"),(587,"go all into life or go all out of life"),(926,"Buddha is not a God"),(1104,"choosing to feel pain, depression, anxiety"),(2356,"four or five folds"),(2815,"it's fucking full of shit"),(2907,"a fucking Fortune 500 company"),(3249,"a pretty seedy area"),(3258,"somebody asleep there on the sidewalk in a box"),(3263,"Razor effing sand razor thin"),(3275,"there's nothing separate me from that dude"),(3418,"I've never left the gym mad that I worked out"),(3734,"we all matter"),(3759,"it is a cancer"),(4039,"floating in a river unless they're dead"),
 ]
