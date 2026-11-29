@@ -161,4 +161,6 @@ PH = [
 (4211,"Fans are the ones you want"),(4214,"I liked it"),(4231,"so off the hinges"),(4238,"I'm a fan of the comedy music"),(4241,"So you did a great job"),
 (4243,"you're welcome back anytime"),(4247,"be cool and keep learning"),(4250,"Just one second"),(4251,"Brush your teeth"),(4252,"brush your teeth or Muhammad Ali will kick your ass"),
 (4255,"That's right"),
+
+(49,"having an anxiety attack"),(313,"when those two guys were reading Oprah"),(1629,"post Letterman"),(1680,"hand me a hundred dollars"),(2634,"fair use and satire law"),(2685,"Like we lost our TikTok"),(2685,"conversations about mental health"),(2698,"They permanently banned us"),(2715,"an AI response that says, yeah, too bad"),(3009,"parents on drugs"),(3009,"Okeechobee, Florida"),(3160,"a transgender woman that was a paramedic, firefighter"),(3231,"I was bullied as transgender as a kid"),(3540,"traumatic at this level"),(3594,"a kid that gets slapped every day"),(3594,"give two shits about slap 52"),
 ]
