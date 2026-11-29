@@ -1,6 +1,6 @@
 // Words-pass queue for tools/words.html (inject into the page). Keeps results in TA.results[id].
 (() => {
-const S = window.TA;
+const S = window.TA; const GAMMA = 1.7;
 S.queue = S.queue || []; S.results = S.results || {}; S.cur = S.cur || 'all done';
 function fft(re, im) {
   const n = re.length;
@@ -28,7 +28,7 @@ S.eq = function (pcm) {
   for (let b = 0; b < B; b++) {
     const col = new Float32Array(F); for (let f = 0; f < F; f++) col[f] = db[f * B + b];
     const srt = Float32Array.from(col).sort(), lo = srt[Math.floor(F * 0.05)], hi = srt[Math.floor(F * 0.99)];
-    for (let f = 0; f < F; f++) out[f * 21 + 1 + b] = Math.max(0, Math.min(255, Math.round(255 * (col[f] - lo) / (hi - lo || 1))));
+    for (let f = 0; f < F; f++) out[f * 21 + 1 + b] = Math.max(0, Math.min(255, Math.round(255 * Math.pow(Math.max(0, Math.min(1, (col[f] - lo) / (hi - lo || 1))), GAMMA))));
   }
   return out;
 };
