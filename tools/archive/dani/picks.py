@@ -118,4 +118,6 @@ PH = [
 (3074,"I'm always happy to share"),(3077,"I genuinely appreciate that"),(3077,"they're going to love this episode"),(3084,"I was so into it"),(3084,"I don't realize my phone was dying"),(3089,"Stuff like that happens all the time"),
 (3093,"time does just completely get away from me"),(3100,"here's your sheet"),(3106,"You need to start telling people that you have time"),(3109,"Yeah"),(3111,"I don't care"),(3113,"you're welcome back anytime"),
 (3113,"I appreciate you"),(3119,"where they can find your album"),(3123,"albums on every streaming service"),(3129,"the vinyl on Bandcamp"),(3140,"Love it"),(3143,"be cool and keep learning"),
+
+(46,"Scream bad things at the beginning of an episode"),
 ]
