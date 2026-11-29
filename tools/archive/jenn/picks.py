@@ -110,4 +110,6 @@ PH = [
 (2800,"you get a bonus"),(2805,"somebody's dog's love"),(2808,"Exactly. It's great. It's so great"),(2811,"It's emotional"),(2811,"It's therapy for me"),(2814,"exercise and therapy"),
 (2814,"I get to meet families"),(2821,"It's been a great business"),(2826,"So thank you, Jay, so much"),(2828,"I'm so grateful"),(2828,"I'm really honored"),(2834,"I saw your post"),
 (2834,"it really struck home"),(2834,"a lot of people could resonate with this"),(2839,"thank you for your strength and vulnerability"),(2842,"you're welcome back anytime"),(2850,"be cool and keep learning"),
+
+(133,"when you watch people consume drugs, alcohol"),(932,"they're going to think it's about my drinking"),(933,"What if they take my drinking away?"),(1268,"whatever illicit drug it takes"),(1614,"10 years before I even got sober"),(1614,"he got sober at 26"),(1695,"the drinking just"),(1825,"I'm going to just drop you off at rehab"),(1937,"I still had the alcohol in the house"),
 ]
