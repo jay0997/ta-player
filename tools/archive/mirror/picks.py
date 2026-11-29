@@ -66,4 +66,6 @@ PH = [
 (2144,"take a deep breath"),(2147,"that 50 -pound cinder block mask"),(2147,"put it on the ground and walk off"),(2155,"that child is exposed again"),(2160,"If one person found solace"),
 (2169,"that's all"),(2180,"just one"),(2183,"it stands the test of time"),(2188,"We don't know when it's going to fall in somebody's ears"),(2192,"they may find it 10 years from now"),
 (2195,"you're making an impact"),(2199,"be cool and keep learning"),
+
+(96,"I'd be having a panic attack"),(482,"She was on Catruda forever for lung cancer"),(640,"the pain and the trauma and the depression"),(1737,"the one in the eight"),
 ]
