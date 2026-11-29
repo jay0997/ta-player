@@ -104,4 +104,6 @@ PH = [
 (2643,"Bootsygreenwood .com"),(2649,"Thank you for not wearing a hat every day"),(2652,"you're welcome"),(2655,"you have a beard"),(2661,"thought I was bald"),(2667,"you're supposed to be bald"),
 (2668,"It is a very popular look"),(2671,"I have no idea"),(2672,"what do you mean?"),(2674,"a flight to Turkey?"),(2683,"What the fuck happened?"),(2687,"you're welcome back anytime"),
 (2691,"I appreciate you"),(2691,"everybody go check it out"),(2694,"Great podcast, great topics"),(2697,"be cool and keep learning"),
+
+(555,"when I got depressed over conspiracy theories in 2012"),
 ]
