@@ -101,4 +101,6 @@ PH = [
 (3088,"our passion or our purpose"),(3095,"be ourselves as hard as we can"),(3095,"affect change for other people"),(3101,"that's what you're doing"),(3103,"I love you for what you're doing"),(3109,"you were there for her the whole time"),
 (3114,"I know I'm not her"),(3116,"something you should know"),(3119,"You are a lighthouse"),(3119,"I appreciate you"),(3123,"please check out the organization"),(3126,"by end of the day"),
 (3132,"Thank you"),(3132,"please reach out to us"),(3139,"Thank you so much, Jay"),(3141,"be cool and keep learning"),
+
+(277,"her father died before she was born"),(341,"She was a prescription drug addict"),(376,"She was offered rehab"),(432,"addicted to prescription painkillers"),(622,"She never went to rehab"),(692,"living with an abusive alcoholic"),(717,"an alcoholic and a stalker"),(819,"a meth head in your deck of cards"),(836,"drug abuse with my mother"),(1279,"she's been diagnosed"),(1725,"between cancer and a sore throat on Google"),(2052,"our mother's drug use"),(2498,"her third round of chemotherapy"),(2602,"My mom has had lung cancer for eight years"),(2612,"Chemo is great these days"),
 ]
