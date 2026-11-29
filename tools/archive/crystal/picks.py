@@ -1,6 +1,6 @@
 PH = [
 (20,"a legit fan of your hairstyle"),(41,"the coolest girls that ever walked"),(49,"that extra boldness to them"),(55,"That is true"),(55,"a little bit of that warrior spirit in me"),
-(61,"I can see it from here"),(63,"the tragedy academy"),(63,"bridge societal divides"),(63,"candor and humor"),(69,"Crystal Cassidy"),(69,"Soul Pod mobile app for spiritual wellness"),
+(61,"I can see it from here"),(63,"Well, welcome to the"),(63,"bridge societal divides"),(63,"candor and humor"),(69,"Crystal Cassidy"),(69,"Soul Pod mobile app for spiritual wellness"),
 (78,"Reiki breath work meditation guide"),(82,"You got quite the resume"),(82,"How are you doing today, Crystal?"),(85,"I'm doing so, so well"),(85,"Happy to be here with you, Jay"),
 (90,"I'm super excited to have you"),(92,"a marriage of two different sides of the coin"),(102,"it's very rare"),(114,"spirituality and science"),
 (114,"two different descriptions for the same existence"),(121,"I totally agree"),(121,"two different languages"),(130,"Absolutely"),(136,"CEO and founder of SoulPod"),
@@ -64,7 +64,7 @@ PH = [
 (1722,"Absolutely everything"),(1725,"It starts with self love"),(1725,"look at yourself in the mirror"),(1725,"I appreciate and I love"),
 (1734,"that is where your work is"),(1754,"opportunities to let more energy flow"),(1760,"That was your corporate side"),(1762,"Opportunities"),(1762,"But you're not wrong"),
 (1770,"clean that particular lens"),(1783,"he always gets me for corporate speak"),(1785,"I say onus a lot"),(1790,"It sneaks in there, you know?"),(1792,"Onus is a good one"),
-(1795,"I love onus"),(1804,"a bridge between the physical"),(1812,"little mini brains"),(1822,"the gates are opening"),(1822,"more energy, more power, more consciousness"),
+(1795,"I love onus"),(1804,"this bridge between the physical"),(1812,"little mini brains"),(1822,"the gates are opening"),(1822,"more energy, more power, more consciousness"),
 (1834,"Once it starts, it's never stopping"),(1837,"it's always there at your disposal"),(1842,"that is for you out there to figure out"),
 (1852,"go out there, have your experience"),(1860,"the faucet open"),(1869,"drinking from the side of a fire hydrant"),(1871,"Let me tell you"),
 (1873,"your outer world will shift for sure"),(1887,"each person has a very unique experience"),(1901,"the curiosity in the spiritual scientist concept"),
