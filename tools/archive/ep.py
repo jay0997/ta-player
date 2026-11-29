@@ -62,6 +62,10 @@ if cmd == 'build':
         for a, b in STAR: up = re.sub(a, b, up)
         phr.append([round(T[hit], 2), spk[hit], up, max(toks, key=len)])
     phr.sort(key=lambda p: p[0])
+    GAP = float(M.get('minGap', 5.0)); kept = []
+    for p in phr:
+        if not kept or p[0] - kept[-1][0] >= GAP: kept.append(p)
+    phr = kept
     dt, du, s, w = [], [], [], []; last = 0
     for i, x in enumerate(W):
         dt.append(x[0] - last); last = x[0]; du.append(max(8, min(300, x[1] - x[0]))); s.append(spk[i]); w.append(x[2])
