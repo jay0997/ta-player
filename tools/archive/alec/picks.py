@@ -161,4 +161,6 @@ PH = [
 (3906,"I love that model"),(3906,"I have detention episodes"),(3910,"We act like fools"),(3912,"You got to have some of that"),(3913,"It keeps it fun, man"),(3915,"one more minute podcast"),
 (3915,"both on IG and TikTok"),(3923,"I'm a baby show"),(3925,"It's still growing"),(3925,"getting into episode 20"),(3928,"getting better at social media"),(3934,"is worth a lot"),
 (3937,"There we go. I love it"),(3939,"I thank everybody for listening as always"),(3943,"being a lighthouse for others to find their way"),(3947,"we give license to others to be themselves"),(3951,"be cool and keep learning"),
+
+(963,"a fucking trapezoid"),(1001,"hand of God"),(1916,"that interview that Trump had on the Joe Rogan podcast"),(2265,"sounds like you're in a porta potty"),(3296,"prison detail"),
 ]
