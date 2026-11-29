@@ -109,4 +109,6 @@ PH = [
 (3140,"I absolutely love that"),(3140,"life is a choose your own adventure"),(3140,"it's always time"),(3147,"Always time"),(3147,"You could be anything you want"),(3149,"jump the fence, get on the stage"),
 (3157,"guitar"),(3157,"what people might think of you"),(3165,"Sure, sure, sure, sure"),(3166,"Everybody's moment is right there"),(3166,"It just has its own identity"),(3171,"I'm glad you found your purpose"),
 (3173,"the other side of the fence"),(3181,"where potential can take you"),(3181,"read the book, get in the groups"),(3187,"all of the links from the episode"),(3192,"be cool and keep learning"),
+
+(722,"get people to stop using cocaine"),(935,"smoking weed and drinking every single day"),(1097,"You don't meet the cocaine manufacturers"),(1207,"fucking smart enough to not be an idiot"),(1211,"I was high on meth"),(1225,"an eight ball of meth a day"),(1230,"three to $400 worth of drugs per day"),(1246,"It's got some heinous shit"),(1467,"at least a decade in prison"),(1591,"until after my arrest"),(1604,"how much of an asshole he was"),(1789,"his front tooth's fucking snapped in half"),(1810,"my mind wanted him to be dumb, poor"),(2512,"people who got out of prison and jail"),
 ]
