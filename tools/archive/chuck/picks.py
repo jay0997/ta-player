@@ -144,4 +144,6 @@ PH = [
 (3677,"we need more people like yourself"),(3686,"You're going to get your own hype man"),(3688,"getting a hype man in life is something that is rare"),
 (3693,"you get a great pairing"),(3696,"a foundation that works"),(3700,"continue being a lighthouse"),(3710,"So thank you again, Chuck"),(3712,"You're very welcome"),
 (3713,"be cool and keep learning"),
+
+(838,"Oh my god, my whole life"),(862,"something that absorbed part of me"),
 ]
