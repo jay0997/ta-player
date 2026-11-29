@@ -131,4 +131,6 @@ PH = [
 (3705,"It's a lot of work"),(3708,"my room is just over there"),(3713,"the way that you carry emotion"),(3722,"That's pretty dope"),(3723,"a lot pickier"),
 (3735,"somebody else is doing your makeup"),(3741,"You just sit there"),(3741,"No work"),(3743,"No work"),(3745,"Thank you again"),(3745,"I genuinely appreciate you"),
 (3750,"tragedy academy"),(3757,"be cool and keep learning"),
+
+(1009,"wear cashews and fucking"),(1311,"they're never the same"),(1345,"she unfortunately passed away actually in 1999"),(1350,"she suffered from mental illness"),(1366,"I couldn't do voices for quite a while"),(1377,"There was a gas leak"),(1388,"I had to go to the hospital"),(1394,"you have to be on an inhaler"),(1403,"the impressions have stopped"),(1615,"I had been diagnosed"),(1947,"So much insecurity and comparison and anxiety"),(2265,"Unexpected shit came up"),
 ]
