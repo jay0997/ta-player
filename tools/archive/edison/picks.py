@@ -122,4 +122,6 @@ PH = [
 (3944,"Exactly"),(3944,"it's a learning experience"),(3950,"Don't be discouraged"),(3953,"whatever struggle you might be going through"),(3953,"someone's already done it"),(3960,"or went through worse"),
 (3962,"The history is long"),(3965,"almost the same struggle you're going through"),(3973,"don't get discouraged"),(3976,"Use that as learning experience"),(3976,"move your body from there"),(3978,"I love that"),
 (4065,"Don't tell your mom"),(4067,"I really appreciate you"),(4067,"I look forward to working together in the future"),(4075,"Definitely, definitely"),(4075,"be cool and keep learning"),
+
+(33,"So that's some raw shit"),(1208,"one person can have PTSD from one thing"),(2120,"a punk rock uprising"),(2133,"they're being ethnically cleansed"),(2142,"Spain doesn't recognize Kosovo"),(2958,"change the songs"),(3691,"That's a big coin"),(3741,"Whatever I could substitute that pain with, I went after it"),(3987,"everything has happened in porn"),(4017,"Whoa, whoa, whoa, not on this show"),(4034,"the worst thing I've ever heard in my life"),(4039,"there's no fucking way this is real"),(4041,"I have the worst human beings as friends"),
 ]
