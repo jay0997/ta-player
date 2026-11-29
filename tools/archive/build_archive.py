@@ -9,6 +9,10 @@ missing = [k for k in range(nl) if lspk[k] is None]; assert not missing, missing
 wspk = []
 for k in range(nl):
     wspk += [lspk[k]] * (LI[k + 1] - LI[k])
+# speakers from the Riverside separate-track transcript, aligned word by word (align_speakers.py), when available
+import os
+if os.path.exists('/tmp/leo_spk_rv.txt'):
+    wspk = [int(c) for c in open('/tmp/leo_spk_rv.txt').read().strip()]; assert len(wspk) == len(W)
 norm = lambda t: re.sub(r"[^a-z0-9%']", '', t.lower().replace('’', "'"))
 STAR = [(r'(?i)bullshit', 'BULLSH*T'), (r'(?i)fucking', 'F*CKING'), (r'(?i)fucked', 'F*CKED'), (r'(?i)fuck', 'F*CK'), (r'(?i)shit', 'SH*T'), (r'(?i)bitch', 'B*TCH')]
 phr, miss = [], []
@@ -36,7 +40,7 @@ for i, x in enumerate(W):
 out = {'v': 1, 'ep': 'leo-marrs', 'title': 'Creativity, Consciousness & the Breath Between', 'guest': 'Leo Marrs', 'host': 'Jay',
        'speakers': ['Jay', 'Leo Marrs'], 'guestShort': 'Leo', 'duration': 2670.24, 'eq': {'fps': 15, 'bands': 20},
        'words': {'dt': dt, 'd': du, 's': s, 'w': w}, 'phrases': phr,
-       'source': 'words pass 28 Nov 2026: Whisper small.en word timings in the browser; speakers marked by Claude from the transcript; phrases hand-picked'}
+       'source': 'words pass 28 Nov 2026: Whisper small.en word timings in the browser; speakers from the Riverside separate-track transcript (session 929ee544), aligned word by word; phrases hand-picked'}
 json.dump(out, open('/tmp/leo_data.json', 'w'), separators=(',', ':'))
 open('/tmp/leo_spk.txt', 'w').write(''.join(str(x) for x in wspk))
 print('phrases', len(phr), 'missed', len(miss)); print(miss[:40])
