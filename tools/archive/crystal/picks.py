@@ -116,4 +116,6 @@ PH = [
 (3022,"this permission slip to people"),(3033,"their authentic self"),(3033,"very powerful right now"),(3040,"this expansion"),(3047,"That's special"),
 (3052,"soulpodapp .com"),(3057,"We're on Instagram, we're on YouTube"),(3063,"support you on your spiritual journey"),(3068,"I genuinely appreciate that"),
 (3068,"be cool and keep learning"),
+
+(252,"the anxiety, depression"),(436,"it's called aphantasia"),(445,"basically I lack a mind's eye"),(462,"you guys had like a movie theater"),(480,"woke up and was no longer able to see"),(606,"I felt like I was having a heart attack"),(1060,"it's the Antichrist"),
 ]
