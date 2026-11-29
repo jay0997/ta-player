@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>TA words pass</title><meta name="robots" content="noindex">
+<style>body{font:14px system-ui;background:#111;color:#ddd;padding:20px}pre{white-space:pre-wrap}</style></head>
+<body><h3>TA words pass</h3><pre id="log">idle</pre>
+<script type="module">
+import { pipeline, AutoProcessor, AutoModel, env } from 'https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.7.1';
+env.allowLocalModels = false;
+const S = window.TA = { state: 'idle', log: [], words: [], segs: [], labels: [], err: null };
+const log = m => { S.log.push(m); document.getElementById('log').textContent = S.log.slice(-30).join('\n'); };
+
+async function decode(url) {
+  const buf = await (await fetch(url)).arrayBuffer();
+  const ctx = new AudioContext({ sampleRate: 16000 });
+  const ab = await ctx.decodeAudioData(buf);
+  const ch = ab.numberOfChannels, n = ab.length, out = new Float32Array(n);
+  for (let c = 0; c < ch; c++) { const d = ab.getChannelData(c); for (let i = 0; i < n; i++) out[i] += d[i] / ch; }
+  return out;
+}
+
+S.run = async function (url, opts = {}) {
+  try {
+    S.state = 'decoding'; log('decoding audio');
+    const pcm = S.pcm = await decode(url); const SR = 16000, dur = pcm.length / SR; S.dur = dur; log('duration ' + dur.toFixed(1));
+    S.state = 'loading model'; log('loading ' + (opts.model || 'onnx-community/whisper-small.en_timestamped'));
+    const asr = await pipeline('automatic-speech-recognition', opts.model || 'onnx-community/whisper-small.en_timestamped',
+      { device: opts.device || 'webgpu', dtype: opts.dtype || { encoder_model: 'fp32', decoder_model_merged: 'q4' } });
+    S.state = 'transcribing';
+    const WIN = opts.win || 240, PAD = 4;
+    for (let s = opts.from || 0; s < dur; s += WIN) {
+      const a = Math.max(0, s - PAD), b = Math.min(dur, s + WIN + PAD);
+      const t0 = performance.now();
+      const r = await asr(pcm.subarray(Math.floor(a * SR), Math.floor(b * SR)), { return_timestamps: 'word', chunk_length_s: 30, stride_length_s: 5 });
+      for (const c of (r.chunks || [])) {
+        const st = c.timestamp[0] + a, en = (c.timestamp[1] ?? c.timestamp[0] + 0.3) + a;
+        if (st >= s && st < s + WIN) S.words.push([+st.toFixed(2), +en.toFixed(2), c.text.trim()]);
+      }
+      S.done = Math.min(dur, s + WIN);
+      log(`window ${s}-${s + WIN}s in ${((performance.now() - t0) / 1000).toFixed(1)}s, words ${S.words.length}`);
+    }
+    S.words.sort((x, y) => x[0] - y[0]);
+    S.state = 'transcribed'; log('transcribed: ' + S.words.length + ' words');
+  } catch (e) { S.err = String(e && e.stack || e); S.state = 'error'; log('ERROR ' + S.err); }
+};
+
+// speaker split: group words into segments, embed each with a speaker-verification model, 2-means cluster
+S.diarize = async function (opts = {}) {
+  try {
+    const SR = 16000, W = S.words, segs = [];
+    let cur = null;
+    for (let i = 0; i < W.length; i++) {
+      const w = W[i];
+      if (cur && w[0] - cur.e < (opts.gap || 0.55) && w[1] - cur.s < (opts.maxLen || 7)) { cur.e = w[1]; cur.j = i; }
+      else { cur = { s: w[0], e: w[1], i: i, j: i }; segs.push(cur); }
+    }
+    S.segs = segs; S.state = 'embedding'; log('segments ' + segs.length);
+    const id = opts.model || 'Xenova/wavlm-base-plus-sv';
+    const proc = await AutoProcessor.from_pretrained(id);
+    const model = await AutoModel.from_pretrained(id, { device: opts.device || 'webgpu', dtype: 'fp32' });
+    const E = [];
+    for (let k = 0; k < segs.length; k++) {
+      const g = segs[k]; if (g.e - g.s < 0.9) { E.push(null); continue; }
+      const x = S.pcm.subarray(Math.floor(g.s * SR), Math.floor(Math.min(g.e, g.s + 6) * SR));
+      const inp = await proc(x);
+      const o = await model(inp);
+      const v = Array.from(o.embeddings.data); const nrm = Math.hypot(...v) || 1; E.push(v.map(z => z / nrm));
+      if (k % 50 === 0) log('embedded ' + k + '/' + segs.length);
+    }
+    S.E = E;
+    // 2-means on cosine, seeded with the two most distant of a sample
+    const idx = E.map((v, i) => v ? i : -1).filter(i => i >= 0);
+    const dot = (a, b) => { let s = 0; for (let i = 0; i < a.length; i++) s += a[i] * b[i]; return s; };
+    let c0 = E[idx[0]], c1 = null, best = 2;
+    for (const i of idx) { const d = dot(c0, E[i]); if (d < best) { best = d; c1 = E[i]; } }
+    let lab = new Array(E.length).fill(-1);
+    for (let it = 0; it < 25; it++) {
+      const s0 = new Array(c0.length).fill(0), s1 = new Array(c0.length).fill(0);
+      for (const i of idx) { const l = dot(E[i], c0) >= dot(E[i], c1) ? 0 : 1; lab[i] = l; const t = l ? s1 : s0; for (let q = 0; q < t.length; q++) t[q] += E[i][q]; }
+      const n0 = Math.hypot(...s0) || 1, n1 = Math.hypot(...s1) || 1; c0 = s0.map(z => z / n0); c1 = s1.map(z => z / n1);
+    }
+    // short segments inherit the nearest labelled neighbour
+    for (let i = 0; i < lab.length; i++) if (lab[i] < 0) { let a = i - 1; while (a >= 0 && lab[a] < 0) a--; let b = i + 1; while (b < lab.length && lab[b] < 0) b++; lab[i] = a >= 0 ? lab[a] : (b < lab.length ? lab[b] : 0); }
+    S.labels = lab; S.state = 'diarized'; log('diarized: ' + lab.filter(l => l === 0).length + ' / ' + lab.filter(l => l === 1).length);
+  } catch (e) { S.err = String(e && e.stack || e); S.state = 'error'; log('ERROR ' + S.err); }
+};
+log('ready'); S.state = 'ready';
+</script></body></html>
