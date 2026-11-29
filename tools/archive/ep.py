@@ -35,6 +35,12 @@ def speakers():
                 j = i + 1
                 while j < len(lab) and lab[j] is None: j += 1
                 lab[i] = lab[j] if j < len(lab) else 0
+    if os.path.exists(D + 'turns.py'):  # hand turns override the start of a session Riverside didn't record (UNTIL = seconds)
+        ns = {}; exec(open(D + 'turns.py').read(), ns); T = sorted(ns['TURNS']); U = ns.get('UNTIL', 1e9) * 100; k = 0; cur = 0
+        for i, w in enumerate(W):
+            if w[0] >= U: break
+            while k < len(T) and T[k][0] * 100 <= w[0] + 30: cur = 0 if T[k][1] == 'J' else 1; k += 1
+            lab[i] = cur
     return lab, m / max(1, len(W))
 
 def lines(spk):
