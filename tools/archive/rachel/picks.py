@@ -140,4 +140,6 @@ PH = [
 (3909,"like looking into your brain"),(3909,"I don't even know that that's in there"),(3914,"But it is"),(3914,"Has to be"),(3917,"Which is what makes it amazing"),(3920,"Thank you"),
 (3920,"to put it on display"),(3924,"It's fucking dope"),(3924,"So I appreciate you"),(3926,"I'm gonna keep honing it"),(3928,"Keep being in a lighthouse"),(3928,"as authentic as you can"),
 (3928,"so other people can find their way"),(3936,"be cool and keep learning"),
+
+(649,"I have a fear that I live with"),(667,"Bruce was in a wheelchair and he had ALS"),(686,"almost being nonverbal"),(1617,"it could be devastating"),
 ]
