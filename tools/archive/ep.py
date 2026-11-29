@@ -10,7 +10,14 @@ M = json.load(open(D + 'meta.json')); src = json.load(open(D + 'words.json')); W
 norm = lambda t: re.sub(r"[^a-z0-9]", '', t.lower())
 
 def speakers():
-    if not os.path.exists(D + 'rv.json'): return [0] * len(W), 1.0
+    if not os.path.exists(D + 'rv.json'):
+        if os.path.exists(D + 'turns.py'):  # hand-marked: TURNS = [(startSec, 'J'|'G'), ...] switch points
+            ns = {}; exec(open(D + 'turns.py').read(), ns); T = sorted(ns['TURNS']); out = []; k = 0; cur = 0
+            for w in W:
+                while k < len(T) and T[k][0] * 100 <= w[0] + 30: cur = 0 if T[k][1] == 'J' else 1; k += 1
+                out.append(cur)
+            return out, 1.0
+        return [0] * len(W), 1.0
     rv = json.load(open(D + 'rv.json'))['sentences']; rt, rs = [], []
     for r in sorted(rv, key=lambda r: r['playableStartMs']):
         for tok in r['text'].split():
