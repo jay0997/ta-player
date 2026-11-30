@@ -66,7 +66,7 @@
           return fetch(adir + 'eq.bin', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw 0; return r.arrayBuffer(); }).then(function (b) {
             if (self.d) return;
             var ld = liteData(L, ad.duration); ld.words = ad.words; ld.phrases = ad.phrases || []; ld.speakers = ad.speakers; ld.host = ad.speakers[0]; ld.eq = ad.eq;
-            ld.meta.guestShort = ad.guestShort || 'Guest'; self.liteWords = true; self.init(ld, new Uint8Array(b));
+            ld.meta.guestShort = ad.guestShort || 'Guest'; ld.room = !!ad.room; self.liteWords = true; self.init(ld, new Uint8Array(b));
           });
         }).catch(standIn);
       };
@@ -124,6 +124,8 @@
     // home-page hero (data-ta-mode="hero"): starts in Watch, video on top + the bar, no page sections
     if (r.getAttribute('data-ta-mode') === 'hero') { r.classList.add('ta-hero'); this.hero = true; this.pageUrl = r.getAttribute('data-ta-page') || this.pageUrl || ''; }
     if (card) { r.classList.add('ta-compact'); this.compact = true; var ca = card.querySelector('a[href]:not([href^="#"])'); this.pageUrl = ca ? ca.href : ''; }
+    // a room episode (no speaker data, many voices): every word is 'the room' in purple, blue + red mixed
+    if (d.room && !this.compact) { COL[0] = '#9b5cff'; HOT[0] = '#efe4ff'; TXT[0] = '#b98cff'; }
     var bg = h('div', 'ta-bg'); bg.style.backgroundImage = 'url(' + BASE + 'img/studio_wall.jpg)'; r.appendChild(bg);
     var wrap = h('div', 'ta-wrap'); r.appendChild(wrap);
     // header
@@ -152,7 +154,7 @@
       '<div class="ta-sharewrap"><button class="ta-share"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1"/><path d="M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1"/></svg><span>Share this moment</span></button><div class="ta-toast"></div></div></div>' +
       '<div class="ta-eq"><canvas class="ta-eqglow"></canvas><canvas class="ta-eqcv"></canvas><div class="ta-words"></div></div>' +
       '<div class="ta-scrub"><div class="ta-track"></div><div class="ta-lit"></div><div class="ta-marks"></div><div class="ta-head2"></div></div>' +
-      '<div class="ta-times"><span class="ta-now">0:00</span><span class="ta-legend"><b style="color:' + TXT[0] + '">\u25cf ' + esc(d.host) + '</b><b style="color:' + TXT[1] + '">\u25cf ' + esc(m.guestShort) + '</b></span><span>' + fmt(d.duration) + '</span></div>';
+      '<div class="ta-times"><span class="ta-now">0:00</span><span class="ta-legend"><b style="color:' + TXT[0] + '">\u25cf ' + esc(d.host) + '</b>' + (d.room ? '' : '<b style="color:' + TXT[1] + '">\u25cf ' + esc(m.guestShort) + '</b>') + '</span><span>' + fmt(d.duration) + '</span></div>';
     if (this.pageUrl) {
       var fp = h('a', 'ta-fullpage', 'Open the full episode page \u2192'); fp.href = this.pageUrl; wrap.appendChild(fp);
       if (!this.hero && (d.video || d.youtube)) {
@@ -455,7 +457,7 @@
     for (i = 0; i < this.wD.length; i++) tot[this.wS[i]] += this.wD[i] / 100;
     var sum = tot[0] + tot[1] || 1, pj = Math.round(tot[0] / sum * 100);
     q('.ta-mtop').innerHTML = '<b style="color:' + TXT[0] + '">' + esc(d.host.toUpperCase()) + '</b> ' + pj + '%';
-    q('.ta-mbot').innerHTML = '<b style="color:' + TXT[1] + '">' + esc(d.meta.guestShort.toUpperCase()) + '</b> ' + (100 - pj) + '%';
+    q('.ta-mbot').innerHTML = d.room ? '' : '<b style="color:' + TXT[1] + '">' + esc(d.meta.guestShort.toUpperCase()) + '</b> ' + (100 - pj) + '%';
     // lesson pins
     this.pins = this.les.map(function (l, k) {
       var b = h('button', 'ta-pin' + (l[1] ? ' ta-pinb' : ''));
