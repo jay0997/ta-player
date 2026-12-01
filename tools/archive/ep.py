@@ -16,6 +16,9 @@ def speakers():
             for w in W:
                 while k < len(T) and T[k][0] * 100 <= w[0] + 30: cur = 0 if T[k][1] == 'J' else 1; k += 1
                 out.append(cur)
+            for a, b, s in ns.get('RANGES', []):  # stretches marked by hand
+                for i, w in enumerate(W):
+                    if a * 100 <= w[0] < b * 100: out[i] = 0 if s == 'J' else 1
             return out, 1.0
         return [0] * len(W), 1.0
     rv = json.load(open(D + 'rv.json'))['sentences']; rt, rs = [], []
