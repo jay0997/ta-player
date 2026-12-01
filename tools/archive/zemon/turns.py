@@ -1,0 +1,3 @@
+TURNS=[]
+UNTIL=0
+RANGES=[(3655,3702,'G')]
