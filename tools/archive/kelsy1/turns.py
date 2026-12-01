@@ -1,0 +1,3 @@
+TURNS=[(0,'J')]
+UNTIL=0
+RANGES=[]
