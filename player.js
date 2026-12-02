@@ -100,6 +100,8 @@
       else { cur = { s: w.s[i], b: i, e: i }; U.push(cur); }
     }
     this.U = U;
+    // room Detention (Jay 2026-12-02): no speaker data, so each run of talk between pauses gets the next colour and the runs swap sides left/right
+    if (this.det && d.room) { this.wRun = new Int32Array(n); U.forEach(function (u, ri) { for (var q = u.b; q <= u.e; q++) self.wRun[q] = ri; }); }
     this.les = d.lessons; this.phr = d.phrases;
     this.build();
     if (this.lite) {
@@ -357,9 +359,11 @@
       var fired = 0;
       while (this.wi < n && T[this.wi] <= t) {
         if (!RM && fired < 6) {
-          var s = this.wS[this.wi], ord = this.order[s];
+          var s = this.wS[this.wi], rc = null;
+          if (this.wRun) { var rr = this.wRun[this.wi]; s = rr % 2; rc = D_ROOM[(rr + (rr >> 1)) % D_ROOM.length]; }
+          var ord = this.order[s];
           this.pos[s] = (this.pos[s] + 1) % ord.length;
-          this.shots.push({ s: s, k: ord[this.pos[s]], t: now, dur: this.wD[this.wi] / 100, i: this.wi }); fired++;
+          this.shots.push({ s: s, k: ord[this.pos[s]], t: now, dur: this.wD[this.wi] / 100, i: this.wi, col: rc ? rc[0] : null, hot: rc ? rc[1] : null }); fired++;
         }
         this.wi++;
       }
@@ -744,6 +748,7 @@
   function dhash(n) { var x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); }
   var D_K720 = (1254 / 720) * 0.706, D_OFF = [94, 55], D_SP = 660, D_G = 9.81 * 1378 * 0.706 * 0.35, D_GAP2END = [2, 3, 4, 5, 0, 1, 6];
   var D_CUPS = [[415, 339, 1], [657, 341, -1]], D_THR = 1 - 0.07 * 0.12;
+  var D_ROOM = [['#0a61f2', '#dbe7ff'], ['#f4053b', '#ffe0e6'], ['#9b5cff', '#efe4ff'], ['#ff9f1a', '#fff0d6']];   // blue, red, purple, amber
   function isDetention(d, title) {
     if (d && typeof d.detention === 'boolean') return d.detention;
     return /^\s*(bonus!?\s*)?detention\b/i.test(title || '');
@@ -815,7 +820,7 @@
       }
       var hh = (now - s.t) / 1000 * D_SP; if (hh > s.end + 300) return false;
       var cl = Math.min(46, Math.max(16, 14 + s.dur * 62)), gap = p[1] + 400;
-      [[cl * 2.6, COL[s.s], 5.6 * wk, 0.32], [cl, COL[s.s], 5.8 * wk, 1], [Math.max(7, cl * 0.38), HOT[s.s], 3 * wk, 1]].forEach(function (l) {
+      [[cl * 2.6, s.col || COL[s.s], 5.6 * wk, 0.32], [cl, s.col || COL[s.s], 5.8 * wk, 1], [Math.max(7, cl * 0.38), s.hot || HOT[s.s], 3 * wk, 1]].forEach(function (l) {
         var st = Math.max(0, hh - l[0]), en = Math.min(hh, s.end); if (en - st <= 0.5) return;
         c.setLineDash([en - st, gap]); c.lineDashOffset = -st; c.strokeStyle = l[1]; c.lineWidth = l[2]; c.globalAlpha = l[3]; c.stroke(path);
       });
@@ -823,7 +828,7 @@
         var uj = hh - s.jump[0];
         if (uj >= 0 && uj < 40) {
           var ej = D_GAP2END[s.jump[1]]; if (ej != null && (self.dHot[ej] || -9) < ts - 0.3) self.dHot[ej] = ts;
-          c.setLineDash([]); c.globalAlpha = 0.9 * (1 - uj / 40); c.strokeStyle = '#fff'; c.lineWidth = 1.4; c.shadowBlur = 8 * k; c.shadowColor = COL[s.s];
+          c.setLineDash([]); c.globalAlpha = 0.9 * (1 - uj / 40); c.strokeStyle = '#fff'; c.lineWidth = 1.4; c.shadowBlur = 8 * k; c.shadowColor = s.col || COL[s.s];
           for (var z = 0; z < 2; z++) { var x = s.jump[2], y = s.jump[3]; c.beginPath(); c.moveTo(x, y); for (var jj = 0; jj < 4; jj++) { x += (dhash(s.i * 31 + z * 7 + jj + Math.floor(ts * 30)) - 0.5) * 9; y += (dhash(s.i * 37 + z * 11 + jj + Math.floor(ts * 30)) - 0.5) * 9; c.lineTo(x, y); } c.stroke(); }
           c.shadowBlur = 0;
         }
@@ -831,7 +836,7 @@
       var past = hh - s.end;
       if (past > 0 && past < 300) {
         var fz = 1 - past / 300;
-        c.setLineDash([46, gap]); c.lineDashOffset = 46 - s.end; c.strokeStyle = COL[s.s]; c.lineWidth = 4.6 * wk; c.globalAlpha = 0.55 * fz; c.stroke(path);
+        c.setLineDash([46, gap]); c.lineDashOffset = 46 - s.end; c.strokeStyle = s.col || COL[s.s]; c.lineWidth = 4.6 * wk; c.globalAlpha = 0.55 * fz; c.stroke(path);
         if (s.cut) { // the current goes out the broken glass: a burst of sparks, the break stays hot for a beat, the lettering flashes
           if (!s.fired) { s.fired = 1; var e = D_GAP2END[s.cut[1]], E = DET.ends[e]; self.dHot[e] = ts; self.dPanel.push(ts); self.dEmit(E[0], E[1], [E[2], E[3]], 14, 540); }
         } else if (past < 170) { // a clean branch: the tip spits like the regular sign
@@ -841,7 +846,7 @@
             var ang2 = Math.atan2(p[5], p[4]) + (Math.random() - 0.5) * 1.6, x2 = p[2], y2 = p[3];
             c.beginPath(); c.moveTo(x2, y2);
             for (var qq = 0; qq < 3; qq++) { var stp = 3 + Math.random() * 4, jt = (Math.random() - 0.5) * 5; x2 += Math.cos(ang2) * stp - Math.sin(ang2) * jt; y2 += Math.sin(ang2) * stp + Math.cos(ang2) * jt; c.lineTo(x2, y2); }
-            c.strokeStyle = zz === 0 ? COL[s.s] : HOT[s.s]; c.lineWidth = zz === 0 ? 1.9 : 1.3; c.globalAlpha = fz * (0.6 + Math.random() * 0.4); c.stroke();
+            c.strokeStyle = zz === 0 ? (s.col || COL[s.s]) : (s.hot || HOT[s.s]); c.lineWidth = zz === 0 ? 1.9 : 1.3; c.globalAlpha = fz * (0.6 + Math.random() * 0.4); c.stroke();
           }
         }
       }
