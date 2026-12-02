@@ -1,0 +1,3 @@
+TURNS=[]
+UNTIL=0
+RANGES=[]
