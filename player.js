@@ -100,7 +100,7 @@
       else { cur = { s: w.s[i], b: i, e: i }; U.push(cur); }
     }
     this.U = U;
-    // room Detention (Jay 2026-12-02): no speaker data, so each run of talk between pauses gets the next colour and the runs swap sides left/right
+    // room Detention (Jay 2026-12-02): no speaker data, so each run of talk between pauses alternates blue left / red right
     if (this.det && d.room) { this.wRun = new Int32Array(n); U.forEach(function (u, ri) { for (var q = u.b; q <= u.e; q++) self.wRun[q] = ri; }); }
     this.les = d.lessons; this.phr = d.phrases;
     this.build();
@@ -360,7 +360,7 @@
       while (this.wi < n && T[this.wi] <= t) {
         if (!RM && fired < 6) {
           var s = this.wS[this.wi], rc = null;
-          if (this.wRun) { var rr = this.wRun[this.wi]; s = rr % 2; rc = D_ROOM[(rr + (rr >> 1)) % D_ROOM.length]; }
+          if (this.wRun) { var rr = this.wRun[this.wi]; s = rr % 2; rc = D_ROOM[s]; }
           var ord = this.order[s];
           this.pos[s] = (this.pos[s] + 1) % ord.length;
           this.shots.push({ s: s, k: ord[this.pos[s]], t: now, dur: this.wD[this.wi] / 100, i: this.wi, col: rc ? rc[0] : null, hot: rc ? rc[1] : null }); fired++;
@@ -748,7 +748,7 @@
   function dhash(n) { var x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); }
   var D_K720 = (1254 / 720) * 0.706, D_OFF = [94, 55], D_SP = 660, D_G = 9.81 * 1378 * 0.706 * 0.35, D_GAP2END = [2, 3, 4, 5, 0, 1, 6];
   var D_CUPS = [[415, 339, 1], [657, 341, -1]], D_THR = 1 - 0.07 * 0.12;
-  var D_ROOM = [['#0a61f2', '#dbe7ff'], ['#f4053b', '#ffe0e6'], ['#9b5cff', '#efe4ff'], ['#ff9f1a', '#fff0d6']];   // blue, red, purple, amber
+  var D_ROOM = [['#0a61f2', '#dbe7ff'], ['#f4053b', '#ffe0e6']];   // room Detention: blue left, red right, alternating run by run
   function isDetention(d, title) {
     if (d && typeof d.detention === 'boolean') return d.detention;
     return /^\s*(bonus!?\s*)?detention\b/i.test(title || '');
