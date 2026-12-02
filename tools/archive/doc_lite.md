@@ -179,7 +179,7 @@ Holding player for every old episode on thetragedyacademy.com until that episode
 - Riverside's tracked audio links (api.riverside.com, which count plays) don't allow live audio analysis, so the EQ comes from the words pass.
 
 ## Next
-- Live on the final rule: every episode above except Leo Marrs (still his original 381). **2024 is finished (1 Dec).** Room mode is now a script: `python3 room.py <slug>` after the build (room.py isn't in the repo yet — see START HERE).
+- Live on the final rule: every episode above except Leo Marrs (still his original 381). **2024 is finished (1 Dec).** Room mode is now a script: `python3 room.py <slug>` after the build.
 - Any future episode with no speaker data and a crowded room uses "the room" mode.
 - 2023 started 1 Dec, same method, newest first (audio versions only).
 - Episodes with no separate-track Riverside recording get speaker colours from hand-marked stretches: turns.py `RANGES=[(startSec,endSec,'G')]` with no rv.json. ep.py now honours RANGES on that path too (fixed 1 Dec); re-run `prep` before `build` after changing turns.py.
