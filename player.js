@@ -747,7 +747,7 @@
   // Coordinates: plate px of the 1920x1080 open; det_off.webp is the S x S crop at (X0, Y0).
   function dhash(n) { var x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); }
   var D_K720 = (1254 / 720) * 0.706, D_OFF = [94, 55], D_SP = 660, D_G = 9.81 * 1378 * 0.706 * 0.35, D_GAP2END = [2, 3, 4, 5, 0, 1, 6];
-  var D_CUPS = [[415, 339, 1], [657, 341, -1]], D_THR = 1 - 0.07 * 0.12;
+  var D_CUPS = [[415, 339, 1], [657, 341, -1]], D_THR = 1 - 0.07 * 0.35;   // Jay 2026-12-02: "a little more movement around the vessels" (was 0.12)
   var D_ROOM = [['#0a61f2', '#dbe7ff'], ['#f4053b', '#ffe0e6']];   // room Detention: blue left, red right, alternating run by run
   function isDetention(d, title) {
     if (d && typeof d.detention === 'boolean') return d.detention;
@@ -761,10 +761,18 @@
   Player.prototype.detSetup = function () {
     var self = this;
     this.dFx = new Image(); this.dFx.onload = function () { self.dFxReady = true; }; this.dFx.src = BASE + 'img/det_fx.webp';
-    this.dSparks = []; this.dBursts = []; this.dHot = []; this.dPanel = []; this.dLast = [-1e9, -1e9]; this.dPrev = 0;
+    this.dSparks = []; this.dBursts = []; this.dCrawl = []; this.dSvg = {}; this.dHot = []; this.dPanel = []; this.dLast = [-1e9, -1e9]; this.dPrev = 0;
     this.dGdir = [-Math.sin(DET.rot), Math.cos(DET.rot)];
   };
   // live wire in water (Jay 2026-12-02): tiny, fast, short sparks that spit out in a few crackling sprays
+  Player.prototype.dSvgPath = function (side, k) {   // an SVG path for point lookups along a tube (Path2D can't do that)
+    var key = side + k; if (this.dSvg[key]) return this.dSvg[key];
+    try {
+      var NS = 'http://www.w3.org/2000/svg';
+      if (!Player.dSvgRoot) { Player.dSvgRoot = document.createElementNS(NS, 'svg'); Player.dSvgRoot.setAttribute('aria-hidden', 'true'); Player.dSvgRoot.style.cssText = 'position:absolute;width:0;height:0;overflow:hidden;visibility:hidden'; document.body.appendChild(Player.dSvgRoot); }
+      var el = document.createElementNS(NS, 'path'); el.setAttribute('d', PATHS[side][k][0]); Player.dSvgRoot.appendChild(el); this.dSvg[key] = el; return el;
+    } catch (e) { return null; }
+  };
   Player.prototype.dEmit = function (x, y, dir, n, spd) {
     for (var i = 0; i < n; i++) {
       var ang = Math.atan2(dir[1], dir[0]) + (Math.random() - 0.5) * 3.0, v = spd * (0.35 + Math.random() * 1.1);
@@ -839,7 +847,7 @@
         var fz = 1 - past / 300;
         c.setLineDash([46, gap]); c.lineDashOffset = 46 - s.end; c.strokeStyle = s.col || COL[s.s]; c.lineWidth = 4.6 * wk; c.globalAlpha = 0.55 * fz; c.stroke(path);
         if (s.cut) { // the current goes out the broken glass: a burst of sparks, the break stays hot for a beat, the lettering flashes
-          if (!s.fired) { s.fired = 1; var e = D_GAP2END[s.cut[1]], E = DET.ends[e]; self.dHot[e] = ts; self.dPanel.push(ts); var nb = 3 + ((Math.random() * 3) | 0); for (var bq = 0; bq < nb; bq++) self.dBursts.push({ t: ts + (bq ? 0.04 + Math.random() * 0.32 : 0), e: e, n: (bq ? 8 : 16) + ((Math.random() * 10) | 0) }); }
+          if (!s.fired) { s.fired = 1; self.dCrawl.push({ t: ts, side: side, k: s.k, at: s.end }); var e = D_GAP2END[s.cut[1]], E = DET.ends[e]; self.dHot[e] = ts; self.dPanel.push(ts); var nb = 3 + ((Math.random() * 3) | 0); for (var bq = 0; bq < nb; bq++) self.dBursts.push({ t: ts + (bq ? 0.04 + Math.random() * 0.32 : 0), e: e, n: (bq ? 8 : 16) + ((Math.random() * 10) | 0) }); }
         } else if (past < 170) { // a clean branch: the tip spits like the regular sign
           c.setLineDash([]);
           for (var zz = 0; zz < 3; zz++) {
@@ -868,6 +876,18 @@
       for (var j = 0; j < nb; j++) { var ang = Math.atan2(E[3], E[2]) + (dhash(kc * 13 + j * 5 + e) - 0.5) * 2.4, L = 22 + 50 * dhash(kc * 17 + j + e); dLightning(c, x, y, x + Math.cos(ang) * L, y + Math.sin(ang) * L, kc * 3 + j + e * 7, 16); }
       c.restore();
       if (playing && dhash(kc * 19 + e) > 0.82 && self._dkc !== kc * 100 + e) { self._dkc = kc * 100 + e; self.dEmit(x, y, [E[2], E[3]], 4 + ((Math.random() * 5) | 0), 700); }
+    });
+    // 5b) current crawling back up the vessel from a dead break: little spits along the last ~80 px of tube for ~0.45 s
+    if (this.dCrawl.length) this.dCrawl = this.dCrawl.filter(function (cr) {
+      var u = ts - cr.t; if (u > 0.45) return false;
+      var el = self.dSvgPath(cr.side, cr.k); if (!el) return false;
+      var n = Math.random() < (1 - u / 0.45) * 0.9 ? 1 + ((Math.random() * 2) | 0) : 0;
+      for (var q = 0; q < n; q++) {
+        var sl = Math.max(0, cr.at - Math.random() * 80), pt = el.getPointAtLength(sl), x = D_OFF[0] + pt.x * D_K720, y = D_OFF[1] + pt.y * D_K720, a = Math.random() * 6.283;
+        self.dEmit(x, y, [Math.cos(a), Math.sin(a)], 2 + ((Math.random() * 3) | 0), 380);
+        if (Math.random() < 0.35) { c.save(); c.globalCompositeOperation = 'lighter'; c.strokeStyle = 'rgba(255,255,255,0.8)'; c.lineWidth = 1.1; c.shadowBlur = 8 * k; c.shadowColor = cr.side === 'L' ? '#4aa0ff' : '#ff5a8a'; dLightning(c, x, y, x + Math.cos(a) * 14, y + Math.sin(a) * 14, (ts * 97 + q) | 0, 7); c.restore(); }
+      }
+      return true;
     });
     // 6) sparks: hot streaks falling under gravity (in the sign's tilted frame)
     if (this.dBursts.length) this.dBursts = this.dBursts.filter(function (b) { if (b.t > ts) return true; var E = DET.ends[b.e]; self.dEmit(E[0], E[1], [E[2], E[3]], b.n, 900); return false; });
