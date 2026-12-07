@@ -432,9 +432,9 @@
       // hangs dark, lights like the regular open, dies, tears off and slams to 23 deg, then hands over to the broken sign.
       var DNF = 225, DEND = 14.93, DF = 0.4, sync = !!this.d.detOpen;
       if (RM) T = 99;
-      else if (sync && t < DEND + DF) { T = t; if (t < 0.5) this.lit = false; this.ignAt = null; }
+      else if (sync && t < DEND + DF) { T = t; if (t < 0.5) { this.lit = false; this.ignRan = false; } else if (playing && t > DEND - 1) this.ignRan = true; this.ignAt = null; }
       else if (this.lit) T = 99;
-      else if (sync && playing && !this.ignAt && this.maxT >= DEND && t < DEND + DF + 3) { this.lit = true; T = 99; }
+      else if (sync && this.ignRan && !this.ignAt && t < DEND + DF + 3) { this.lit = true; T = 99; }
       else if (playing || this.ignAt) { if (!this.ignAt) this.ignAt = now; T = 1.2 + (now - this.ignAt) / 1000 * 4; if (T >= DEND + DF) { this.lit = true; this.ignAt = null; } }
       else T = 0;
       this.T = T;
@@ -450,9 +450,9 @@
       if (da > 0) this.spriteFrame(dfi);
     }
     if (!this.det) {
-    if (t < END + 0.75) { T = t; if (t >= END + 0.7) this.lit = true; else if (t < 0.5) this.lit = false; this.ignAt = null; }
+    if (t < END + 0.75) { T = t; if (t >= END + 0.7) this.lit = true; else if (t < 0.5) { this.lit = false; this.ignRan = false; } else if (playing && t > END - 1) this.ignRan = true; this.ignAt = null; }
     else if (this.lit) T = 99;
-    else if (playing && !this.ignAt && this.maxT >= END && t < END + 3) { this.lit = true; T = 99; }
+    else if (this.ignRan && !this.ignAt && t < END + 3) { this.lit = true; T = 99; }
     else if (playing || this.ignAt) { if (!this.ignAt) this.ignAt = now; T = 1.2 + (now - this.ignAt) / 1000 * 4; if (T >= END + 0.7) { this.lit = true; this.ignAt = null; } }
     else T = 0;
     this.T = T;
