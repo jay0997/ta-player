@@ -432,8 +432,9 @@
       // hangs dark, lights like the regular open, dies, tears off and slams to 23 deg, then hands over to the broken sign.
       var DNF = 225, DEND = 14.93, DF = 0.4, sync = !!this.d.detOpen;
       if (RM) T = 99;
-      else if (sync && t < DEND + DF + 0.05) { T = t; if (t >= DEND + DF) this.lit = true; else if (t < 0.5) this.lit = false; this.ignAt = null; }
+      else if (sync && t < DEND + DF) { T = t; if (t < 0.5) this.lit = false; this.ignAt = null; }
       else if (this.lit) T = 99;
+      else if (sync && !this.ignAt && t < DEND + DF + 3) { this.lit = true; T = 99; }
       else if (playing || this.ignAt) { if (!this.ignAt) this.ignAt = now; T = 1.2 + (now - this.ignAt) / 1000 * 4; if (T >= DEND + DF) { this.lit = true; this.ignAt = null; } }
       else T = 0;
       this.T = T;
@@ -451,6 +452,7 @@
     if (!this.det) {
     if (t < END + 0.75) { T = t; if (t >= END + 0.7) this.lit = true; else if (t < 0.5) this.lit = false; this.ignAt = null; }
     else if (this.lit) T = 99;
+    else if (!this.ignAt && t < END + 3) { this.lit = true; T = 99; }
     else if (playing || this.ignAt) { if (!this.ignAt) this.ignAt = now; T = 1.2 + (now - this.ignAt) / 1000 * 4; if (T >= END + 0.7) { this.lit = true; this.ignAt = null; } }
     else T = 0;
     this.T = T;
