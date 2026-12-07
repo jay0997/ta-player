@@ -149,7 +149,7 @@
     var side = h('div', 'ta-side'); main.appendChild(side);
     side.innerHTML =
       '<div class="ta-title"><div class="ta-art"><img class="ta-cover" src="' + this.dir + m.cover + '" alt="Episode ' + m.number + ' cover"><div class="ta-badge2"><img class="ta-off" src="' + BASE + 'img/sign_off.webp" alt=""><canvas class="ta-rev"></canvas><img class="ta-on" src="' + BASE + 'img/sign_on.webp" alt=""><canvas class="ta-bglow"></canvas><canvas class="ta-bcv"></canvas></div></div>' +
-      '<div class="ta-tt"><div class="ta-kicker"><span class="ta-badge">' + esc(m.badge || '') + '</span><span>EPISODE ' + m.number + '</span><i>|</i><span>' + esc(m.guest.toUpperCase()) + '</span></div>' +
+      '<div class="ta-tt"><div class="ta-kicker"><span class="ta-badge">' + esc(m.badge || '') + '</span><span>' + esc(m.epLabel || ('EPISODE ' + m.number)) + '</span><i>|</i><span>' + esc(m.guest.toUpperCase()) + '</span></div>' +
       '<h1>' + esc(m.title.toUpperCase()) + '</h1><div class="ta-sub">' + esc(m.subtitle || '') + '</div>' + (m.blurb ? '<p class="ta-blurb">' + esc(m.blurb) + '</p>' : '') + '</div></div>' +
       '<div class="ta-ctrl"><button class="ta-speed">1\u00d7</button><button class="ta-b15" aria-label="Back 15 seconds">\u221215</button>' +
       '<button class="ta-play" aria-label="Play"><svg viewBox="0 0 24 24"><path class="ta-ico-play" d="M8 5l11 7-11 7z"/><g class="ta-ico-pause"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></g></svg></button>' +
@@ -182,13 +182,13 @@
     this.buildMap(cv);
     // lessons
     var lw = h('div', 'ta-lessons');
-    lw.innerHTML = '<div class="ta-lhead"><span>WHAT WE LEARNED</span><em>BE COOL. KEEP LEARNING.</em></div><div class="ta-lgrid"></div>';
+    lw.innerHTML = '<div class="ta-lhead"><span>' + esc((m.lessonsHead || [])[0] || 'WHAT WE LEARNED') + '</span><em>' + esc((m.lessonsHead || [])[1] || 'BE COOL. KEEP LEARNING.') + '</em></div><div class="ta-lgrid"></div>';
     wrap.appendChild(lw);
     var grid = lw.querySelector('.ta-lgrid');
     this.cards = this.les.map(function (l, i) {
       var c = h('button', 'ta-card');
       c.style.setProperty('--c', COL[l[1]]); c.style.setProperty('--tc', TXT[l[1]]);
-      c.innerHTML = '<span class="ta-num">LESSON ' + (i + 1) + '</span><span class="ta-q">\u201c' + esc(l[2]) + '\u201d</span><span class="ta-m">' + esc(l[3]) + '</span><span class="ta-who"></span>';
+      c.innerHTML = '<span class="ta-num">' + esc(m.lessonLabel || 'LESSON') + ' ' + (i + 1) + '</span><span class="ta-q">\u201c' + esc(l[2]) + '\u201d</span><span class="ta-m">' + esc(l[3]) + '</span><span class="ta-who"></span>';
       c.addEventListener('click', function () { self.seek(Math.max(0, l[0] - 1.2), true); });
       grid.appendChild(c); return c;
     });
@@ -335,7 +335,7 @@
     if (!pick) { for (var i = 0; i < this.phr.length; i++) { if (this.phr[i][0] >= at - 1) { pick = sentenceCase(this.phr[i][2]); who = this.phr[i][1]; break; } } }
     this.maxT = at; var A = this.audio; if (A.readyState >= 1) A.currentTime = at; else A.addEventListener('loadedmetadata', function () { if (A.paused) A.currentTime = at; }, { once: true });
     var ov = h('div', 'ta-land'); ov.style.setProperty('--c', who ? '#ff2d55' : '#2f6bff'); ov.style.setProperty('--tc', TXT[who]);
-    ov.innerHTML = '<div class="ta-lcard"><div class="ta-lbrand"><img src="' + BASE + 'img/sign_on.webp" alt=""><div><small>A MOMENT FROM</small><span>THE TRAGEDY ACADEMY \u00b7 EP ' + d.meta.number + '</span></div></div>' +
+    ov.innerHTML = '<div class="ta-lcard"><div class="ta-lbrand"><img src="' + BASE + 'img/sign_on.webp" alt=""><div><small>A MOMENT FROM</small><span>THE TRAGEDY ACADEMY' + (d.meta.number ? ' \u00b7 EP ' + d.meta.number : (d.meta.epLabel ? ' \u00b7 ' + esc(d.meta.epLabel) : '')) + '</span></div></div>' +
       '<div class="ta-lq">\u201c' + esc(pick || 'This moment') + '\u201d</div><div class="ta-lwho">\u2014 ' + esc(d.speakers[who].toUpperCase()) + ' \u00b7 ' + fmt(at) + '</div>' +
       '<div class="ta-lbtn"><button class="ta-lplay">\u25b6 PLAY THIS MOMENT</button><button class="ta-lstart">Start from the beginning</button></div></div>';
     this.root.appendChild(ov); this.land = ov;
