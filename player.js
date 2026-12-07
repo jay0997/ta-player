@@ -441,7 +441,7 @@
       var dfi = Math.max(0, Math.min(DNF - 1, Math.floor(T * 15))), dsh = this.sheets[Math.floor(dfi / 35)];
       var da = T >= DEND + DF ? 0 : (T <= DEND ? 1 : 1 - (T - DEND) / DF);
       if (!dsh || !dsh.complete || !dsh.naturalWidth) da = 0;
-      var dkey = Math.round(da * 50);
+      var dkey = da > 0 ? Math.round(da * 50) + 1 : 0;
       if (this._dk !== dkey) {
         this._dk = dkey;
         for (var di = 0; di < this.revs.length; di++) { this.revs[di].style.display = da > 0 ? 'block' : 'none'; this.revs[di].style.opacity = da.toFixed(2); }
