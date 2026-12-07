@@ -1,0 +1,406 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style>
+</head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script src="cable_path_j3.js"></script>
+<script src="ep_data.js"></script>
+<script>
+// REMASTER v2 — real sign on Jay's wall: unlit acrylic sign visible from frame one, current lights it.
+const W=1920,H=1080;
+const imgs={}; let TUBE,TM,maskA,maskB,mAc,mBc,mExtC,liveC,ovC;
+function load(n,src){return new Promise(r=>{const i=new Image();i.onload=()=>{imgs[n]=i;r()};i.src=src;});}
+window.ready=Promise.all([load('base','clear_base.png'),load('unlit','sign_unlit_det2.png'),load('lit','sign_lit_det2.png'),load('dead','sign_dead_det2.png'),load('lit_ok','sign_lit_j3.png'),load('unlit_ok','sign_unlit_j3.png'),load('unlit_det','sign_unlit_det2.png'),load('cap_top','cap_top.png'),load('cap_rcup','cap_rcup.png'),load('cap_lsh','cap_lsh.png'),load('cap_rsh','cap_rsh.png'),load('cap_ptl','cap_ptl.png'),load('cap_ptr','cap_ptr.png'),load('cap_pbl','cap_pbl.png'),load('cap_pbr','cap_pbr.png'),load('thin','tubes_thin_new_j3.png'),load('tmap','tmap_new_j3.png'),load('core','core_thin_new_j3.png'),load('cord','cable_j3_cord.png'),load('cords','cable_j3_cord_shadow.png'),load('jack','cable_j3_jack.png'),load('jacks','cable_j3_jack_shadow.png')]).then(()=>{
+  const c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d',{willReadFrequently:true});
+  x.drawImage(imgs.thin,0,0);TUBE=x.getImageData(0,0,W,H).data;
+  x.clearRect(0,0,W,H);x.drawImage(imgs.core,0,0);window.CORE=x.getImageData(0,0,W,H).data;
+  x.clearRect(0,0,W,H);x.drawImage(imgs.tmap,0,0);TM=x.getImageData(0,0,W,H).data;
+  window.scene=document.createElement('canvas');scene.width=W;scene.height=H;
+  const mk=()=>{const c=document.createElement('canvas');c.width=W;c.height=H;return c;};
+  mAc=mk();mBc=mk();mExtC=mk();liveC=mk();ovC=mk();
+  maskA=mAc.getContext('2d').createImageData(W,H);maskB=mBc.getContext('2d').createImageData(W,H);
+});
+const cv=document.getElementById('c'); let ctx=cv.getContext('2d');
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const lin=(t,a,b)=>clamp((t-a)/(b-a),0,1);
+const easeOut=x=>1-Math.pow(1-x,3), easeInOut=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+function hash(n){let x=Math.sin(n*127.1+311.7)*43758.5453;return x-Math.floor(x);}
+function flicker(t,rate,depth){const k=Math.floor(t*rate);const a=hash(k),b=hash(k+1);const f=(t*rate)-k;return 1-depth*(a+(b-a)*f);}
+
+const K=6.35/4.9;
+const T_CLICK=1.0*K, T_STROBE0=1.05*K, T_STROBE1=1.7*K, T_PANEL=6.2, T_SURGE=6.35, T_FLK=0.35, T_FINAL1=11.4;
+const PORT=[399,450];                 // jack mount under the left cup (frame space)
+const T_PULSE0=T_CLICK-0.9;           // the cable stays in the jack; a pulse runs up the cord and hits the jack at the click
+const SPARKS=[[415,339,+1],[657,341,-1]];
+const PANEL={x:195,y:675,w:680,h:210}; // title panel (lettering lights on the strike)
+function strobeOn(t){ if(t<T_STROBE0||t>T_STROBE1)return 0; const k=Math.floor((t-T_STROBE0)*16); const on=hash(k*7+1)>0.45; const sub=((t-T_STROBE0)*16)-k; return on?(1-sub*0.6):0.08; }
+function surgeGate(t){ return (t>=T_SURGE&&t<T_SURGE+T_FLK)?(0.25+0.75*(hash(Math.floor(t*28))>0.42?1:0.15)):1; }
+
+// NEON IGNITION: tubes light as sections kicking on one after another (a fast run along each
+// section, with a dim pre-ignition stutter) — not a creeping front. Order of travel unchanged.
+// The lit sections ARE Jay's lit render (white-hot core, coloured glass, halo), revealed through a
+// per-section mask, with an extra bloom + ignition overshoot so the neon comes in bright.
+const STEADY=0.4;      // share of the ignition bloom that stays on the finished sign (light spill on the wall)
+const BIN=0.36;        // one ignition wave per 0.36 s of the growth timeline
+const SWEEP=0.22;      // a section runs on over ~BIN*SWEEP seconds
+const PRE=0.26;        // stutter window before a section holds
+function buildLive(t){
+  const da=maskA.data, db=maskB.data, n=W*H;
+  const surge=surgeGate(t);
+  const strobe=strobeOn(t);
+  const fk=Math.floor(t*48);
+  for(let i=0;i<n;i++){
+    const f=TM[i*4+2];
+    if(f===0){da[i*4+3]=0;db[i*4+3]=0;continue;}
+    const T0=((TM[i*4]<<8)|TM[i*4+1])/1000*K;
+    let s=0;
+    if(f===1){ if(t<T_STROBE0)s=0; else if(t<T_STROBE1){s=0.4+2.0*strobe;} else {s=1.05+0.3*flicker(t,30,0.5);} }
+    else{
+      const w=Math.floor(T0/BIN), Tw=(w+0.5)*BIN, Tp=Tw+(T0-Tw)*SWEEP, dt=t-Tp;
+      if(dt<-PRE)s=0;
+      else if(dt<0){ const on=hash(fk+w*17)>0.62; s=on?(0.35+0.3*hash(fk*3+w)):0; }
+      else{ s=(1.0+0.6*Math.exp(-dt/0.11))*flicker(t,30,0.07); }
+    }
+    s*=surge;
+    const a1=Math.min(1,s), a2=Math.min(1,Math.max(0,s-1)*1.6);
+    da[i*4]=255;da[i*4+1]=255;da[i*4+2]=255;da[i*4+3]=a1*255;
+    db[i*4]=255;db[i*4+1]=255;db[i*4+2]=255;db[i*4+3]=a2*255;
+  }
+  mAc.getContext('2d').putImageData(maskA,0,0); mBc.getContext('2d').putImageData(maskB,0,0);
+}
+function maskedLit(dst,maskCanvas,blurPx){
+  const c=dst.getContext('2d'); c.clearRect(0,0,W,H);
+  c.drawImage(imgs.lit,0,0);
+  const me=mExtC.getContext('2d'); me.clearRect(0,0,W,H); me.drawImage(maskCanvas,0,0);
+  if(blurPx>0){me.save();me.filter=`blur(${blurPx}px)`;me.drawImage(maskCanvas,0,0);me.restore();}
+  c.globalCompositeOperation='destination-in'; c.drawImage(mExtC,0,0); c.globalCompositeOperation='source-over';
+}
+function lightning(x0,y0,x1,y1,seed,width){
+  ctx.beginPath();ctx.moveTo(x0,y0);const segs=7;
+  for(let i=1;i<=segs;i++){const f=i/segs;const nx=x0+(x1-x0)*f,ny=y0+(y1-y0)*f;const off=(hash(seed*31+i)-0.5)*width*(1-f*0.7);
+    const px=-(y1-y0),py=(x1-x0);const L=Math.hypot(px,py)||1;ctx.lineTo(nx+px/L*off,ny+py/L*off);}
+  ctx.stroke();
+}
+function bez(p0,p1,p2,p3,u){const a=1-u;return [a*a*a*p0[0]+3*a*a*u*p1[0]+3*a*u*u*p2[0]+u*u*u*p3[0], a*a*a*p0[1]+3*a*a*u*p1[1]+3*a*u*u*p2[1]+u*u*u*p3[1]];}
+let fxC=null, CUM=null, DMAX=0;
+function pathLengths(){ CUM=[0]; for(let i=1;i<CABLE_PATH.length;i++){const p=CABLE_PATH[i-1],q=CABLE_PATH[i];CUM.push(CUM[i-1]+Math.hypot(q[0]-p[0],q[1]-p[1]));}
+  DMAX=CUM[CUM.length-1]; for(let i=0;i<CABLE_PATH.length;i++){ if(CABLE_PATH[i][1]>1180){DMAX=CUM[i];break;} } }
+function cordPath(g){ g.beginPath(); for(let i=0;i<CABLE_PATH.length;i++){const p=CABLE_PATH[i]; i?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1]);} }
+// the cord hangs from the jack and runs BEHIND the sign: drawn before the sign stack
+function cordUnderFx(t){
+  if(!CUM)pathLengths();
+  if(!fxC){fxC=document.createElement('canvas');fxC.width=W;fxC.height=H;}
+  const g=fxC.getContext('2d'); g.clearRect(0,0,W,H); let any=false;
+  // 1) the start: one pulse of current runs up the cord from off-screen and hits the jack at the click
+  const pu=lin(t,T_PULSE0,T_CLICK);
+  if(pu>0&&pu<1){ any=true; const d=DMAX*(1-pu);
+    g.save(); cordPath(g); g.lineCap='round';
+    g.setLineDash([80,100000]); g.lineDashOffset=-d; g.lineWidth=10; g.strokeStyle='rgba(160,205,255,0.9)'; g.shadowBlur=22; g.shadowColor='rgba(120,180,255,1)'; g.stroke();
+    g.setLineDash([34,100000]); g.lineDashOffset=-d; g.lineWidth=2.2; g.strokeStyle='rgba(235,245,255,0.95)'; g.shadowBlur=5; g.stroke();
+    g.restore(); }
+  // 2) after the click: current keeps feeding the sign until it strikes
+  const lit=lin(t,T_CLICK,T_CLICK+0.6); const feed=lit*(1-easeInOut(lin(t,T_SURGE-0.3,T_SURGE+0.3)));
+  if(feed>0){ any=true;
+    g.save(); cordPath(g); g.lineCap='round'; g.globalAlpha=feed;
+    g.setLineDash([26,150]); g.lineDashOffset=(t-T_CLICK)*700;
+    g.lineWidth=7; g.strokeStyle='rgba(150,200,255,0.55)'; g.shadowBlur=10; g.shadowColor='rgba(120,180,255,0.9)'; g.stroke();
+    g.lineWidth=2; g.strokeStyle='rgba(225,240,255,0.8)'; g.shadowBlur=4; g.stroke();
+    g.restore(); }
+  if(any){ g.save(); g.globalCompositeOperation='destination-in'; g.drawImage(imgs.cord,0,0); g.restore();
+    ctx.save(); ctx.globalCompositeOperation='screen'; ctx.drawImage(fxC,0,0); ctx.restore(); }
+}
+// the jack hardware sits on the front of the cup: drawn after the sign stack
+function jackOver(t){
+  ctx.drawImage(imgs.jacks,0,0); ctx.drawImage(imgs.jack,0,0);
+  const fl=lin(t,T_CLICK,T_CLICK+0.3);
+  if(fl>0&&fl<1){ const a=1-fl; const r=18+40*easeOut(fl);
+    const gr=ctx.createRadialGradient(PORT[0],PORT[1]+4,0,PORT[0],PORT[1]+4,r);
+    gr.addColorStop(0,`rgba(255,255,255,${0.9*a})`); gr.addColorStop(0.35,`rgba(140,190,255,${0.5*a})`); gr.addColorStop(1,'rgba(0,0,0,0)');
+    ctx.save(); ctx.globalCompositeOperation='lighter'; ctx.fillStyle=gr; ctx.fillRect(PORT[0]-r,PORT[1]+4-r,2*r,2*r); ctx.restore(); }
+}
+// once the sign is lit, the arcs in the cups keep crackling so the finished sign never looks frozen
+function arcsLive(t,amt){
+  if(amt<=0)return; const k=Math.floor(t*14); 
+  for(const [sx,sy,dir] of SPARKS){
+    const on=hash(k*5+dir*3)>0.25?1:0.35; const st=amt*on*(EPM?ACT[dir>0?0:1]:1); if(st<=0.01)continue;
+    const g=ctx.createRadialGradient(sx,sy,0,sx,sy,55);
+    g.addColorStop(0,`rgba(255,255,255,${0.22*st})`);g.addColorStop(0.4,`rgba(${dir>0?'120,180,255':'255,120,160'},${0.14*st})`);g.addColorStop(1,'rgba(0,0,0,0)');
+    ctx.save();ctx.globalCompositeOperation='lighter';ctx.fillStyle=g;ctx.fillRect(sx-80,sy-80,160,160);
+    ctx.strokeStyle=`rgba(255,255,255,${0.55*st})`;ctx.lineWidth=1.4;ctx.shadowBlur=10;ctx.shadowColor=dir>0?'#4aa0ff':'#ff5a8a';
+    const nb=1+(hash(k*11+dir)>0.5?1:0);
+    for(let j=0;j<nb;j++){const ang=(hash(k*13+j*5+dir)-0.5)*1.0;const L=28+30*hash(k*17+j+dir);lightning(sx,sy,sx+dir*Math.cos(ang)*L,sy+Math.sin(ang)*L,k*3+j+dir*7,14);}
+    ctx.restore();}
+}
+// draws the sign stack in plate space onto ctx (shared by the template and the closer)
+function drawSign(t){
+  ctx.drawImage(imgs.unlit,0,0);                       // the switched-off sign is on the wall from frame one
+  const blink=lin(t,T_SURGE+T_FLK,T_SURGE+T_FLK+0.07);
+  const mine=1-blink;
+  if(mine>0){
+    buildLive(t);
+    maskedLit(liveC,mAc,10);   // lit render through the section mask (+ halo spread)
+    maskedLit(ovC,mBc,4);      // ignition overshoot
+    const settle=STEADY+(1-STEADY)*(1-lin(t,T_SURGE,T_SURGE+T_FLK));   // the extra bloom settles to its steady level as the sign strikes
+    ctx.save();ctx.globalAlpha=mine;ctx.drawImage(liveC,0,0);ctx.restore();
+    ctx.save();ctx.globalCompositeOperation='lighter';
+    ctx.filter='blur(26px)';ctx.globalAlpha=mine*0.45*settle;ctx.drawImage(liveC,0,0);
+    ctx.filter='blur(7px)';ctx.globalAlpha=mine*0.35*settle;ctx.drawImage(liveC,0,0);
+    ctx.filter='none';ctx.globalAlpha=mine*0.9;ctx.drawImage(ovC,0,0);
+    ctx.filter='blur(12px)';ctx.globalAlpha=mine*0.9;ctx.drawImage(ovC,0,0);
+    ctx.restore();
+    if(t>T_STROBE1)arcsLive(t,mine);
+    // the title panel lights on the strike (stutters with the rest), before the blink to the real sign
+    // the lettering panel is the LAST SECTION: one quick flicker, then it snaps on clean a beat before the surge
+    const dp=t-T_PANEL; let sp=0;
+    if(dp>=-0.2&&dp<0){ sp=(hash(Math.floor(t*48)+99)>0.6)?0.5:0; }
+    else if(dp>=0){ sp=1+0.45*Math.exp(-dp/0.11); }
+    sp*=surgeGate(t);
+    if(sp>0){ctx.save();ctx.beginPath();ctx.rect(PANEL.x,PANEL.y,PANEL.w,PANEL.h);ctx.clip();
+      ctx.globalAlpha=mine*Math.min(1,sp);ctx.drawImage(imgs.lit,0,0);
+      if(sp>1){ctx.globalCompositeOperation='lighter';ctx.globalAlpha=mine*(sp-1);ctx.drawImage(imgs.lit,0,0);ctx.filter='blur(12px)';ctx.drawImage(imgs.lit,0,0);}
+      ctx.restore();}
+  }
+  if(blink>0){ctx.save();ctx.globalAlpha=blink;ctx.drawImage(imgs.lit,0,0);ctx.restore();
+    ctx.save();ctx.globalCompositeOperation='lighter';
+    ctx.filter='blur(26px)';ctx.globalAlpha=blink*0.45*STEADY;ctx.drawImage(imgs.lit,0,0);
+    ctx.filter='blur(7px)';ctx.globalAlpha=blink*0.35*STEADY;ctx.drawImage(imgs.lit,0,0);
+    ctx.restore();arcsLive(t,blink);}
+  const st=strobeOn(t);
+  if(st>0){const k=Math.floor((t-T_STROBE0)*16);
+    for(const [sx,sy,dir] of SPARKS){
+      const g=ctx.createRadialGradient(sx,sy,0,sx,sy,90*(0.6+st));
+      g.addColorStop(0,`rgba(255,255,255,${0.9*st})`);g.addColorStop(0.3,`rgba(${dir>0?'120,180,255':'255,120,160'},${0.5*st})`);g.addColorStop(1,'rgba(0,0,0,0)');
+      ctx.save();ctx.globalCompositeOperation='lighter';ctx.fillStyle=g;ctx.fillRect(sx-150,sy-150,300,300);
+      ctx.strokeStyle=`rgba(255,255,255,${0.95*st})`;ctx.lineWidth=2.2;ctx.shadowBlur=18;ctx.shadowColor=dir>0?'#4aa0ff':'#ff5a8a';
+      for(let j=0;j<2;j++){const ang=(hash(k*13+j*5)-0.5)*1.2;const L=45+45*hash(k*17+j);lightning(sx,sy,sx+dir*Math.cos(ang)*L,sy+Math.sin(ang)*L,k*3+j,22);}
+      ctx.restore();}
+  }
+  jackOver(t);
+}
+
+
+// ================= DETENTION OPEN v2 — "it's already f***ing buzzing, sparking and throwing s***" =================
+// Dead, broken sign from frame one. The pulse hits the jack at 1.3 and the sign can't light: it buzzes, flickers try and die,
+// current sprays out of the open glass. The words get through in lonely pulses on the riff. On the drop (11.0) it tears off
+// and slams down at an angle. Hangs there dead, spitting, words still pulsing.
+let T_POP=11.0;
+let PULSES=[T_CLICK, 2.6, 3.9, 5.1, T_SURGE, 7.39, 8.45, 8.98, 9.51, 10.57, 12.1, 13.2, 15.4, 18.1, 20.3, 23.6, 25.2, 28.4, 31.0, 33.7, 36.5];   // current runs through the tubes on these
+const PULSE_RUN=0.75;                                                                    // seconds for a pulse to run jack → tips
+const PX_PER_M=1378*0.706, G=9.81*PX_PER_M;
+const P1=[346,366.3], JACK0=[399,449.7], BOOT0=[399,449.7+66];
+const STOP=23*Math.PI/180;
+const COM1=[534.0,547.2], K2_1=147825*0.706*0.706;
+const CAPS={top:[536.7,100.2],rcup:[724.5,363.5],lsh:[435.0,515.3],rsh:[631.3,515.3],ptl:[231.7,693.9],ptr:[833.2,693.9],pbl:[237.3,838.0],pbr:[827.5,838.0]};
+const WALL_CAPS=['top','rcup','lsh','ptl','pbl'];
+const ENDS=[{p:[728.0,607.8],dir:[0.8,0.6],col:'#ff5a8a',core:'255,120,160',T:3.66},{p:[651.7,771.6],dir:[1,0.0],col:'#c070ff',core:'220,150,255',T:6.2},
+  // breaks in the brain (Jay 2026-11-30: "a few more breaks in the brain for the sparks to go out")
+  {p:[449.8,232.2],dir:[0.23,-0.97],col:'#4aa0ff',core:'120,180,255',T:1.75},{p:[497.1,343.8],dir:[0.73,-0.68],col:'#4aa0ff',core:'120,180,255',T:3.78},
+  {p:[620.0,256.2],dir:[0.86,0.51],col:'#ff5a8a',core:'255,120,160',T:4.97},{p:[580.4,351.5],dir:[0.43,-0.9],col:'#ff5a8a',core:'255,120,160',T:3.67},
+  {p:[511.2,303.5],dir:[0.15,-0.99],col:'#4aa0ff',core:'120,180,255',T:4.37}];   // break on the left vessel the word tracers travel (2026-11-30)
+let TLO=1.04,THI=6.29;
+function pend(P,C,K2,c,t_start){
+  const dx=C[0]-P[0], dy=C[1]-P[1]; const d=Math.hypot(dx,dy); const th0=Math.atan2(dx,dy);
+  const a=G*d/(d*d+K2); const dt=0.0005; const th=[],w=[]; let x=th0,v=0; const N=Math.round(8/dt);
+  for(let i=0;i<N;i++){ th.push(x); w.push(v); const acc=-a*Math.sin(x)-c*v; v+=acc*dt; x+=v*dt;
+    if(th0-x>STOP){ x=th0-STOP; v=(v<0)?-v*0.22:v; if(Math.abs(v)<0.08)v=0; } }
+  return {th0,th,w,dt,t_start, at(t){ if(t<t_start)return {rot:0,om:0}; const i=Math.min(th.length-1,Math.floor((t-t_start)/dt)); return {rot:th[i]-th0, om:w[i]}; }};
+}
+let PEN1=null,REV1=[];
+function ensurePend(){ if(PEN1)return; PEN1=pend(P1,COM1,K2_1,2.3,T_POP);
+  for(let i=2;i<PEN1.w.length;i++){ if(PEN1.w[i-1]<-0.3&&PEN1.w[i]>=-0.3&&PEN1.th0-PEN1.th[i]>STOP-0.002) REV1.push(T_POP+i*PEN1.dt); }
+  let lo=1e9,hi=-1; for(let i=0;i<W*H;i++){ if(TM[i*4+2]===0)continue; const T=((TM[i*4]<<8)|TM[i*4+1]); if(T>=65535)continue; if(T<lo)lo=T; if(T>hi)hi=T; } TLO=lo/1000*K; THI=hi/1000*K; }
+function xf(P,rot,slip){ ctx.translate(P[0],P[1]+slip); ctx.rotate(-rot); ctx.translate(-P[0],-P[1]); }
+function slipAt(t){ return t<T_POP?0:6*Math.min(1,(t-T_POP)/0.05); }
+function jolt(t){ let j=0; if(t>=T_POP)j+=Math.exp(-(t-T_POP)/0.14); for(const r of REV1){ if(t>=r)j+=0.5*Math.exp(-(t-r)/0.12); } return j; }
+// how hard the sign is trying: 0 before the current arrives, then on edge, wild at the surge and on the slam
+function agitation(t){ if(EPM)return 0.12; if(t<T_CLICK)return 0; let a=0.45; for(const p of PULSES){ const u=t-p; if(u>=0&&u<0.9)a=Math.max(a,0.45+0.55*Math.exp(-u/0.35)); }
+  if(t>=T_SURGE&&t<T_SURGE+0.6)a=1.0; if(t>=T_POP&&t<T_POP+0.8)a=1.0; return a; }
+// where the current is: the pulse position along the ignition order (in tmap seconds), or null
+function pulsePos(t){ if(EPM)return null; let best=null; for(const p of PULSES){ const u=t-p; if(u>=0&&u<PULSE_RUN+0.1){ best={tau:TLO+(THI-TLO)*(u/PULSE_RUN),u:u,p:p}; } } return best; }
+// per-pixel mask: failed-ignition flickers + the travelling pulse
+function buildMaskDet(t){
+  const da=maskA.data, db=maskB.data, n=W*H; const ag=agitation(t); const fk=Math.floor(t*36); const pp=pulsePos(t);
+  for(let i=0;i<n;i++){
+    const f=TM[i*4+2]; if(f===0){da[i*4+3]=0;db[i*4+3]=0;continue;}
+    const T0=((TM[i*4]<<8)|TM[i*4+1])/1000*K; const w=Math.floor(T0/BIN);
+    let s=0;
+    if(ag>0){ const h=hash(fk+w*17); const thr=1-0.07*ag-(ag>0.9?0.25:0); if(h>thr){ s=0.25+0.6*hash(fk*3+w); if(EPM) s*=ACT[(i%W)<537?0:1]; } }
+    if(pp){ const d=Math.abs(T0-pp.tau); if(d<0.22){ s=Math.max(s,1.0*(1-d/0.22)); } }
+    if(f===1&&ag>0){ s=Math.max(s,(hash(fk*5+3)>0.6?0.8:0)); }
+    const a1=Math.min(1,s), a2=Math.min(1,Math.max(0,s-0.6)*0.8);
+    da[i*4]=255;da[i*4+1]=255;da[i*4+2]=255;da[i*4+3]=a1*255; db[i*4]=255;db[i*4+1]=255;db[i*4+2]=255;db[i*4+3]=a2*255;
+  }
+  mAc.getContext('2d').putImageData(maskA,0,0); mBc.getContext('2d').putImageData(maskB,0,0);
+}
+// the lonely words: when a pulse reaches the panel, the lettering flashes on, then dies with a flicker
+function wordsAmt(t){ if(EPM)return epWords(t); let a=0; for(const p of PULSES){ const u=t-(p+PULSE_RUN); if(u<0||u>0.6)continue; const env=u<0.05?u/0.05:(u<0.22?1:Math.max(0,1-(u-0.22)/0.38)); const fl=u>0.22?(hash(Math.floor(t*45)+Math.floor(p*10))>0.35?1:0.3):1; a=Math.max(a,env*fl); } return a; }
+let sparks=[]; let lastT=-1;
+function emitSparks(t,x,y,dir,n,spd){ for(let i=0;i<n;i++){ const ang=Math.atan2(dir[1],dir[0])+(Math.random()-0.5)*2.4; const v=spd*(0.4+Math.random()); sparks.push({x,y,vx:Math.cos(ang)*v,vy:Math.sin(ang)*v-60*Math.random(),life:0.25+0.45*Math.random(),age:0,b:0.6+0.4*Math.random()}); } }
+function stepSparks(t){ const dt=lastT<0?1/30:Math.max(0,Math.min(0.1,t-lastT)); lastT=t;
+  for(const s of sparks){ s.age+=dt; s.vx+=G*0.35*dt*GDIR[0]; s.vy+=G*0.35*dt*GDIR[1]; s.x+=s.vx*dt; s.y+=s.vy*dt; s.vx*=0.985; }
+  sparks=sparks.filter(s=>s.age<s.life); }
+function drawSparks(){ ctx.save(); ctx.globalCompositeOperation='lighter'; ctx.lineCap='round';
+  for(const s of sparks){ const k=1-s.age/s.life; ctx.strokeStyle=`rgba(255,${200+40*k|0},${120+100*k|0},${0.9*k*s.b})`; ctx.lineWidth=1.2+1.4*k; ctx.beginPath(); ctx.moveTo(s.x,s.y); ctx.lineTo(s.x-s.vx*0.02,s.y-s.vy*0.02); ctx.stroke(); }
+  ctx.restore(); }
+function breakFx(t){   // open glass ends: arcs into the air whenever the sign has current; bursts when a pulse reaches the break
+  const ag=agitation(t); if(ag<=0)return; const k=Math.floor(t*14); const pp=pulsePos(t);
+  for(let e=0;e<ENDS.length;e++){ const E=ENDS[e]; const [x,y]=E.p;
+    let st=0; const h=hash(k*7+e*3); if(h>1-0.45*ag)st=0.5+0.5*ag;
+    if(pp&&Math.abs(pp.tau-E.T)<0.25){ st=1.0; if(Math.abs(pp.tau-E.T)<0.08) emitSparks(t,x,y,E.dir,6,520); }
+    if(EPM){ const u=t-(HOT[e]||-9); st=u<0.3?Math.max(st,1-u/0.3*0.4):0.35*st; }
+    if(st<=0)continue;
+    ctx.save();ctx.globalCompositeOperation='lighter';
+    const g=ctx.createRadialGradient(x,y,0,x,y,44); g.addColorStop(0,`rgba(255,255,255,${0.4*st})`); g.addColorStop(0.5,`rgba(${E.core},${0.2*st})`); g.addColorStop(1,'rgba(0,0,0,0)');
+    ctx.fillStyle=g;ctx.fillRect(x-50,y-50,100,100);
+    ctx.strokeStyle=`rgba(255,255,255,${0.75*st})`;ctx.lineWidth=1.6;ctx.shadowBlur=12;ctx.shadowColor=E.col;
+    const nb=1+(hash(k*11+e)>0.4?1:0)+(st>0.9?1:0);
+    for(let j=0;j<nb;j++){ const base=Math.atan2(E.dir[1],E.dir[0]); const ang=base+(hash(k*13+j*5+e)-0.5)*2.4; const L=22+50*hash(k*17+j+e);
+      lightning(x,y,x+Math.cos(ang)*L,y+Math.sin(ang)*L,k*3+j+e*7,16); }
+    ctx.restore();
+    if(hash(k*19+e)>0.82) emitSparks(t,x,y,E.dir,2,300); }
+  // the cups throw too when it's wild
+  if(ag>0.9){ for(const [sx,sy,dir] of SPARKS){ if(hash(k*23+dir)>0.5) emitSparks(t,sx,sy,[dir,0.2],3,380); } }
+}
+function drawSignDet(t){
+  const ag=agitation(t);
+  ctx.drawImage(imgs.unlit,0,0);
+  if(ag>0){
+    buildMaskDet(t); maskedLit(liveC,mAc,8); maskedLit(ovC,mBc,3);
+    ctx.drawImage(liveC,0,0);
+    ctx.save();ctx.globalCompositeOperation='lighter';
+    ctx.filter='blur(22px)';ctx.globalAlpha=0.5;ctx.drawImage(liveC,0,0);
+    ctx.filter='blur(6px)';ctx.globalAlpha=0.4;ctx.drawImage(liveC,0,0);
+    ctx.filter='none';ctx.globalAlpha=0.8;ctx.drawImage(ovC,0,0);
+    ctx.restore();
+    const wa=wordsAmt(t);
+    if(wa>0){ ctx.save();ctx.beginPath();ctx.rect(PANEL.x,PANEL.y,PANEL.w,PANEL.h);ctx.clip();ctx.globalAlpha=wa;ctx.drawImage(imgs.dead,0,0);
+      ctx.globalCompositeOperation='lighter';ctx.filter='blur(14px)';ctx.globalAlpha=0.35*wa;ctx.drawImage(imgs.dead,0,0);ctx.restore(); }
+    arcsLive(t,ag>0.9?1:(hash(Math.floor(t*9))>0.55?0.7:0));
+    if(EPM)drawTracers(t);
+    breakFx(t);
+  }
+  ctx.drawImage(imgs.jacks,0,0); ctx.drawImage(imgs.jack,0,0);
+}
+let signC=null,sh=null;
+function cordBands(img,dxB,dyB,rot,t){
+  // the cord starts at the boot end and follows it (position AND tilt); below, it lags and straightens under gravity, with a little sway after the slam
+  const yB=BOOT0[1]; const tn=Math.tan(rot); const sway=t>T_POP?9*Math.sin(2*Math.PI*1.1*(t-T_POP))*Math.exp(-(t-T_POP)/0.9):0;
+  for(let y=0;y<H;y+=3){
+    const d=Math.max(0,y-yB); const w=Math.exp(-d/320); const tilt=tn*d*Math.exp(-d/90); const s=sway*Math.sin(Math.PI*Math.min(1,d/900));
+    ctx.drawImage(img,0,y,W,3,dxB*w+tilt+s,y+dyB*w,W,3);
+  }
+}
+function puffs(t){
+  const u=t-T_POP; if(u<0||u>0.9)return;
+  for(const k in CAPS){ const [x,y]=CAPS[k];
+    for(let i=0;i<6;i++){ const h1=hash(i*7+x), h2=hash(i*13+y), h3=hash(i*17+x+y);
+      const ang=h1*Math.PI*2, sp=18+40*h2; const px=x+Math.cos(ang)*sp*u*1.2, py=y+Math.sin(ang)*sp*u-30*u*u;
+      const r=5+34*Math.pow(u,0.6)*(0.6+0.4*h3); const al=0.28*(1-u/0.9);
+      const g=ctx.createRadialGradient(px,py,0,px,py,r); g.addColorStop(0,`rgba(205,185,165,${al})`); g.addColorStop(1,'rgba(205,185,165,0)');
+      ctx.save();ctx.fillStyle=g;ctx.fillRect(px-r,py-r,2*r,2*r);ctx.restore(); } }
+}
+function frame(t){
+  ensurePend(); stepSparks(t);
+  if(SEQ2&&t<T_POP){ imgs.lit=imgs.lit_ok; imgs.unlit=imgs.unlit_ok; } else { imgs.lit=imgs.dead; imgs.unlit=imgs.unlit_det; }   // intact sign until it tears off; after that nothing past a break can ever light
+  const main=ctx; ctx=scene.getContext('2d');
+  ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,W,H);ctx.drawImage(imgs.base,0,0);
+  const A=PEN1.at(t), slip=slipAt(t);
+  const c=Math.cos(-A.rot), s_=Math.sin(-A.rot);
+  const bx=P1[0]+(BOOT0[0]-P1[0])*c-(BOOT0[1]-P1[1])*s_, by=P1[1]+slip+(BOOT0[0]-P1[0])*s_+(BOOT0[1]-P1[1])*c;
+  for(const k of WALL_CAPS){ const [x,y]=CAPS[k]; ctx.drawImage(imgs['cap_'+k],x-14,y-14); }   // only the posts that sit on visible brick (the chair and mic are in front of the wall)
+  cordBands(imgs.cords,bx-BOOT0[0],by-BOOT0[1],A.rot,t); cordBands(imgs.cord,bx-BOOT0[0],by-BOOT0[1],A.rot,t);
+  if(t<T_SURGE){ const save=ctx; cordUnderFx(t); ctx=save; }
+  if(!signC){signC=document.createElement('canvas');signC.width=W;signC.height=H;sh=document.createElement('canvas');sh.width=W;sh.height=H;}
+  const sc_=ctx; ctx=signC.getContext('2d'); ctx.setTransform(1,0,0,1,0,0); ctx.clearRect(0,0,W,H);
+  if(SEQ2&&t<T_POP)drawSignWrong(t); else drawSignDet(t);
+  const jl=jolt(t);
+  if(jl>0.05){ // the slam: a hard flash of everything trying at once, then a stutter
+    const u=t-T_POP; if(u<0.25&&hash(Math.floor(t*40))>0.45){ ctx.save();ctx.globalAlpha=0.6*Math.exp(-u/0.12);ctx.drawImage(imgs.dead,0,0);ctx.restore(); } }
+  drawSparks();
+  ctx=sc_;
+  ctx.save();ctx.translate(9,14);xf(P1,A.rot,slip);ctx.filter='blur(9px)';ctx.globalAlpha=0.38;ctx.globalCompositeOperation='multiply';
+  const shc=sh.getContext('2d');shc.clearRect(0,0,W,H);shc.drawImage(signC,0,0);shc.globalCompositeOperation='source-in';shc.fillStyle='#000';shc.fillRect(0,0,W,H);shc.globalCompositeOperation='source-over';
+  ctx.drawImage(sh,0,0);ctx.restore();
+  const om=Math.abs(A.om); const nb=om>1.2?3:1;
+  for(let k=0;k<nb;k++){ const dtk=nb>1?(k-1)*0.006:0; const Pk=PEN1.at(t+dtk);
+    ctx.save();xf(P1,Pk.rot,slip);ctx.globalAlpha=1/nb;ctx.drawImage(signC,0,0);ctx.restore(); }
+  puffs(t);
+  ctx=main;
+  const k=0; const sc=1+0.055*k; const px=537,py=498;
+  const kick=t>=T_POP?8*Math.exp(-(t-T_POP)/0.25):0; const kx=kick*Math.sin((t-T_POP)*60), ky=kick*Math.cos((t-T_POP)*47);
+  ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,W,H);ctx.translate(px+18*k+kx,py+10*k+ky);ctx.scale(sc,sc);ctx.translate(-px,-py);
+  ctx.drawImage(scene,0,0);ctx.setTransform(1,0,0,1,0,0);
+}
+// ---------- episode mode: the players' living sign, running on the broken one ----------
+// Every spoken word fires one tracer (blue = Jay/left, red = guest/right) down a branch of the inside tree,
+// exactly like the website player (same paths, same order, same speed). Where the glass is broken the
+// tracer dies and the current goes out the break as sparks; now and then it arcs the gap and carries on.
+let EPM=false, GDIR=[0,1], HOT=[], FIRED={}, ACT=[1,1];
+// who is talking right now: 1 while that person's words are firing, fading out over ~half a second after
+function epAct(t){ epInit(); const a=[0,0]; for(const w of EPP.words){ const u=t-w.t; if(u<-0.05||u>1.2)continue; a[w.s]=Math.max(a[w.s], u<0.35?1:Math.exp(-(u-0.35)/0.35)); } return a; }
+const K720=(1254/720)*0.706, OFF720=[94,55], SP=660, COLT=['#0a61f2','#f4053b'], HOTT=['#dbe7ff','#ffe0e6'];
+const GAP2END=[2,3,4,5,0,1,6];   // gap id (player_paths_det.json) -> ENDS index
+let EPP=null;
+function epInit(){ if(EPP)return; const D=window.EPDATA; EPP={L:[],R:[],order:[[],[]],words:D.words};
+  for(const side of ['L','R']){ EPP[side]=D.paths[side].map(p=>({p2d:new Path2D(p.d),len:p.len,cuts:p.cuts,tip:p.tip,tdir:p.tdir})); }
+  [['L',0],['R',1]].forEach(([side,si])=>{ const brain=[],rootp=[]; D.paths[side].forEach((p,k)=>{(p.tip[1]<300?brain:rootp).push(k);});
+    function spread(a){const n=a.length,st=Math.max(1,Math.round(n*0.382)),o=[],used={};let j=0;for(let c=0;c<n;c++){while(used[j])j=(j+1)%n;o.push(a[j]);used[j]=1;j=(j+st)%n;}return o;}
+    const b=spread(brain),r=spread(rootp),a=[];let bi=0,ri=0; while(bi<b.length||ri<r.length){for(let q=0;q<3&&bi<b.length;q++)a.push(b[bi++]); if(ri<r.length)a.push(r[ri++]);} EPP.order[si]=a; });
+  // each word's branch: the player walks its order per speaker
+  const pos=[-1,-1]; EPP.words.forEach((w,i)=>{ const o=EPP.order[w.s]; pos[w.s]=(pos[w.s]+1)%o.length; w.k=o[pos[w.s]]; w.i=i;
+    const P=EPP[w.s?'R':'L'][w.k]; let end=P.len, cut=null;   // 35% of tracers arc across the first gap and run on to the next
+    for(const c of P.cuts){ if(hash(i*7+c.s)<0.35){ w.jump=c; continue; } end=c.s; cut=c; break; }
+    w.end=end; w.cut=cut; w.dies=cut?(cut.s/SP):(P.len/SP); }); }
+function tracerXY(pt){ return [OFF720[0]+pt[0]*K720, OFF720[1]+pt[1]*K720]; }
+function epWords(t){ epInit(); let a=0; for(const w of EPP.words){ const u=t-(w.t+w.dies); if(u<0||u>0.5||!w.cut)continue; a+=0.45*Math.exp(-u/0.18); } return Math.min(0.75,a)*(hash(Math.floor(t*40))>0.3?1:0.4); }
+function drawTracers(t){ epInit();
+  ctx.save(); ctx.translate(OFF720[0],OFF720[1]); ctx.scale(K720,K720); ctx.lineCap='round'; ctx.lineJoin='round';
+  for(const w of EPP.words){ const age=t-w.t; if(age<0)continue; const side=w.s?'R':'L', P=EPP[side][w.k]; const hh=age*SP; if(hh>w.end+300)continue;
+    const cl=Math.min(46,Math.max(16,14+w.d*62)), gap=P.len+400;
+    for(const l of [[cl*2.6,COLT[w.s],5.6,0.32],[cl,COLT[w.s],5.8,1],[Math.max(7,cl*0.38),HOTT[w.s],3,1]]){
+      const st=Math.max(0,hh-l[0]), en=Math.min(hh,w.end); if(en-st<=0.5)continue;
+      ctx.setLineDash([en-st,gap]); ctx.lineDashOffset=-st; ctx.strokeStyle=l[1]; ctx.lineWidth=l[2]; ctx.globalAlpha=l[3]; ctx.stroke(P.p2d); }
+    // arcing the gap: a flash at the break as the head passes, no burst
+    if(w.jump){ const u=hh-w.jump.s; if(u>=0&&u<40){ const e=GAP2END[w.jump.g]; if(e!=null&&(HOT[e]||-9)<t-0.3)HOT[e]=t;
+        const q=w.jump.pt; ctx.setLineDash([]); ctx.globalAlpha=0.9*(1-u/40); ctx.strokeStyle='#fff'; ctx.lineWidth=1.4; ctx.shadowBlur=8; ctx.shadowColor=COLT[w.s];
+        for(let z=0;z<2;z++){ let x=q[0],y=q[1]; ctx.beginPath(); ctx.moveTo(x,y); for(let j=0;j<4;j++){ x+=(hash(w.i*31+z*7+j+Math.floor(t*30))-0.5)*9; y+=(hash(w.i*37+z*11+j+Math.floor(t*30))-0.5)*9; ctx.lineTo(x,y);} ctx.stroke(); } ctx.shadowBlur=0; } }
+    const past=hh-w.end;
+    if(past>0&&past<300){ const fz=1-past/300;
+      ctx.setLineDash([46,gap]); ctx.lineDashOffset=46-w.end; ctx.strokeStyle=COLT[w.s]; ctx.lineWidth=4.6; ctx.globalAlpha=0.55*fz; ctx.stroke(P.p2d);
+      if(w.cut){ // the current goes out the broken glass: a burst of sparks on the frame it arrives, then the break stays hot for a beat
+        const e=GAP2END[w.cut.g], E=ENDS[e]; const key=w.i;
+        if(!FIRED[key]){ FIRED[key]=1; HOT[e]=t; const [x,y]=E.p; const save=ctx; ctx=signCtx(); emitSparks(t,x,y,E.dir,14,540); ctx=save; }
+      } else if(past<170){ ctx.setLineDash([]); const p=P;
+        for(let z=0;z<3;z++){ if(hash(w.i*13+z+Math.floor(t*30))<0.35)continue; let ang=Math.atan2(p.tdir[1],p.tdir[0])+(hash(w.i*17+z)-0.5)*1.6, x=p.tip[0], y=p.tip[1];
+          ctx.beginPath(); ctx.moveTo(x,y); for(let q=0;q<3;q++){ const stp=3+hash(w.i+z*5+q+Math.floor(t*30))*4, jt=(hash(w.i*3+z*7+q+Math.floor(t*30))-0.5)*5; x+=Math.cos(ang)*stp-Math.sin(ang)*jt; y+=Math.sin(ang)*stp+Math.cos(ang)*jt; ctx.lineTo(x,y); }
+          ctx.strokeStyle=z===0?COLT[w.s]:HOTT[w.s]; ctx.lineWidth=z===0?1.9:1.3; ctx.globalAlpha=fz*(0.6+0.4*hash(w.i+z)); ctx.stroke(); } } }
+  }
+  ctx.restore(); ctx.globalAlpha=1; ctx.setLineDash([]); }
+function signCtx(){ return ctx; }
+// ---------- sequence 2 (Jay 2026-12-01): the regular open plays perfect, THEN the sign fails ----------
+// 0–11.3 the approved regular open. From 11.3 the lit sign starts dropping sections and spitting at the cups,
+// at T_POP it tears off and slams (the Detention physics), then hangs dead with the lonely pulses on the riff.
+let SEQ2=false; const T_WRONG=12.957;   // the finished cover holds a full bar before it goes wrong (Jay 2026-12-01: stretch it)
+function buildDropMask(t,ag){ const da=maskA.data, n=W*H, fk=Math.floor(t*30);
+  for(let i=0;i<n;i++){ const f=TM[i*4+2]; if(f===0){da[i*4+3]=0;continue;}
+    const T0=((TM[i*4]<<8)|TM[i*4+1])/1000*K; const w=Math.floor(T0/BIN);
+    const h=hash(fk+w*17+5); const drop=(h>1-0.6*ag)?(0.75+0.25*hash(fk*3+w)):0;
+    da[i*4]=255;da[i*4+1]=255;da[i*4+2]=255;da[i*4+3]=drop*255; }
+  mAc.getContext('2d').putImageData(maskA,0,0); }
+function drawSignWrong(t){
+  drawSign(t);
+  if(t<T_WRONG)return;
+  const ag=lin(t,T_WRONG,T_POP);
+  // sections drop out (the switched-off glass shows through), more and more
+  buildDropMask(t,ag); const g=liveC.getContext('2d'); g.setTransform(1,0,0,1,0,0); g.clearRect(0,0,W,H); g.drawImage(mAc,0,0); g.globalCompositeOperation='source-in'; g.drawImage(imgs.unlit_ok,0,0); g.globalCompositeOperation='source-over';
+  ctx.save(); ctx.globalAlpha=0.95; ctx.drawImage(liveC,0,0); ctx.restore();
+  // the cups go wild and start throwing
+  arcsLive(t,0.6+0.4*ag); const k=Math.floor(t*14);
+  for(const [sx,sy,dir] of SPARKS){ if(hash(k*23+dir)>0.75-0.4*ag) emitSparks(t,sx,sy,[dir,0.2],2+Math.round(3*ag),380); }
+  // last tenth: an overload flash
+  const u=t-(T_POP-0.12); if(u>0){ ctx.save(); ctx.globalCompositeOperation='lighter'; ctx.globalAlpha=0.5*Math.min(1,u/0.08); ctx.drawImage(imgs.lit_ok,0,0); ctx.filter='blur(14px)'; ctx.drawImage(imgs.lit_ok,0,0); ctx.restore(); }
+}
+window.draw=function(mode,t){
+  if(mode==='seq2'){ if(!SEQ2){ SEQ2=true; T_POP=13.652; PULSES=[T_CLICK, 2.6, 3.9, 5.1, T_SURGE, 7.39, 8.45, 9.51, 13.652, 15.047, 17.624, 19.691, 22.802]; PEN1=null; REV1=[]; } if(t<=0.001){sparks=[];lastT=-1;} frame(t); return; }
+  if(mode==='ep'){ EPM=true; ensurePend(); const tt=t+22.0; const A=PEN1.at(tt); GDIR=[-Math.sin(A.rot),Math.cos(A.rot)]; ACT=epAct(t); if(t<=0.001){sparks=[];FIRED={};HOT=[];lastT=-1;} frame(tt); return; }
+  frame(mode==='loop'?t+12.0:t); };
+</script></body></html>
