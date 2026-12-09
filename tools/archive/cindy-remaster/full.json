@@ -1,0 +1,90 @@
+{
+ "folder": "ep170",
+ "number": 170,
+ "title": "Breaking the Cycle",
+ "subtitle": "Cindy Benezra's Journey of Healing and Empowerment",
+ "guest": "Cindy Benezra",
+ "guestShort": "Cindy",
+ "speakers": [
+  "Jay",
+  "Cindy Benezra"
+ ],
+ "youtube": "6FIKqQN5hSk",
+ "audio": "https://hosting-media.riverside.com/media/clips/6b19c3a5e20c3041b9713fdf/the-tragedy-academy-podcast-2026-12-9__21-9-58.mp3",
+ "video": "https://hosting-media.riverside.com/media/clips/6b19c3a5e20c3041b9713fdf/the-tragedy-academy-podcast-2026-12-9__21-9-58.mp4",
+ "page": "https://www.thetragedyacademy.com/breaking-the-cycle-cindy-benezras-journey-of-healing-and-empowerment-1/",
+ "blurb": "How do you build a life of your own after growing up in a home where you were not safe? Cindy Benezra on surviving, writing Under the Orange Blossoms, and breaking the cycle.",
+ "note": "Content note: childhood sexual abuse, family violence, and trauma.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Author · Speaker · Survivor advocate",
+  "bio": "Cindy Benezra is the author of Under the Orange Blossoms, a memoir about her experience of childhood abuse and its aftermath. She is a speaker and advocate for survivors.",
+  "book": [
+   "Under the Orange Blossoms",
+   "https://cindytalks.com/under-the-orange-blossoms/"
+  ],
+  "links": [
+   [
+    "CindyTalks",
+    "https://cindytalks.com/"
+   ],
+   [
+    "Instagram",
+    "https://www.instagram.com/cindybenezra"
+   ],
+   [
+    "Facebook",
+    "https://www.facebook.com/cindybenezraauthor"
+   ]
+  ],
+  "profile": "https://www.thetragedyacademy.com/guests/cindy-benezra/"
+ },
+ "resources": {
+  "links": [
+   [
+    "Under the Orange Blossoms",
+    "Cindy's memoir · cindytalks.com",
+    "https://cindytalks.com/under-the-orange-blossoms/"
+   ],
+   [
+    "CindyTalks",
+    "Cindy's official website",
+    "https://cindytalks.com/"
+   ]
+  ],
+  "help": {
+   "name": "RAINN National Sexual Assault Hotline",
+   "number": "1-800-656-HOPE (4673)",
+   "tel": "+18006564673",
+   "notes": "Free, confidential, 24/7. Talk to a trained staff member by phone or chat online.",
+   "url": "https://rainn.org/",
+   "urlLabel": "rainn.org"
+  }
+ },
+ "more": [
+  {
+   "tag": "BREAKING CYCLES",
+   "title": "Special Rerelease: Susan Gold – Breaking Cycles, Finding Freedom, and Transforming Trauma",
+   "url": "https://www.thetragedyacademy.com/special-rerelease-susan-gold-breaking-cycles-finding-freedom-and-transforming-trauma/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "HEALING FROM TRAUMA",
+   "title": "Roots of Healing: Breaking Free from Trauma with Hannah Spanke",
+   "url": "https://www.thetragedyacademy.com/roots-of-healing-breaking-free-from-trauma-with-hannah-spanke/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "FORGIVENESS",
+   "title": "The Art of Forgiveness with Dara McKinley",
+   "url": "https://www.thetragedyacademy.com/the-art-of-forgiveness-with-dara-mckinley/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "REMASTERED",
+   "title": "How to Breathe While Suffocating: Addiction, Recovery & Radical Self-Love with Bruce W. Brackett",
+   "url": "https://www.thetragedyacademy.com/how-to-breathe-while-suffocating-addiction-recovery-radical-self-love-with-bruce-w-brackett/",
+   "img": "https://hosting-media.riverside.com/media/podcasts/10c80b0f-bba1-4e2c-9659-7d01a7193272/episodes/ef010be6-4945-4509-a00f-abce4980dae7/images/7aa33723-9fa1-44e7-9e19-53f112857db3.jpeg"
+  }
+ ]
+}
