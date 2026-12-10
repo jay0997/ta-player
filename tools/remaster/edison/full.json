@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 51, "episode": "EP169", "archiveId": "d707bebf-249b-4f11-ac58-2e37237be943",
+  "oldPage": "https://www.thetragedyacademy.com/resilience-reinvention-edison-jakupis-story/",
+  "gary": false, "room": false,
+  "notes": "Solo Jay. Gary decided no: the episode text says Edison 'joins Jay' and Gary is never mentioned or heard. No links in the show notes, so the guest card and resources are empty. Number 169 is from the queue (the page shows none). The conversation sounds like the 2021 recording (Edison talks about his season one, Jay brings up the Andrew Nethery episode), and the EP031 page carries the same copy, so this may be a rerelease of EP031 (archive edison21); EP031 is kept out of 'more'.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 169,
+ "title": "Resilience & Reinvention",
+ "subtitle": "Edison Jakupi's Story",
+ "guest": "Edison Jakupi",
+ "guestShort": "Edison",
+ "speakers": ["Jay", "Edison Jakupi"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Edison Jakupi's family left Kosovo with nothing and built a whole new life from zero, his dad singing for the Albanian community to keep them going. Now Edison tells other people's stories on Questionable Behavior, and he's building something big enough to reach back home.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Host, Questionable Behavior",
+  "bio": "Edison Jakupi is the host of Questionable Behavior, a podcast featuring conversations with musicians and other creative people. He came to the United States as a refugee from Kosovo.",
+  "links": []
+ },
+ "resources": {"links": []},
+ "more": [
+  {"tag": "IMMIGRANT STORIES", "title": "Navigating the Immigrant Experience: A Conversation with Krishnni Khanna", "url": "https://www.thetragedyacademy.com/navigating-the-immigrant-experience-a-conversation-with-krishnni-khanna/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "STARTING OVER", "title": "An Immigrant's Journey: From Basketball Star in Colombia to Street Baller in NYC", "url": "https://www.thetragedyacademy.com/an-immigrants-journey-from-basketball-star-in-colombia-to-street-baller-in-nyc/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "CULTURE & IDENTITY", "title": "Special Guest: Andrew Nethery - BURY US! A PUNK ROCK UPRISING", "url": "https://www.thetragedyacademy.com/special-guest-andrew-nethery-bury-us-a-punk-rock-uprising/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "MUSIC", "title": "Resilience and Creativity: A Conversation with Dani Meza of The Crushed Velvets", "url": "https://www.thetragedyacademy.com/resilience-and-creativity-a-conversation-with-dani-meza-of-the-crushed-velvets/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
