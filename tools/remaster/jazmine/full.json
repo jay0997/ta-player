@@ -1,0 +1,30 @@
+{
+ "kit": {
+  "queue": 112, "episode": "EP003", "archiveId": "060a885f-7415-45a1-ad6b-a6e2406982f0",
+  "oldPage": "https://www.thetragedyacademy.com/journey-of-resilience-jazmine-browns-empowering-story/",
+  "gary": false, "room": false,
+  "notes": "Solo Jay with Jazmine Brown. Gary not on: show notes say only Jay and the words never mention Gary. The old show notes name Just Jazz on YouTube and @TheRealJazBrown but give no URLs, so no guest links or resources until the publish copy adds verified ones. Left out the suicide, race and therapist-matching stretches and the crude bits.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 3,
+ "title": "Journey of Resilience",
+ "subtitle": "Jazmine Brown on Family, Foster Care & Asking for a Hug",
+ "guest": "Jazmine Brown",
+ "guestShort": "Jazmine",
+ "speakers": ["Jay", "Jazmine Brown"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Jazmine Brown started life in a hospital and was adopted by the nurse who cared for her. Asking for hugs out loud, dark humor, never being treated like a challenge, and embracing your inner Elmo.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Host, Just Jazz",
+  "bio": "Jazmine Brown hosts Just Jazz, a podcast and YouTube channel featuring conversations about adversity and personal experience. She brings candor and humor to discussions of her own life and the lives of her guests.",
+  "links": []
+ },
+ "resources": {"links": []},
+ "more": [
+  {"tag": "HUMOR", "title": "Cam F. Awesome: Embracing Adversity with Humor", "url": "https://www.thetragedyacademy.com/cam-f-awesome-embracing-adversity-with-humor/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "SELF-IMAGE", "title": "Olivia Blair - Body Dysmorphia", "url": "https://www.thetragedyacademy.com/olivia-blair-body-dysmorphia/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "ADVERSITY", "title": "Overcoming Adversity: Ryan McCarthy's Inspirational Story", "url": "https://www.thetragedyacademy.com/overcoming-adversity-ryan-mccarthys-inspirational-story/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
