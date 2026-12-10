@@ -1,0 +1,30 @@
+{
+ "kit": {
+  "queue": 104, "episode": "EP082", "archiveId": "fbfb153a-1796-4817-a8ca-1161abdd66ee",
+  "oldPage": "https://www.thetragedyacademy.com/exploring-mentalism-martial-arts-and-self-discovery-with-jon-pritchard/",
+  "gary": true, "room": false,
+  "notes": "Gary co-hosts: show notes say Jon 'joins Jay and Gary', and Jay opens with 'well Gary is here' (0:52); Jon addresses Gary later (25:03, 64:21). Separate Jay/guest tracks, Gary on the host side. One guest link from the show notes (website, also spoken as icanreadminds.com).",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 82,
+ "title": "Mentalism, Martial Arts & Self-Discovery",
+ "subtitle": "The Person Behind the Persona",
+ "guest": "Jon Pritchard",
+ "guestShort": "Jon",
+ "speakers": ["Jay", "Jon Pritchard"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Mentalist Jon Pritchard sits down with Jay and Gary to pull apart the stage character and the man behind it. Accents, superstitious pigeons, Wing Chun boundaries, and why excuses will always be cheaper than action.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Mentalist · Author · Speaker · Martial Artist",
+  "bio": "Jon Pritchard is a professional mentalist, author, speaker and martial artist. His work includes performance and communication training for companies.",
+  "links": [["Website", "https://www.icanreadminds.com/"]]
+ },
+ "resources": {"links": [["I Can Read Minds", "Jon's performances, keynotes and corporate training", "https://www.icanreadminds.com/"]]},
+ "more": [
+  {"tag": "THE MIND", "title": "Unlocking the Mind: A Conversation with Memory Champion John Graham", "url": "https://www.thetragedyacademy.com/unlocking-the-mind-a-conversation-with-memory-champion-john-graham/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "MARTIAL ARTS", "title": "Belts, Bali, & Business: Nico Verresen's Path from Champion to Coach", "url": "https://www.thetragedyacademy.com/belts-bali-business-nico-verresens-path-from-champion-to-coach/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "PERSONA", "title": "Behind the Mask: Aaron Gold's Journey of Comedy and Candidness", "url": "https://www.thetragedyacademy.com/behind-the-mask-aaron-golds-journey-of-comedy-and-candidness/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
