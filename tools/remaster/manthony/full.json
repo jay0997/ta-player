@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 108, "episode": "EP041", "archiveId": "99833f21-7846-469e-97dd-f82f632a90ee",
+  "oldPage": "https://www.thetragedyacademy.com/special-guest-michael-anthony-think-unbroken/",
+  "gary": false, "room": false,
+  "notes": "Solo Jay with Michael Anthony (Michael Unbroken). Gary not on: show notes say only Jay and the words never mention Gary. The old show notes name Think Unbroken and @michaelunbroken but give no URLs, so no guest links or resources until the publish copy adds verified ones. Notes flag childhood abuse content; copy keeps the abuse details out.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 41,
+ "title": "Think Unbroken",
+ "subtitle": "Michael Anthony on Trauma, Letting Go & Taking Action",
+ "guest": "Michael Anthony",
+ "guestShort": "Michael",
+ "speakers": ["Jay", "Michael Anthony"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Michael Anthony survived a childhood nobody should have to, then built Think Unbroken out of what he learned. Forgiveness versus letting go, why indecision is a decision, and the boxes that keep us safe until they trap us.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Author, coach · Host, Think Unbroken",
+  "bio": "Michael Anthony, known as Michael Unbroken, is an author, coach, and host of Think Unbroken. He writes and speaks about his experience with childhood trauma and personal change.",
+  "links": []
+ },
+ "resources": {"links": []},
+ "more": [
+  {"tag": "TRAUMA", "title": "Susan Gold: Wake Up Little Susie, Trauma Through a Child's Eyes", "url": "https://www.thetragedyacademy.com/susan-gold-wake-up-little-susie-trauma-through-a-childs-eyes/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "CHILDHOOD", "title": "Special Guest: Christine Twyman - We're All Traumatized Children", "url": "https://www.thetragedyacademy.com/special-guest-christine-twyman-were-all-traumatized-children/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "FORGIVENESS", "title": "The Art of Forgiveness with Dara McKinley", "url": "https://www.thetragedyacademy.com/the-art-of-forgiveness-with-dara-mckinley/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "HEALING", "title": "Roots of Healing: Breaking Free from Trauma with Hannah Spanke", "url": "https://www.thetragedyacademy.com/roots-of-healing-breaking-free-from-trauma-with-hannah-spanke/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
