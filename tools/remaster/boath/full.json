@@ -1,0 +1,89 @@
+{
+ "kit": {
+  "queue": 64,
+  "episode": "EP039",
+  "archiveId": "a1c8b0cf-8afb-4f64-a9b0-f844452787c0",
+  "oldPage": "https://www.thetragedyacademy.com/exploring-the-unknown-a-conversation-on-astrophotography-and-deep-space-with-damien-boath/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Damien only. Gary decided no: show notes say Damien 'joins Jay' (footer 'Hosted by Jay Hicks.'), and Gary is never named or heard in the words (archive meta listed Gary as a host label only). Hand-marked turns lump some of Jay's lines onto the guest track, so a couple of lessons may be Jay's. Two guest links (Instagram, YouTube) from the show notes. Post-roll apparel sponsor read left out.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 39,
+ "title": "Exploring the Unknown",
+ "subtitle": "Damien Boath on Astrophotography, Deep Space & the Tooth Pelican",
+ "guest": "Damien Boath",
+ "guestShort": "Damien",
+ "speakers": [
+  "Jay",
+  "Damien Boath"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "It started with a tooth-collecting pelican mailed all the way from Australia. Damien Boath takes us from kangaroos and Florida's reputation to the patience it takes to photograph deep space, one cloudy night at a time.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Astrophotographer · Early listener",
+  "bio": "Damien Boath is an Australian astrophotography enthusiast and an early listener of The Tragedy Academy. He helped bring the show's Tooth Pelican joke into the physical world.",
+  "links": [
+   [
+    "Instagram",
+    "https://www.instagram.com/damien.boath/"
+   ],
+   [
+    "YouTube",
+    "https://www.youtube.com/c/DamienBoath/videos"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Damien Boath on Instagram",
+    "His astrophotography",
+    "https://www.instagram.com/damien.boath/"
+   ],
+   [
+    "Damien Boath on YouTube",
+    "Videos from Damien",
+    "https://www.youtube.com/c/DamienBoath/videos"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "PHOTOGRAPHY",
+   "title": "Capturing True Essence: The Power of Photography with Elizabeth Snyder",
+   "url": "https://www.thetragedyacademy.com/capturing-true-essence-the-power-of-photography-with-elizabeth-snyder/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "FLORIDA",
+   "title": "Pirate Broadcast: Tragedy Academy Hijacks Florida Men on Florida Man",
+   "url": "https://www.thetragedyacademy.com/pirate-broadcast-tragedy-academy-hijacks-florida-men-on-florida-man/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "NATURE",
+   "title": "Help Ancient Sharks Save Living Sharks with Jeffrey Heim of SHRKco",
+   "url": "https://www.thetragedyacademy.com/help-ancient-sharks-save-living-sharks-with-jeffrey-heim-of-shrkco/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "SCIENCE & WONDER",
+   "title": "Bridging Spirituality and Science with Crystal Cassidy",
+   "url": "https://www.thetragedyacademy.com/bridging-spirituality-and-science-with-crystal-cassidy/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
