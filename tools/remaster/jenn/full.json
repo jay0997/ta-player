@@ -1,0 +1,69 @@
+{
+ "kit": {
+  "queue": 67,
+  "episode": "EP174",
+  "archiveId": "50cce0bf-db85-4eae-87de-1667f00aa574",
+  "oldPage": "https://www.thetragedyacademy.com/from-wine-culture-to-wake-up-call-jenns-realignment/",
+  "gary": false,
+  "room": false,
+  "notes": "Solo Jay with Jenn. Gary decided no: show notes say Jenn 'joins Jay' (footer 'Hosted by Jay Hicks.'), archive host labels are Jay only, and Gary is never named or heard in the words. Episode number 174 taken from the queue (the old page has no number). No guest links: the show notes give Instagram handles (@jenn_bouler, @jenn_b_spin, @jenn_walks_dogs) but no URLs, so the guest card and resources have none. Two lessons are Jay's lines (puzzle piece, hiding the most). 'I came for my kids and I stayed for me' is Jenn repeating what a woman told her at a meeting. Recovery is the subject and stays in.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 174,
+ "title": "From Wine Culture to Wake-Up Call",
+ "subtitle": "Jenn Bouler on Sobriety, Motherhood & a High Bottom",
+ "guest": "Jenn Bouler",
+ "guestShort": "Jenn",
+ "speakers": [
+  "Jay",
+  "Jenn Bouler"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "You can keep a career, raise a kid and look like you're handling everything while quietly planning your life around the next drink. Jenn Bouler on wine-mom culture, a high bottom, and the sober life she built for herself.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Indoor cycling instructor · Dog-walking business owner",
+  "bio": "Jenn Bouler is a Tampa-based mother, sales representative, indoor cycling instructor and dog-walking business owner. She shares her personal experience with sobriety and rebuilding a life that feels like her own.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "RECOVERY",
+   "title": "Recovered On Purpose: From Addiction to a Life of Purpose with Adam Gunton",
+   "url": "https://www.thetragedyacademy.com/recovered-on-purpose-from-addiction-to-a-life-of-purpose-with-adam-gunton/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "RECOVERY",
+   "title": "How to Breathe While Suffocating: Addiction, Recovery & Radical Self-Love with Bruce W. Brackett",
+   "url": "https://www.thetragedyacademy.com/how-to-breathe-while-suffocating-addiction-recovery-radical-self-love-with-bruce-w-brackett/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "ADDICTION",
+   "title": "Breaking the Chains: Addiction, Perspective & The Power of Self-Redefinition",
+   "url": "https://www.thetragedyacademy.com/breaking-the-chains-addiction-perspective-the-power-of-self-redefinition/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MOTHERHOOD",
+   "title": "Heather Jess - Momma Squad",
+   "url": "https://www.thetragedyacademy.com/heather-jess-momma-squad/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
