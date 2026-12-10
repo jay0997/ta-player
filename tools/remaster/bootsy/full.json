@@ -1,0 +1,30 @@
+{
+ "kit": {
+  "queue": 52, "episode": "EP167", "archiveId": "1894fb29-0a2a-4381-a8a9-ce7185e9dec1",
+  "oldPage": "https://www.thetragedyacademy.com/the-blue-collar-mystic-bootsy-greenwood/",
+  "gary": false, "room": false,
+  "notes": "Solo Jay with Bootsy (Riverside separate tracks). Gary decided no: the episode text says Bootsy 'joins Jay' and Gary is never mentioned or heard. Number 167 is from the queue (the page shows none). One link from the show notes (website); Reality Transurfing is discussed but has no link there, so none added. Two lessons are Jay's.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 167,
+ "title": "The Blue Collar Mystic",
+ "subtitle": "Comedy, Pendulums & Being Your Own Flavor",
+ "guest": "Bootsy Greenwood",
+ "guestShort": "Bootsy",
+ "speakers": ["Jay", "Bootsy Greenwood"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Bootsy Greenwood grew up Pentecostal in west Georgia and came out the other side a comedian, musician and Blue Collar Mystic. Reality Transurfing's pendulums, losing yourself to a group, spiritual bypassing, and why everything tastes better when you're your own seasoning.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Comedian · The Blue Collar Mystic",
+  "bio": "Owen Hunt, also known as Bootsy Greenwood, is a comedian, creator and the voice behind The Blue Collar Mystic. His work brings together humor, philosophy and personal development.",
+  "links": [["Website", "https://bootsygreenwood.com"]]
+ },
+ "resources": {"links": [["Bootsy Greenwood", "Comedy, music and The Blue Collar Mystic", "https://bootsygreenwood.com"]]},
+ "more": [
+  {"tag": "SPIRITUALITY", "title": "Bridging Spirituality and Science with Crystal Cassidy", "url": "https://www.thetragedyacademy.com/bridging-spirituality-and-science-with-crystal-cassidy/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "COMEDY", "title": "Navigating Creative Chaos: From Letterman to Unlikely Discoveries with Steve Young", "url": "https://www.thetragedyacademy.com/navigating-creative-chaos-from-letterman-to-unlikely-discoveries-with-steve-young/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "CONSCIOUSNESS", "title": "Creativity, Consciousness & the Breath Between: A Conversation with Leo Marrs", "url": "https://www.thetragedyacademy.com/creativity-consciousness-the-breath-between-a-conversation-with-leo-marrs/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
