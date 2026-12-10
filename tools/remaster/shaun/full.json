@@ -1,0 +1,74 @@
+{
+ "kit": {
+  "queue": 24,
+  "episode": "EP152",
+  "archiveId": "39549716-de85-48a2-b840-5476f520a262",
+  "oldPage": "https://www.thetragedyacademy.com/the-ripped-grandpa-shaun-hadsall-on-fitness-family-and-finding-purpose/",
+  "gary": false,
+  "room": false,
+  "notes": "Solo Jay: show notes say Shaun joins Jay, and Gary is never named or heard in the words. One guest link from the show notes. Left out the hormone, TRT and 'maid study' bits as unsourced health/science claims.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 152,
+ "title": "The Ripped Grandpa",
+ "subtitle": "Shaun Hadsall on Fitness, Family, and Finding Purpose",
+ "guest": "Shaun Hadsall",
+ "guestShort": "Shaun",
+ "speakers": [
+  "Jay",
+  "Shaun Hadsall"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Shaun Hadsall got fit for the people he wants to be around for. A custody battle, a fitness contest that changed his direction, ten grandkids, and why your environment beats willpower.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Fitness coach · The Ripped Grandpa",
+  "bio": "Shaun Hadsall, known as The Ripped Grandpa, is a fitness coach, author, and founder of Get Lean After 40.",
+  "links": [
+   [
+    "The Ripped Grandpa",
+    "http://TheRippedGrandpa.com"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "The Ripped Grandpa",
+    "Shaun's site and coaching",
+    "http://TheRippedGrandpa.com"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "FITNESS",
+   "title": "Fighter's Philosophy: How Bobby Maximus Knocks Out Fear with Kindness",
+   "url": "https://www.thetragedyacademy.com/fighters-philosophy-how-bobby-maximus-knocks-out-fear-with-kindness/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "FATHERHOOD",
+   "title": "Overcoming Obstacles and Self-Discovery as a Single Father: A Conversation with Kent Lawlor",
+   "url": "https://www.thetragedyacademy.com/overcoming-obstacles-and-self-discovery-as-a-single-father-a-conversation-with-kent-lawlor/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "RECOVERY",
+   "title": "Recovered On Purpose: From Addiction to a Life of Purpose with Adam Gunton",
+   "url": "https://www.thetragedyacademy.com/recovered-on-purpose-from-addiction-to-a-life-of-purpose-with-adam-gunton/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
