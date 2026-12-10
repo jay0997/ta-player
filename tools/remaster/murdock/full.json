@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 80, "episode": "EP050", "archiveId": "fdda6e66-a179-479f-a97e-675dd74d79d4",
+  "oldPage": "https://www.thetragedyacademy.com/ufc-fighter-vince-murdock-fighting-through-a-traumatic-brain-disorder/",
+  "gary": true, "room": false,
+  "notes": "Gary co-hosts: show notes say Vince 'joins Jay and Gary'; Jay opens 'Vince Murdock joined here today with Gary' (1:43) and later 'Gary, do you have any questions' (54:42). Jay / guest tracks, hand-marked (host lines often land on the guest track). One guest link (Instagram) from the show notes. Marijuana/big-pharma/psychedelics stretch kept out of lessons and copy.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 50,
+ "title": "Fighting Through a Brain Disorder",
+ "subtitle": "UFC Fighter Vince Murdock on Moyamoya, Comebacks & Fatherhood",
+ "guest": "Vince Murdock",
+ "guestShort": "Vince",
+ "speakers": ["Jay", "Vince Murdock"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Vince Murdock got pulled from a fight and told he probably wouldn't live long. Brain surgery, a knee injury on The Ultimate Fighter, a car hitting him on his bike, and the whole time one goal: show his son how you handle it.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Professional mixed martial artist",
+  "bio": "Vince Murdock is a professional mixed martial artist who competed on The Ultimate Fighter. He has moyamoya disease and returned to fighting after brain surgery.",
+  "links": [["Instagram", "https://www.instagram.com/vincemurdock/"]]
+ },
+ "resources": {"links": [["Vince Murdock on Instagram", "Follow Vince", "https://www.instagram.com/vincemurdock/"]]},
+ "more": [
+  {"tag": "FIGHTERS", "title": "The Transformative Journey of Fighter Jordan Delagrange", "url": "https://www.thetragedyacademy.com/the-transformative-journey-of-fighter-jordan-delagrange/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "UFC", "title": "Ultimate Fighter Kelvin Gastelum", "url": "https://www.thetragedyacademy.com/ultimate-fighter-kelvin-gastelum/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "FIGHT MINDSET", "title": "Fighter's Philosophy: How Bobby Maximus Knocks Out Fear with Kindness", "url": "https://www.thetragedyacademy.com/fighters-philosophy-how-bobby-maximus-knocks-out-fear-with-kindness/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "PARENTING", "title": "Enhancing Parental Guidance: Building Strong Identities in Children with M. Aurelias Higgs", "url": "https://www.thetragedyacademy.com/enhancing-parental-guidance-building-strong-identities-in-children-with-m-aurelias-higgs/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
