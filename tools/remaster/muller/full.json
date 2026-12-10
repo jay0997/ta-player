@@ -1,0 +1,101 @@
+{
+ "kit": {
+  "queue": 62,
+  "episode": "EP066",
+  "archiveId": "1462d7c4-5563-4966-82be-f27ff9b559b8",
+  "oldPage": "https://www.thetragedyacademy.com/dr-margit-muller-nlp-falconry/",
+  "gary": true,
+  "room": false,
+  "notes": "Gary decided yes: show notes say Margit 'joins Jay Hicks and Gary DeFranco' and 'Margit, Jay, and Gary discuss', and Gary is heard (Jay: 'gary what's going on my man' 1:28; Margit: 'gary, you had a question' 8:23). Archive speaker turns were hand-marked and lump Jay/Gary into the guest track in places; one lesson is Jay's line (animals and the now). Role says 'at the time' per the notes. Links are the four from the show notes. Post-roll sponsor read left out.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 66,
+ "title": "NLP & Falconry",
+ "subtitle": "Dr. Margit Muller on Fear, Perspective & the Human-Animal Bond",
+ "guest": "Dr. Margit Muller",
+ "guestShort": "Margit",
+ "speakers": [
+  "Jay",
+  "Dr Margit Muller"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Dr. Margit Muller walked into falcon medicine in Abu Dhabi when owners doubted a woman could treat their birds, and earned their trust one patient at a time. Misunderstandings that last a lifetime, stepping outside the cyclone, and what animals know about the now.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Veterinarian · Coach · Author",
+  "bio": "Dr. Margit Muller is a veterinarian, coach, speaker, and author. At the time of this conversation, she was executive director of the Abu Dhabi Falcon Hospital.",
+  "links": [
+   [
+    "Website",
+    "https://www.coachformentalhealth.com/"
+   ],
+   [
+    "Instagram",
+    "https://www.instagram.com/drmargitmuller/"
+   ],
+   [
+    "Facebook",
+    "https://www.facebook.com/drmgmuller"
+   ],
+   [
+    "LinkedIn",
+    "https://ae.linkedin.com/in/drmgmuller"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Coach for Mental Health",
+    "Margit's coaching",
+    "https://www.coachformentalhealth.com/"
+   ],
+   [
+    "Dr. Margit Muller on Instagram",
+    "Follow Margit",
+    "https://www.instagram.com/drmargitmuller/"
+   ],
+   [
+    "Dr. Margit Muller on Facebook",
+    "Follow Margit",
+    "https://www.facebook.com/drmgmuller"
+   ],
+   [
+    "Dr. Margit Muller on LinkedIn",
+    "Connect with Margit",
+    "https://ae.linkedin.com/in/drmgmuller"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "ANIMALS",
+   "title": "Daniel Maigler on Mental Health, Emotional Support Animals, and Authenticity",
+   "url": "https://www.thetragedyacademy.com/daniel-maigler-on-mental-health-emotional-support-animals-and-authenticity/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "WILDLIFE",
+   "title": "Help Ancient Sharks Save Living Sharks with Jeffrey Heim of SHRKco",
+   "url": "https://www.thetragedyacademy.com/help-ancient-sharks-save-living-sharks-with-jeffrey-heim-of-shrkco/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MINDFULNESS",
+   "title": "Finding Calm Amidst Chaos with Ann Swanson",
+   "url": "https://www.thetragedyacademy.com/finding-calm-amidst-chaos-with-ann-swanson/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
