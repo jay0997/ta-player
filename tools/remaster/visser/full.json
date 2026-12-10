@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 78, "episode": "EP070", "archiveId": "8be3e8d4-6349-4da8-a301-262ffec8c1b6",
+  "oldPage": "https://www.thetragedyacademy.com/birgitta-visser-the-fear-response/",
+  "gary": true, "room": false,
+  "notes": "Gary co-hosts: show notes say Birgitta 'joins Jay and Gary' and Jay introduces 'my co-host Gary' (0:55). Jay / guest tracks, hand-marked (host lines sometimes land on the guest track). Links are the two from the current show notes. Spiritual claims (Reiki, channeling, kambo, healing) kept out of lessons and copy beyond naming the topics.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 70,
+ "title": "The Fear Response",
+ "subtitle": "Shame, Judgment & Becoming Authentically Me",
+ "guest": "Birgitta Visser",
+ "guestShort": "Birgitta",
+ "speakers": ["Jay", "Birgitta Visser"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Birgitta Visser spent years as a doormat, afraid of everything, until she decided she was the captain of her own ship. She sits down with Jay and Gary to talk shame, judgment, jumping out of a plane, and why the mask you love isn't you.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Author · Self-empowerment coach",
+  "bio": "Birgitta Visser is an author and self-empowerment coach whose work draws on her spiritual beliefs and personal experiences. Her book is Becoming Authentically Me.",
+  "links": [["Website", "https://www.powersoulhealing.com/"], ["Facebook", "https://www.facebook.com/birgittavisser"]]
+ },
+ "resources": {"links": [["Power Soul Healing", "Birgitta's website and her book, Becoming Authentically Me", "https://www.powersoulhealing.com/"], ["Birgitta Visser on Facebook", "Follow Birgitta", "https://www.facebook.com/birgittavisser"]]},
+ "more": [
+  {"tag": "SPIRITUALITY", "title": "Embracing Spirituality: Kimberly Braun's Journey", "url": "https://www.thetragedyacademy.com/embracing-spirituality-kimberly-brauns-journey/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "MASKS", "title": "Unveiling the Masks: An Exploration of Personal Authenticity with Jisun Sunny Fisher, Ph.D.", "url": "https://www.thetragedyacademy.com/unveiling-the-masks-an-exploration-of-personal-authenticity-with-jisun-sunny-fisher-phd/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "FEAR", "title": "Matt Dawson on Authenticity, Fear, and Life Beyond World Records", "url": "https://www.thetragedyacademy.com/matt-dawson-on-authenticity-fear-and-life-beyond-world-records/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "SKYDIVING", "title": "Mike Talerico - Skydiving", "url": "https://www.thetragedyacademy.com/mike-talerico-skydiving/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
