@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 117, "episode": "EP109", "archiveId": "2a187b14-7fbe-463a-b022-0d6de65e19a7",
+  "oldPage": "https://www.thetragedyacademy.com/unraveling-the-healing-power-of-music-with-emma-g/",
+  "gary": true, "room": false,
+  "notes": "Gary co-hosts: the episode text says 'Emma joins Jay and Gary' and Gary is heard and addressed in the words (Emma: 'Gary, what did you listen to when you were a teenager?' 30:37; Jay thanks Gary at the close), so gets the in-memoriam card. Riverside separate tracks; Gary sits on the host side. Link is the one from the current show notes.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 109,
+ "title": "The Healing Power of Music",
+ "subtitle": "Survival Scars, Songwriting & Your Own Story",
+ "guest": "Emma G",
+ "guestShort": "Emma",
+ "speakers": ["Jay", "Emma G"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Ten brain surgeries by the age of ten, and the kids at school had names for it. Emma G found her voice in songwriting and now helps teenagers find theirs. Survival scars, writing your own story, and Gary's dare to make music out of dishes.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Singer-songwriter · Youth empowerment coach",
+  "bio": "Emma G is a New Zealand-born singer-songwriter, speaker, author, and youth empowerment coach. Her work draws on her own experiences and uses songwriting to help young people express themselves.",
+  "links": [["Website & music", "https://emmagmusic.com/"]]
+ },
+ "resources": {"links": [["Emma G Music", "Emma's music, coaching and speaking", "https://emmagmusic.com/"]]},
+ "more": [
+  {"tag": "MUSIC", "title": "Harmonizing Through Hard Times: Alissa Musto Shares Her Story", "url": "https://www.thetragedyacademy.com/harmonizing-through-hard-times-alissa-musto-shares-her-story/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "CREATIVITY", "title": "Resilience and Creativity: A Conversation with Dani Meza of The Crushed Velvets", "url": "https://www.thetragedyacademy.com/resilience-and-creativity-a-conversation-with-dani-meza-of-the-crushed-velvets/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "YOUTH", "title": "Transforming Teenage Lives: A Conversation with Austin Davis", "url": "https://www.thetragedyacademy.com/transforming-teenage-lives-a-conversation-with-austin-davis/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "SOUND", "title": "Sound as a Path to Healing with Jeralyn Glass", "url": "https://www.thetragedyacademy.com/sound-as-a-path-to-healing-with-jeralyn-glass/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
