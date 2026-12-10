@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 115, "episode": "DET 2024-03-05", "archiveId": "f523ec26-513a-4550-a52f-7ae0f1b646f1",
+  "oldPage": "https://www.thetragedyacademy.com/bonus-detention-generational-gaps-and-unconventional-wisdom/",
+  "gary": false, "room": true,
+  "notes": "Detention with Jay and Jonah only (show notes: 'Jonah joins Jay'; Gary never named or heard; the archive meta's hostLabels list Gary but that is the room-mode default). One mixed track, so words run in 'the room' mode. No guest links in the show notes. Jonah's family is kept generic in public copy, as the show notes do. Light lessons only.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": null,
+ "title": "Generational Gaps",
+ "subtitle": "Gen X, Gen Z & Unconventional Wisdom",
+ "guest": "Jonah",
+ "guestShort": "Jonah",
+ "speakers": ["The room", "The room"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Jay is Gen X, Jonah is Gen Z, and there's a whole generation of misunderstanding parked between them. Cows outside the window, the grill as home base at kids' parties, Wiggles versus Barney, and the great green-bubble war.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Detention guest · Gen Z",
+  "bio": "Jonah joins Jay for an unscripted Detention conversation about their different generations and the experiences they share.",
+  "links": []
+ },
+ "resources": {"links": []},
+ "more": [
+  {"tag": "JONAH", "title": "Bonus! Detention: Indie Films & Unscripted Laughs", "url": "https://www.thetragedyacademy.com/bonus-detention-indie-films-unscripted-laughs/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "DETENTION", "title": "Would You Smoke Willie Nelson's Braid?", "url": "https://www.thetragedyacademy.com/detention-episode-would-you-smoke-willie-nelsons-braid/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "DETENTION", "title": "Detention Diaries: Rule-Breaking, Rental Wrecks, and Retro Beats", "url": "https://www.thetragedyacademy.com/detention-diaries-rule-breaking-rental-wrecks-and-retro-beats/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "LIVE", "title": "Detention Episode! Exploring New Live Formats and Fun Conversations", "url": "https://www.thetragedyacademy.com/detention-episode-exploring-new-live-formats-and-fun-conversations/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
