@@ -1,0 +1,83 @@
+{
+ "kit": {
+  "queue": 75,
+  "episode": "EP092",
+  "archiveId": "06985207-8003-42db-8529-dd1b7653bfdb",
+  "oldPage": "https://www.thetragedyacademy.com/overcoming-trauma-and-discovering-new-abilities-with-keli-kane/",
+  "gary": true,
+  "room": false,
+  "notes": "Gary co-hosts: show notes say Keli 'joins Jay Hicks and Gary DeFranco', Jay greets him on air ('gary, are you doing today, brother?' 2:29), and the archive host labels are Jay and Gary. Two tracks (Jay/Gary vs Keli), not room mode. Links are the two from the show notes (Instagram, Angel in the Mirror). Left out the psychedelics and pharma talk (unsourced health claims).",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 92,
+ "title": "Discovering New Abilities",
+ "subtitle": "Brain Injury, Reiki & Getting the Laugh Back",
+ "guest": "Keli Kane",
+ "guestShort": "Keli",
+ "speakers": [
+  "Jay",
+  "Keli Kane"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Keli Kane was hit by a drunk driver and had to rebuild her life around a brain injury nobody could see. Neurofeedback, Reiki, losing both parents, and the day she laughed again and the whole school clapped.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Reading specialist · Author, Angel in the Mirror",
+  "bio": "Keli Kane is a reading specialist, author, and traumatic brain injury survivor. Her book Angel in the Mirror describes her experiences with injury, PTSD, medical care, and spirituality, and she practices and teaches Reiki.",
+  "links": [
+   [
+    "Instagram",
+    "https://www.instagram.com/angel_tchr/"
+   ],
+   [
+    "Angel in the Mirror",
+    "https://www.amazon.com/Angel-Mirror-Traumatic-Medicine-Spirituality/dp/1916540244"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Angel in the Mirror",
+    "Keli's book on injury, healing and spirituality",
+    "https://www.amazon.com/Angel-Mirror-Traumatic-Medicine-Spirituality/dp/1916540244"
+   ],
+   [
+    "Keli Kane on Instagram",
+    "Follow Keli",
+    "https://www.instagram.com/angel_tchr/"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "SPIRITUALITY",
+   "title": "Embracing Spirituality: Kimberly Braun's Journey",
+   "url": "https://www.thetragedyacademy.com/embracing-spirituality-kimberly-brauns-journey/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "HEALING",
+   "title": "Finding Hope in Tragedy with Audrey Hope",
+   "url": "https://www.thetragedyacademy.com/finding-hope-in-tragedy-with-audrey-hope/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "RESILIENCE",
+   "title": "Overcoming Adversity: Ryan McCarthy's Inspirational Story",
+   "url": "https://www.thetragedyacademy.com/overcoming-adversity-ryan-mccarthys-inspirational-story/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
