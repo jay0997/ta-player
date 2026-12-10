@@ -1,0 +1,69 @@
+{
+ "kit": {
+  "queue": 97,
+  "episode": "EP132",
+  "archiveId": "1028dcae-d5af-4421-85e3-948c12a6ca60",
+  "oldPage": "https://www.thetragedyacademy.com/navigating-creativity-and-adversity-with-stephen-v-stone/",
+  "gary": true,
+  "room": false,
+  "notes": "Gary co-hosts: show notes say Stephen 'joins Jay and Gary', and Jay greets him ('Gary, how are you doing today, buddy?' 1:40) and notes near the end that Gary dropped off with a tech issue. Archive host labels say Jay only; some of Gary's lines land on the guest track (e.g. 39:01), so lessons use only clearly-Stephen lines. No guest links in the show notes.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 132,
+ "title": "The Lemonade Factory",
+ "subtitle": "Creativity, Chronic Pain & Reinvention",
+ "guest": "Stephen V. Stone",
+ "guestShort": "Stephen",
+ "speakers": [
+  "Jay",
+  "Stephen V. Stone"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Filmmaker Stephen V. Stone lost the life he knew to complex regional pain syndrome, then made a list of what he could still do and watched it grow. In Saturn's Rings, a film shot on a phone, and why limits can light the fire.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Filmmaker · In Saturn's Rings",
+  "bio": "Stephen V. Stone is a filmmaker whose work includes In Saturn's Rings. Living with complex regional pain syndrome, he continues to work in filmmaking, screenwriting and education.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "CREATIVITY",
+   "title": "Navigating Creative Chaos: From Letterman to Unlikely Discoveries with Steve Young",
+   "url": "https://www.thetragedyacademy.com/navigating-creative-chaos-from-letterman-to-unlikely-discoveries-with-steve-young/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "NEW ABILITIES",
+   "title": "Overcoming Trauma and Discovering New Abilities with Keli Kane",
+   "url": "https://www.thetragedyacademy.com/overcoming-trauma-and-discovering-new-abilities-with-keli-kane/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "PERSISTENCE",
+   "title": "Dallas Fueston: Creativity, Challenges, and Persistence — Part 2",
+   "url": "https://www.thetragedyacademy.com/dallas-fueston-creativity-challenges-and-persistence-part-2/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "ART",
+   "title": "Resilience and Creativity: A Conversation with Dani Meza of The Crushed Velvets",
+   "url": "https://www.thetragedyacademy.com/resilience-and-creativity-a-conversation-with-dani-meza-of-the-crushed-velvets/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
