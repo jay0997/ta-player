@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 101, "episode": "EP101", "archiveId": "aa7b0897-f10d-47d2-a834-b34114f3ddae",
+  "oldPage": "https://www.thetragedyacademy.com/rediscovering-identity-a-journey-of-tragedy-and-triumph-with-kalman-mate/",
+  "gary": true, "room": false,
+  "notes": "Jay and Gary with Kálmán. Gary decided from the show notes ('Kálmán Máté joins Jay and Gary') and the words (Jay: 'gary, glad you're here as well' 3:03; Kálmán: 'gary and jay, thank you so, so much' 76:48). Separate guest track, Gary on the host side. No links in the old show notes (a TikTok is mentioned with no address). Content note on the old page: loss, trauma and past suicidal thoughts; that moment is not quoted.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 101,
+ "title": "Rediscovering Identity",
+ "subtitle": "Faith, Loss & Starting Over",
+ "guest": "Kálmán Máté",
+ "guestShort": "Kálmán",
+ "speakers": ["Jay", "Kálmán Máté"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Kálmán Máté came from Hungary to small-town Ohio, survived a 118-mile-an-hour motorcycle wreck, went through a divorce, and built his whole future around biblical studies. Then the future stopped fitting. He sits down with Jay and Gary on faith, ego, and rebuilding who you are from scratch.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Biblical studies · Religious education",
+  "bio": "Kálmán Máté has a background in biblical studies and religious education. He shares his experience of rethinking faith, identity and purpose after major changes in his life.",
+  "links": []
+ },
+ "resources": {"links": []},
+ "more": [
+  {"tag": "FAITH", "title": "Embracing Spirituality: Kimberly Braun's Journey", "url": "https://www.thetragedyacademy.com/embracing-spirituality-kimberly-brauns-journey/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "IMMIGRANT STORIES", "title": "Navigating the Immigrant Experience: A Conversation with Krishnni Khanna", "url": "https://www.thetragedyacademy.com/navigating-the-immigrant-experience-a-conversation-with-krishnni-khanna/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "EGO & IDENTITY", "title": "Transformations Through Psychedelics: Adam Butler's Journey", "url": "https://www.thetragedyacademy.com/transformations-through-psychedelics-adam-butlers-journey/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "SPIRITUALITY", "title": "The Blue Collar Mystic, Bootsy Greenwood", "url": "https://www.thetragedyacademy.com/the-blue-collar-mystic-bootsy-greenwood/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
