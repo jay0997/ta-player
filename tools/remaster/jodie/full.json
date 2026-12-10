@@ -1,0 +1,94 @@
+{
+ "kit": {
+  "queue": 76,
+  "episode": "EP088",
+  "archiveId": "446a5530-24a7-44fc-baa8-28aa1ff4aefd",
+  "oldPage": "https://www.thetragedyacademy.com/jodie-shihadeh-empowering-artists-and-advocating-change/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Jodie only. Gary decided no: show notes say Jodie 'joins Jay Hicks', archive host labels are Jay only, and Gary is only mentioned in passing (32:48), never heard. Guest link is the Shihadeh Law site from the show notes; the notes give Instagram only as a handle (@shihadehlaw) with no URL, so it's left out. Resources add the four artists/projects the notes link. Some early archive phrases are labelled G but are Jay's questions; quotes were picked from Jodie's clear lines.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 88,
+ "title": "Empowering Artists",
+ "subtitle": "Advocating Change in the Music Business",
+ "guest": "Jodie Shihadeh",
+ "guestShort": "Jodie",
+ "speakers": [
+  "Jay",
+  "Jodie Shihadeh"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Entertainment attorney Jodie Shihadeh went from angsty teenage drummer to advocating for the people who make the music. Record deals, owning your work, building the right team, and why you never cheap out on a lawyer.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Entertainment attorney · Founder, Shihadeh Law P.C.",
+  "bio": "Jodie Shihadeh founded Shihadeh Law P.C., a Los Angeles-based music and entertainment law firm representing talent, executives, and companies. Her work includes negotiating agreements and advising clients on the development of their careers.",
+  "links": [
+   [
+    "Shihadeh Law",
+    "https://www.shihadehlaw.com/"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Shihadeh Law",
+    "Jodie's music and entertainment law firm",
+    "https://www.shihadehlaw.com/"
+   ],
+   [
+    "Shenseea",
+    "Artist mentioned in the episode",
+    "https://linktr.ee/shenseea"
+   ],
+   [
+    "J White Did It",
+    "Producer mentioned in the episode",
+    "https://www.instagram.com/jwhitedidit/"
+   ],
+   [
+    "Dim Mak",
+    "Label mentioned in the episode",
+    "https://dimmak.com/"
+   ],
+   [
+    "Roy Lenzo",
+    "Producer mentioned in the episode",
+    "https://www.instagram.com/roy_lenzo/"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "MUSIC",
+   "title": "Unraveling the Healing Power of Music with Emma G",
+   "url": "https://www.thetragedyacademy.com/unraveling-the-healing-power-of-music-with-emma-g/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MUSIC",
+   "title": "Harmonizing Through Hard Times: Alissa Musto Shares Her Story",
+   "url": "https://www.thetragedyacademy.com/harmonizing-through-hard-times-alissa-musto-shares-her-story/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MUSIC BUSINESS",
+   "title": "From Raves to Riches: How Jon Grauman Went from Promoting Raves to Selling Luxury Real Estate",
+   "url": "https://www.thetragedyacademy.com/from-raves-to-riches-how-jon-grauman-went-from-promoting-raves-to-selling-luxury-real-estate/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
