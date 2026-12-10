@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 45, "episode": "EP124", "archiveId": "1dfddad9-66d1-4d6e-9144-41dc05e9123c",
+  "oldPage": "https://www.thetragedyacademy.com/ivan-flipz-velez-breaking-beats-to-olympic-seats-a-dance-revolution/",
+  "gary": false, "room": false,
+  "notes": "Solo Jay. Gary not on: episode text says 'Flipz joins Jay Hicks', the page footer says 'Hosted by Jay Hicks.' only, archive meta lists only Jay, and nobody says Gary's name anywhere in the words. The first two minutes of Jay's intro sit on the guest track in the archive, so no quotes were taken from there. No guest links in the show notes (Footprintz is named but has no URL), so links are empty.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 124,
+ "title": "Breaking Beats to Olympic Seats",
+ "subtitle": "Ivan “Flipz” Velez on Fire, Footprintz & a Dance Revolution",
+ "guest": "Ivan “Flipz” Velez",
+ "guestShort": "Flipz",
+ "speakers": ["Jay", "Ivan “Flipz” Velez"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "When Flipz was 10, a fire tore through his family's new house, and the neighbors who showed up with clothes and shoes left a mark he's been paying forward ever since. He talks with Jay about Puerto Rican roots, breaking as a language anyone can speak, and what he looks for from the judge's seat ahead of breaking's Olympic debut.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "B-boy · Performer · International breaking judge",
+  "bio": "Ivan “Flipz” Velez is a B-boy, performer, host, and international breaking judge born in Mayaguez, Puerto Rico. His work spans dance, film, competition, and community initiatives, including Footprintz.",
+  "links": []
+ },
+ "resources": {"links": []},
+ "more": [
+  {"tag": "CULTURE", "title": "Marina Hernandez - Chicana Pride", "url": "https://www.thetragedyacademy.com/marina-hernandez-chicana-pride/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "STREET TO STAGE", "title": "An Immigrant's Journey: From Basketball Star in Colombia to Street Baller in NYC", "url": "https://www.thetragedyacademy.com/an-immigrants-journey-from-basketball-star-in-colombia-to-street-baller-in-nyc/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "CHAMPIONS", "title": "Belts, Bali, & Business: Nico Verresen's Path from Champion to Coach", "url": "https://www.thetragedyacademy.com/belts-bali-business-nico-verresens-path-from-champion-to-coach/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "PUNK ROCK", "title": "Special Guest: Andrew Nethery - BURY US! A PUNK ROCK UPRISING", "url": "https://www.thetragedyacademy.com/special-guest-andrew-nethery-bury-us-a-punk-rock-uprising/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
