@@ -1,0 +1,69 @@
+{
+ "kit": {
+  "queue": 10,
+  "episode": "EP094",
+  "archiveId": "8f06f141-ce81-4829-b40c-38a37025adef",
+  "oldPage": "https://www.thetragedyacademy.com/dallas-fueston-creativity-inspiration-and-relationships-part-1/",
+  "gary": true,
+  "room": false,
+  "notes": "Gary is on: show notes say 'Dallas joins Jay and longtime friend Gary', and Gary is heard on the host track (dialing in from Hawaii during a power cut, introducing Dallas as one of his oldest friends; 'Gary, you're alive' at the end). Host-track lessons use only Jay's own lines (late-in-life creator, 'get up, make art'). No guest links in the old show notes.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 94,
+ "title": "Create to Inspire",
+ "subtitle": "Creativity, Inspiration & Relationships, Part 1",
+ "guest": "Dallas Fueston",
+ "guestShort": "Dallas",
+ "speakers": [
+  "Jay",
+  "Dallas Fueston"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Dallas Fueston lost a business and nearly lost magic with it. Then he put on the Joker's face and did a show just for himself. He sits down with Jay and his old friend Gary on magicians as actors, cosplay illusions, and a canceled flight that changed his life.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Magician & illusionist",
+  "bio": "Dallas Fueston is a magician, illusionist, and creator who develops performances and illusion projects. His work brings together magic, theatrical storytelling, and cosplay.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "PART 2",
+   "title": "Dallas Fueston: Creativity, Challenges, and Persistence — Part 2",
+   "url": "https://www.thetragedyacademy.com/dallas-fueston-creativity-challenges-and-persistence-part-2/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MENTALISM",
+   "title": "Exploring Mentalism, Martial Arts, and Self-Discovery with Jon Pritchard",
+   "url": "https://www.thetragedyacademy.com/exploring-mentalism-martial-arts-and-self-discovery-with-jon-pritchard/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "CREATIVITY",
+   "title": "Navigating Creativity and Adversity with Stephen V. Stone",
+   "url": "https://www.thetragedyacademy.com/navigating-creativity-and-adversity-with-stephen-v-stone/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "ART",
+   "title": "Finding Self-Discovery Through Art and Superheroes with Christian Valera",
+   "url": "https://www.thetragedyacademy.com/finding-self-discovery-through-art-and-superheroes-with-christian-valera/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
