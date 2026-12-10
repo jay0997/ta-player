@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 44, "episode": "EP134", "archiveId": "34e7c8ff-057b-4128-b50c-1ce90f37886d",
+  "oldPage": "https://www.thetragedyacademy.com/scott-edwards-comedy-club-pioneer-entrepreneur/",
+  "gary": true, "room": false,
+  "notes": "Gary is on, though the archive meta lists only Jay as host: episode text says 'Scott Edwards joins Jay and Gary', Jay talks to him ('gary, man, how you doing there?', 'so, gary, do you have anything you want to wrap up on') and Scott keeps turning to him about Vegas. Some host-track lines are Gary's; the one host lesson is Jay's opening line on comedy. No guest links in the show notes, so links are empty.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 134,
+ "title": "Comedy Club Pioneer",
+ "subtitle": "Scott Edwards on Saget, Stand-Up & Building the Room",
+ "guest": "Scott Edwards",
+ "guestShort": "Scott",
+ "speakers": ["Jay", "Scott Edwards"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Scott Edwards saw one night of stand-up, went home, quit his job, and opened a comedy club weeks later. He sits down with Jay and Gary on Bob Saget, Dana Carvey's last night before SNL, why every comic has to bomb, and finding the funny in the hard stuff.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Entrepreneur · Former comedy club owner",
+  "bio": "Scott Edwards is an entrepreneur, former comedy club owner, and host of Standup Comedy “Your Host and MC.” He ran a chain of Northern California comedy clubs from 1980 to 2001, booking and producing live comedy.",
+  "links": []
+ },
+ "resources": {"links": []},
+ "more": [
+  {"tag": "COMEDY", "title": "Behind the Mask: Aaron Gold's Journey of Comedy and Candidness", "url": "https://www.thetragedyacademy.com/behind-the-mask-aaron-golds-journey-of-comedy-and-candidness/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "LATE NIGHT", "title": "Navigating Creative Chaos: From Letterman to Unlikely Discoveries with Steve Young", "url": "https://www.thetragedyacademy.com/navigating-creative-chaos-from-letterman-to-unlikely-discoveries-with-steve-young/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "HUMOR", "title": "Cam F. Awesome: Embracing Adversity with Humor", "url": "https://www.thetragedyacademy.com/cam-f-awesome-embracing-adversity-with-humor/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "ENTREPRENEURSHIP", "title": "From Raves to Riches: How Jon Grauman Went from Promoting Raves to Selling Luxury Real Estate", "url": "https://www.thetragedyacademy.com/from-raves-to-riches-how-jon-grauman-went-from-promoting-raves-to-selling-luxury-real-estate/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
