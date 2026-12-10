@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 109, "episode": "EP032", "archiveId": "a408ef8f-87d1-44ef-a2b4-8aa82931fc9c",
+  "oldPage": "https://www.thetragedyacademy.com/special-guest-rachel-macdonald-supposed-to-suffer/",
+  "gary": false, "room": false,
+  "notes": "Solo Jay with Rachel Macdonald. Gary not on: show notes say only Jay and the words never mention Gary. No URLs in the old show notes (her TikTok is named on air but not linked), so no guest links or resources until the publish copy adds verified ones. Speaker letters in the archive words are often swapped (Jay heard on the G track); lessons mix Rachel's and Jay's lines.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 32,
+ "title": "Supposed to Suffer",
+ "subtitle": "Rachel Macdonald on Endometriosis, Chronic Pain & Being Heard",
+ "guest": "Rachel Macdonald",
+ "guestShort": "Rachel",
+ "speakers": ["Jay", "Rachel Macdonald"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Rachel Macdonald spent years being told her pain was normal. It wasn't. Endometriosis, a treatment that made things worse, an early hysterectomy, and a reminder that you are not your symptoms.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Co-host, The Never-Ending Sleepover",
+  "bio": "Rachel is a co-host of The Never-Ending Sleepover. On The Tragedy Academy she shares her personal experience of endometriosis, chronic pain, and navigating care.",
+  "links": []
+ },
+ "resources": {"links": []},
+ "more": [
+  {"tag": "MEDICAL SURVIVAL", "title": "From Medical Survival to Unhinged Comedy - The Reawakening of Rachel", "url": "https://www.thetragedyacademy.com/from-medical-survival-to-unhinged-comedy-the-reawakening-of-rachel/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "SELF-ADVOCACY", "title": "Jessica Baladad: How Self-Advocacy & AI are Revolutionizing Breast Cancer Awareness", "url": "https://www.thetragedyacademy.com/jessica-baladad-how-self-advocacy-ai-are-revolutionizing-breast-cancer-awareness/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "HEALTH", "title": "Juni Bucher: Tata Cancer", "url": "https://www.thetragedyacademy.com/juni-bucher-tata-cancer/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "FEMININITY", "title": "Unmasking Femininity and Embracing the Present: A Conversation with Leslie Draffin", "url": "https://www.thetragedyacademy.com/unmasking-femininity-and-embracing-the-present-a-conversation-with-leslie-draffin/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
