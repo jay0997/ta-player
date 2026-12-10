@@ -1,0 +1,83 @@
+{
+ "kit": {
+  "queue": 122,
+  "episode": "EP091",
+  "archiveId": "b288d722-84e6-4572-a9f9-a83d50e4b850",
+  "oldPage": "https://www.thetragedyacademy.com/heart-of-a-fighter-mind-of-a-creator-joseph-grables-pursuit-of-happiness-and-healing/",
+  "gary": false,
+  "room": false,
+  "notes": "Solo Jay with Joseph (show notes say Joseph joins Jay; at 22:33 Jay tells listeners Gary is in Milwaukee filming a boxing event, so he's not on). Two guest links from the show notes: Searching for Happiness (Apple Podcasts) and Instagram.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 91,
+ "title": "Heart of a Fighter, Mind of a Creator",
+ "subtitle": "The Pursuit of Happiness and Healing",
+ "guest": "Joseph Grable",
+ "guestShort": "Joseph",
+ "speakers": [
+  "Jay",
+  "Joseph Grable"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Joseph Grable grew up in hospitals after ten heart surgeries, with movies for company. Now he acts, makes films and hosts Searching for Happiness. Dreams you finally get to take, getting yourself out of bed, and room for everybody.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Actor, filmmaker · Host, Searching for Happiness",
+  "bio": "Joseph Grable is an actor, filmmaker and host of Searching for Happiness, a podcast about mental health, personal experience and creative life.",
+  "links": [
+   [
+    "Searching for Happiness",
+    "https://podcasts.apple.com/us/podcast/searching-for-happiness/id1592592003"
+   ],
+   [
+    "Instagram",
+    "https://www.instagram.com/thejosephgrable/"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Searching for Happiness",
+    "Joseph's podcast on mental health and creative life",
+    "https://podcasts.apple.com/us/podcast/searching-for-happiness/id1592592003"
+   ],
+   [
+    "Joseph Grable on Instagram",
+    "Follow Joseph",
+    "https://www.instagram.com/thejosephgrable/"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "WRESTLING",
+   "title": "The Power of Love and Wrestling: A Conversation with Ellie Neidhart",
+   "url": "https://www.thetragedyacademy.com/the-power-of-love-and-wrestling-a-conversation-with-ellie-neidhart/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "CREATIVITY",
+   "title": "Navigating Creativity and Adversity with Stephen V. Stone",
+   "url": "https://www.thetragedyacademy.com/navigating-creativity-and-adversity-with-stephen-v-stone/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "BEHIND THE MASK",
+   "title": "Behind the Mask: Aaron Gold’s Journey of Comedy and Candidness",
+   "url": "https://www.thetragedyacademy.com/behind-the-mask-aaron-golds-journey-of-comedy-and-candidness/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
