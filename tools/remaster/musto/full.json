@@ -1,0 +1,36 @@
+{
+ "kit": {
+  "queue": 105, "episode": "EP080", "archiveId": "48c37f70-86fc-4d45-89ca-7c8dce75e404",
+  "oldPage": "https://www.thetragedyacademy.com/harmonizing-through-hard-times-alissa-musto-shares-her-story/",
+  "gary": true, "room": false,
+  "notes": "Gary co-hosts: show notes say Alissa 'joins Jay Hicks and Gary DeFranco', and Jay hands to Gary near the end ('Gary, you want to add some things?' 80:45); Gary's closing words are one of the lessons. Separate Jay/guest tracks, Gary on the host side. Episode ends with Alissa's song How Still; no lyrics used. Four links from the show notes.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 80,
+ "title": "Harmonizing Through Hard Times",
+ "subtitle": "AI, Life at Sea & Writing How Still",
+ "guest": "Alissa Musto",
+ "guestShort": "Alissa",
+ "speakers": ["Jay", "Alissa Musto"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Alissa Musto got off her cruise ship as the world shut down. A lot of her friends didn't. She talks with Jay and Gary about AI and art, the family you build at sea, and writing How Still for the crew nobody was talking about.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Singer · Songwriter · Pianist",
+  "bio": "Alissa Musto is a singer, songwriter and pianist, a Harvard graduate and a former Miss Massachusetts. Her song How Still was inspired by cruise ship workers stranded at sea during the pandemic.",
+  "links": [["Website", "http://www.alissamusto.com/"], ["Instagram", "https://www.instagram.com/alissamustomusic/"], ["Spotify", "https://open.spotify.com/artist/1zXbmLiD4eT2MBarFpDGAM"]]
+ },
+ "resources": {"links": [
+  ["Alissa Musto", "Music, shows and news", "http://www.alissamusto.com/"],
+  ["Alissa on Instagram", "Follow along", "https://www.instagram.com/alissamustomusic/"],
+  ["Alissa on Spotify", "Listen to How Still and more", "https://open.spotify.com/artist/1zXbmLiD4eT2MBarFpDGAM"],
+  ["Alissa on Apple Music", "Her catalog on Apple Music", "https://music.apple.com/us/artist/alissa-musto/334629512"]
+ ]},
+ "more": [
+  {"tag": "MUSIC", "title": "Unraveling the Healing Power of Music with Emma G", "url": "https://www.thetragedyacademy.com/unraveling-the-healing-power-of-music-with-emma-g/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "SOUND", "title": "Sound as a Path to Healing with Jeralyn Glass", "url": "https://www.thetragedyacademy.com/sound-as-a-path-to-healing-with-jeralyn-glass/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "CREATIVITY", "title": "Resilience and Creativity: A Conversation with Dani Meza of The Crushed Velvets", "url": "https://www.thetragedyacademy.com/resilience-and-creativity-a-conversation-with-dani-meza-of-the-crushed-velvets/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "AI & ART", "title": "The Lens You Didn't Know You Needed", "url": "https://www.thetragedyacademy.com/the-lens-you-didnt-know-you-needed/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
