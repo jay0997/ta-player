@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 49, "episode": "EP017", "archiveId": "edc7e9c8-08c1-4992-b04a-c03fdec995c5",
+  "oldPage": "https://www.thetragedyacademy.com/special-guest-andrew-nethery-bury-us-a-punk-rock-uprising/",
+  "gary": false, "room": false,
+  "notes": "Solo Jay. Gary decided no: the episode text says Andrew 'joins Jay', Jay opens with 'today I'm joined by Andrew Nethery', and Gary is never mentioned or heard. Two links from the show notes (Andrew also names the film's site and Instagram on air). Speaker letters in the archive words are loose (some Jay lines carry G); the 29:06 and 35:40 lessons read as Jay's in context though tagged G. Ends with an Into the AM sponsor read.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 17,
+ "title": "Bury Us!",
+ "subtitle": "A Punk Rock Uprising",
+ "guest": "Andrew Nethery",
+ "guestShort": "Andrew",
+ "speakers": ["Jay", "Andrew Nethery"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Filmmaker Andrew Nethery followed the Basque punk scene, where the first generation allowed to learn its own language turned it up loud. Censorship, a country pulling itself apart, a 20-foot Slim Jim on the New York subway, and why weird stuff makes the world go round.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Film & commercial director",
+  "bio": "Andrew Nethery is a film and commercial director and the filmmaker behind Bury Us! A Punk Rock Uprising, a documentary about the Basque punk scene.",
+  "links": [["Bury Us!", "https://www.buryusfilm.com/"], ["Film Instagram", "https://www.instagram.com/buryusfilm/"]]
+ },
+ "resources": {"links": [["Bury Us! A Punk Rock Uprising", "The documentary's official site", "https://www.buryusfilm.com/"], ["Bury Us! on Instagram", "News and screenings", "https://www.instagram.com/buryusfilm/"]]},
+ "more": [
+  {"tag": "MUSIC", "title": "Breaking the Mold: Heavy Metal and Beyond with Tapanga Lee", "url": "https://www.thetragedyacademy.com/breaking-the-mold-heavy-metal-and-beyond-with-tapanga-lee/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "CREATORS", "title": "Unmasking Success: The Mike Barker Story", "url": "https://www.thetragedyacademy.com/unmasking-success-the-mike-barker-story/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "ARTISTS & CHANGE", "title": "Jodie Shihadeh: Empowering Artists and Advocating Change", "url": "https://www.thetragedyacademy.com/jodie-shihadeh-empowering-artists-and-advocating-change/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "BASQUE ROOTS", "title": "Deborah Driggs - A Healing Path", "url": "https://www.thetragedyacademy.com/deborah-driggs-a-healing-path/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
