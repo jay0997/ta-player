@@ -1,0 +1,34 @@
+{
+ "kit": {
+  "queue": 106, "episode": "EP078", "archiveId": "11ea9f05-acc8-4692-aa65-3cf51b45d5d8",
+  "oldPage": "https://www.thetragedyacademy.com/susan-gold-wake-up-little-susie-trauma-through-a-childs-eyes/",
+  "gary": false, "room": false,
+  "notes": "Solo Jay with Susan Gold (2023 original, not the later rerelease). Gary not on: show notes say Susan 'joins Jay Hicks', Jay opens 'my name is Jay and I am joined today by Susan Gold', and no third voice is introduced; the 'Gary' Susan mentions at 45:18 is a friend of hers in entertainment. Two links from the show notes.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 78,
+ "title": "Wake Up Little Susie",
+ "subtitle": "Trauma Through a Child's Eyes",
+ "guest": "Susan Gold",
+ "guestShort": "Susan",
+ "speakers": ["Jay", "Susan Gold"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Susan Gold learned to read people in a chaotic house, then turned it into a career matching talent with brands, Andy Warhol included. Recovery, the move to Montana, and why writing as little Susie finally let her forgive the kid who survived it.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Producer · Talent Broker · Coach · Author",
+  "bio": "Susan Gold is a producer, talent broker, coach and the author of Toxic Family. Her work and writing draw on her years in entertainment, her recovery, and understanding the effects of childhood trauma.",
+  "links": [["Website", "https://www.susangold.us/"], ["Instagram", "https://www.instagram.com/susangoldismagical/"]]
+ },
+ "resources": {"links": [
+  ["Susan Gold", "Coaching and her book, Toxic Family", "https://www.susangold.us/"],
+  ["Susan on Instagram", "Follow Susan", "https://www.instagram.com/susangoldismagical/"]
+ ]},
+ "more": [
+  {"tag": "RECOVERY", "title": "How to Breathe While Suffocating: Addiction, Recovery & Radical Self-Love with Bruce W. Brackett", "url": "https://www.thetragedyacademy.com/how-to-breathe-while-suffocating-addiction-recovery-radical-self-love-with-bruce-w-brackett/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "BREAKING CYCLES", "title": "Breaking the Cycle: Cindy Benezra's Journey of Healing and Empowerment", "url": "https://www.thetragedyacademy.com/breaking-the-cycle-cindy-benezras-journey-of-healing-and-empowerment-1/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "CHILDHOOD TRAUMA", "title": "Special Guest: Christine Twyman - We're all traumatized children", "url": "https://www.thetragedyacademy.com/special-guest-christine-twyman-were-all-traumatized-children/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "MASKS", "title": "Unveiling the Masks: An Exploration of Personal Authenticity with Jisun Sunny Fisher, Ph.D.", "url": "https://www.thetragedyacademy.com/unveiling-the-masks-an-exploration-of-personal-authenticity-with-jisun-sunny-fisher-phd/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
