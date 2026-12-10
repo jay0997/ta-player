@@ -1,0 +1,69 @@
+{
+ "kit": {
+  "queue": 59,
+  "episode": "EP114",
+  "archiveId": "aba7af57-3b38-483d-9ba4-42ccb3d3afdd",
+  "oldPage": "https://www.thetragedyacademy.com/live-uncut-wait-why-are-we-like-this-spotlight-on-kelsy-ayden-part-1-of-2/",
+  "gary": true,
+  "room": true,
+  "notes": "Live hangout with Kelsy and Ayden of Why Are You Like This? Gary decided yes: show notes say they 'join Jay and Gary', and Jay greets him on air ('gary. how's it going, man?' 2:34); he tells the red velvet cupcake story. One mixed track (archive words are all one speaker, header says The room), so room mode. Comedy first: 4 light lessons. No links in the show notes, so guest card and resources are empty. oldPage is the audio page, not the Live Uncut Video duplicate.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 114,
+ "title": "Wait... Why Are WE Like This?",
+ "subtitle": "Live & Uncut with Kelsy & Ayden (Part 1 of 2)",
+ "guest": "Kelsy & Ayden",
+ "guestShort": "Kelsy & Ayden",
+ "speakers": [
+  "The room",
+  "The room"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Kelsy and Ayden of Why Are You Like This? hang out live with Jay and Gary for show-and-tell. A mug nobody can throw away, brutally honest kids, doctors with no bedside humor, and Gary's red velvet cupcakes.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Hosts · Why Are You Like This?",
+  "bio": "Kelsy and Ayden are the married hosts of Why Are You Like This?, sharing unscripted conversations about life, parenting, and the things that make them laugh.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "PART 2",
+   "title": "Live: Wait... Why are WE Like This? Spotlight on Kelsy & Ayden (Part 2 of 2)",
+   "url": "https://www.thetragedyacademy.com/live-wait-why-are-we-like-this-spotlight-on-kelsy-ayden-part-2-of-2/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "DETENTION",
+   "title": "Detention Episode! Exploring New Live Formats and Fun Conversations",
+   "url": "https://www.thetragedyacademy.com/detention-episode-exploring-new-live-formats-and-fun-conversations/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "PODCASTERS",
+   "title": "Tickle Me Florida: Unearthing the Hilarity of Human Nature with FMOFM",
+   "url": "https://www.thetragedyacademy.com/tickle-me-florida-unearthing-the-hilarity-of-human-nature-with-fmofm/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "LIVE",
+   "title": "Pirate Broadcast: Tragedy Academy Hijacks Florida Men on Florida Man",
+   "url": "https://www.thetragedyacademy.com/pirate-broadcast-tragedy-academy-hijacks-florida-men-on-florida-man/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
