@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 116, "episode": "EP111", "archiveId": "f2574968-fa97-44a9-bee0-72a70be30f79",
+  "oldPage": "https://www.thetragedyacademy.com/changing-the-game-billy-the-extractor-henderson-on-evolving-through-adversity/",
+  "gary": false, "room": false,
+  "notes": "Solo Jay with Billy. Queue flagged gary?: the show notes say 'Billy joins Jay' and Jay says on air near the end (63:38) 'Gary wasn't here', so no Gary. No guest links in the show notes (Facebook only mentioned by name), so the guest card has none until the publish copy adds verified ones. The Cuba work is presented as Billy's own account, as the show notes do.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 111,
+ "title": "Changing the Game",
+ "subtitle": "Billy \"The Extractor\" Henderson on Evolving Through Adversity",
+ "guest": "Billy Henderson",
+ "guestShort": "Billy",
+ "speakers": ["Jay", "Billy Henderson"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Billy Henderson planned his life around football. Injuries, the military and seven years as a cop took him somewhere else, and the woman who gave him his first job at 14 pulled him into helping Cuban athletes get out. Why your biggest weapon is your mouth, and why there's no plan B.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Former college athlete, soldier & police officer",
+  "bio": "Billy \"The Extractor\" Henderson is a former college athlete with a background in military service and law enforcement. This interview explores his account of those experiences and his work with Cuban athletes.",
+  "links": []
+ },
+ "resources": {"links": []},
+ "more": [
+  {"tag": "MILITARY POLICE", "title": "Jay - The Origin Story", "url": "https://www.thetragedyacademy.com/jay-the-origin-story/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "SPORTS", "title": "Brandon Puffer - Extra Innings", "url": "https://www.thetragedyacademy.com/brandon-puffer-extra-innings/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "ADVERSITY", "title": "Overcoming Adversity: Ryan McCarthy's Inspirational Story", "url": "https://www.thetragedyacademy.com/overcoming-adversity-ryan-mccarthys-inspirational-story/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "REINVENTION", "title": "Belts, Bali, & Business: Nico Verresen's Path from Champion to Coach", "url": "https://www.thetragedyacademy.com/belts-bali-business-nico-verresens-path-from-champion-to-coach/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
