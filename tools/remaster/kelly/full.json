@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 46, "episode": "EP123", "archiveId": "052b65fe-8743-4ca5-944e-71379a2837cf",
+  "oldPage": "https://www.thetragedyacademy.com/embracing-adhd-a-journey-of-authenticity-and-self-discovery/",
+  "gary": true, "room": false,
+  "notes": "Gary is on (queue flag GARY confirmed): episode text says 'Kelly Baums joins Jay and Gary', Jay greets him at the open ('gary, how are you doing today?'), Kelly answers him, and Jay hands him the wrap-up. The host track mixes Jay and Gary (the Catholic school / reality TV stretch around 15:40-17:00 is likely Gary), so host lessons use only Jay's snow globe and keys lines. Unsourced brain-science claims (ADHD from upbringing, emotion-naming and depression) left out. No guest links in the show notes (her handle is only spoken), so links are empty.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 123,
+ "title": "Embracing ADHD",
+ "subtitle": "A Journey of Authenticity and Self-Discovery",
+ "guest": "Kelly Baums",
+ "guestShort": "Kelly",
+ "speakers": ["Jay", "Kelly Baums"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Kelly Baums was licensed to teach kids with ADHD long before she recognized it in herself. She sits down with Jay and Gary on time you can't feel, midday appointments that eat the whole day, naps as a reset button, and trading self-judgment for curiosity.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "ADHD coach · Content creator · Former educator",
+  "bio": "Kelly Baums is an ADHD coach, content creator, and former teacher and library media director. Her work draws on her own experience with ADHD and helping people understand how they function.",
+  "links": []
+ },
+ "resources": {"links": []},
+ "more": [
+  {"tag": "ADHD", "title": "Navigating ADHD: Marc Paisant's Journey of Triumph and Transformation", "url": "https://www.thetragedyacademy.com/navigating-adhd-marc-paisants-journey-of-triumph-and-transformation/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "SELF-AWARENESS", "title": "The Power of Self-Awareness: Being Present and Non-Judgmental with AmiLynne Carroll", "url": "https://www.thetragedyacademy.com/the-power-of-self-awareness-being-present-and-non-judgmental-with-amilynne-carroll/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "MENTAL HEALTH", "title": "Daniel Maigler on Mental Health, Emotional Support Animals, and Authenticity", "url": "https://www.thetragedyacademy.com/daniel-maigler-on-mental-health-emotional-support-animals-and-authenticity/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "AUTHENTICITY", "title": "Embracing Vulnerability and Authenticity with Dr. Samantha Harte", "url": "https://www.thetragedyacademy.com/embracing-vulnerability-and-authenticity-with-dr-samantha-harte/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
