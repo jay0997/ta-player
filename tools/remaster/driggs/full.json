@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 48, "episode": "EP067", "archiveId": "87b29871-5e1a-4f05-845e-3d42e5db69cd",
+  "oldPage": "https://www.thetragedyacademy.com/deborah-driggs-a-healing-path/",
+  "gary": true, "room": false,
+  "notes": "Gary co-hosts: the episode text says Deborah 'joins Jay and Gary', Jay greets him on air ('Gary, what's going on today', ~2:33) and hands him the last questions (~61:19). Gets the in-memoriam card. Speaker letters in the archive words are loose (some Jay/Gary lines carry G), so every quote was checked in context as Deborah's. Two links from the show notes. Ends with an Into the AM sponsor read.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 67,
+ "title": "A Healing Path",
+ "subtitle": "Attention, Recovery & Reinventing Again",
+ "guest": "Deborah Driggs",
+ "guestShort": "Deborah",
+ "speakers": ["Jay", "Deborah Driggs"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Deborah Driggs learned the hard way that a few minutes in front of a camera doesn't pay out for a lifetime. Acting, modeling, real estate, insurance, recovery, and the grandfather's story she found in a box: a woman who keeps rebuilding and keeps showing up.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Actress, writer & insurance professional",
+  "bio": "Deborah Driggs is an actress, former Playboy model, writer and insurance professional. She wrote Son of a Basque, a historical novel based on her grandfather's life.",
+  "links": [["Website", "https://deborahdriggs.com/"], ["Instagram", "https://www.instagram.com/debsdencoaching/"]]
+ },
+ "resources": {"links": [["Deborah Driggs", "Deborah's website, blog and book", "https://deborahdriggs.com/"], ["Deb's Den Coaching on Instagram", "Follow Deborah", "https://www.instagram.com/debsdencoaching/"]]},
+ "more": [
+  {"tag": "RECOVERY", "title": "How to Breathe While Suffocating: Addiction, Recovery & Radical Self-Love with Bruce W. Brackett", "url": "https://www.thetragedyacademy.com/how-to-breathe-while-suffocating-addiction-recovery-radical-self-love-with-bruce-w-brackett/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "RECOVERY", "title": "Recovered On Purpose: From Addiction to a Life of Purpose with Adam Gunton", "url": "https://www.thetragedyacademy.com/recovered-on-purpose-from-addiction-to-a-life-of-purpose-with-adam-gunton/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "REINVENTION", "title": "From Raves to Riches: How Jon Grauman Went from Promoting Raves to Selling Luxury Real Estate", "url": "https://www.thetragedyacademy.com/from-raves-to-riches-how-jon-grauman-went-from-promoting-raves-to-selling-luxury-real-estate/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "BASQUE ROOTS", "title": "Special Guest: Andrew Nethery - BURY US! A PUNK ROCK UPRISING", "url": "https://www.thetragedyacademy.com/special-guest-andrew-nethery-bury-us-a-punk-rock-uprising/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
