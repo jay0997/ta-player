@@ -1,0 +1,98 @@
+{
+ "kit": {
+  "queue": 35,
+  "episode": "EP072",
+  "archiveId": "d40a870d-e457-4657-80f3-b310905ef6b5",
+  "oldPage": "https://www.thetragedyacademy.com/ann-hince-tap-into-your-trauma/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Ann only (queue said gary?, archive meta lists Gary as a possible host label): show notes say Ann 'joins Jay', and Gary is never named or heard in the words. Separate turns, not room mode; hand-marked turns are coarse (some of Jay's lines sit on Ann's side), so lessons use lines that are clearly Ann's. Three links from the show notes (book, Instagram, Facebook). Bone/x-ray, illness and plant-medicine claims kept out of the copy; the Podpage sponsor read at the end left out.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 72,
+ "title": "Tap Into Your Trauma",
+ "subtitle": "Feeling Your Feelings & A Pathway to Insight",
+ "guest": "Ann Hince",
+ "guestShort": "Ann",
+ "speakers": [
+  "Jay",
+  "Ann Hince"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "A run-in at her son's school sent Ann Hince spinning for days, and the feeling was older than the argument. Tapping, feeling your feelings, knots in a rope, and making peace with the stories you've been carrying.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Author, speaker & spiritual teacher",
+  "bio": "Ann Hince is an author, speaker and spiritual teacher. Her book A Pathway to Insight describes her personal exploration of emotional awareness.",
+  "links": [
+   [
+    "A Pathway to Insight",
+    "https://www.amazon.com/dp/B08P22YF22"
+   ],
+   [
+    "Instagram",
+    "https://www.instagram.com/ann.hince/"
+   ],
+   [
+    "Facebook",
+    "https://www.facebook.com/AnnHinceWisdom/"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "A Pathway to Insight",
+    "Ann's book on her journey into emotional awareness",
+    "https://www.amazon.com/dp/B08P22YF22"
+   ],
+   [
+    "Ann Hince on Instagram",
+    "Follow Ann",
+    "https://www.instagram.com/ann.hince/"
+   ],
+   [
+    "Ann Hince on Facebook",
+    "Follow Ann",
+    "https://www.facebook.com/AnnHinceWisdom/"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "TRAUMA",
+   "title": "Roots of Healing: Breaking Free from Trauma with Hannah Spanke",
+   "url": "https://www.thetragedyacademy.com/roots-of-healing-breaking-free-from-trauma-with-hannah-spanke/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "CHILDHOOD",
+   "title": "Special Guest: Christine Twyman - We’re all traumatized children",
+   "url": "https://www.thetragedyacademy.com/special-guest-christine-twyman-were-all-traumatized-children/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "NLP",
+   "title": "Dr Margit Muller - NLP & Falconry",
+   "url": "https://www.thetragedyacademy.com/dr-margit-muller-nlp-falconry/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MIND & BODY",
+   "title": "Dr. Victor Manzo - Decoding the Matrix",
+   "url": "https://www.thetragedyacademy.com/dr-victor-manzo-decoding-the-matrix/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
