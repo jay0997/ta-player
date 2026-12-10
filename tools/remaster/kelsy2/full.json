@@ -1,0 +1,69 @@
+{
+ "kit": {
+  "queue": 74,
+  "episode": "EP115",
+  "archiveId": "d9a67aaa-f7ba-415d-9eb5-cb52f052c3fd",
+  "oldPage": "https://www.thetragedyacademy.com/live-wait-why-are-we-like-this-spotlight-on-kelsy-ayden-part-2-of-2/",
+  "gary": true,
+  "room": true,
+  "notes": "Live hangout, part 2 with Kelsy and Ayden of Why Are You Like This? Gary decided yes from the episode-specific show notes ('join Jay and Gary for the second part'); he isn't named in the archive words, which are one mixed track (header says The room), so room mode. Comedy first: 4 light lessons. No links in the show notes, so guest card and resources are empty. oldPage is the part-2-of-2 page, not the _part_2 duplicate.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 115,
+ "title": "Wait... Why Are WE Like This?",
+ "subtitle": "Live with Kelsy & Ayden (Part 2 of 2)",
+ "guest": "Kelsy & Ayden",
+ "guestShort": "Kelsy & Ayden",
+ "speakers": [
+  "The room",
+  "The room"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Kelsy and Ayden of Why Are You Like This? close out their live hang with Jay and Gary. Army pranks, a jousting show, Canadian slang, church giggles, and a work call that should have stayed off camera.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Hosts · Why Are You Like This?",
+  "bio": "Kelsy and Ayden host Why Are You Like This?, sharing unscripted conversations about life, marriage, and the things that make them laugh.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "PART 1",
+   "title": "Live & Uncut: Wait... Why are WE Like This? Spotlight on Kelsy & Ayden (Part 1 of 2)",
+   "url": "https://www.thetragedyacademy.com/live-uncut-wait-why-are-we-like-this-spotlight-on-kelsy-ayden-part-1-of-2/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "DETENTION",
+   "title": "Detention Episode! Exploring New Live Formats and Fun Conversations",
+   "url": "https://www.thetragedyacademy.com/detention-episode-exploring-new-live-formats-and-fun-conversations/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "DETENTION",
+   "title": "Detention Episode: Tyler Council of The Reel Idiots",
+   "url": "https://www.thetragedyacademy.com/detention-episode-tyler-council-of-the-reel-idiots/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "LIVE",
+   "title": "Pirate Broadcast: Tragedy Academy Hijacks Florida Men on Florida Man",
+   "url": "https://www.thetragedyacademy.com/pirate-broadcast-tragedy-academy-hijacks-florida-men-on-florida-man/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
