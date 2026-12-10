@@ -1,0 +1,80 @@
+{
+ "kit": {
+  "queue": 55,
+  "episode": "EP151",
+  "archiveId": "0a995ec9-b8a8-4df1-a9a7-82f589d1bd61",
+  "oldPage": "https://www.thetragedyacademy.com/embracing-vulnerability-and-authenticity-with-dr-samantha-harte/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Samantha. Gary no: show notes say Samantha 'joins Jay' (footer 'Hosted by Jay Hicks.'), and Gary is never named or heard in the words. oldPage is the audio page, not the 'Special Video Release' duplicate. One link, her website, from the show notes.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 151,
+ "title": "Embracing Vulnerability & Authenticity",
+ "subtitle": "Recovery, Shame & Making Amends to Yourself",
+ "guest": "Dr. Samantha Harte",
+ "guestShort": "Samantha",
+ "speakers": [
+  "Jay",
+  "Dr. Samantha Harte"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Samantha Harte was five years sober and still run by her inner critic, until someone asked if she'd ever made amends to herself. Shame as a cockroach, joy and truth as daily metrics, and running toward your dreams anyway.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Physical therapist · Author · Performing artist",
+  "bio": "Dr. Samantha Harte is a physical therapist, author, performing artist, podcast host and mother. She writes and speaks about her experience with addiction recovery and building a more compassionate relationship with herself.",
+  "links": [
+   [
+    "Website",
+    "https://www.drsamanthaharte.com"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Dr. Samantha Harte",
+    "Samantha's website, book and work",
+    "https://www.drsamanthaharte.com"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "RECOVERY",
+   "title": "How to Breathe While Suffocating: Addiction, Recovery & Radical Self-Love with Bruce W. Brackett",
+   "url": "https://www.thetragedyacademy.com/how-to-breathe-while-suffocating-addiction-recovery-radical-self-love-with-bruce-w-brackett/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "ADDICTION",
+   "title": "Recovered On Purpose: From Addiction to a Life of Purpose with Adam Gunton",
+   "url": "https://www.thetragedyacademy.com/recovered-on-purpose-from-addiction-to-a-life-of-purpose-with-adam-gunton/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "SOBRIETY",
+   "title": "From Wine Culture to Wake-Up Call: Jenn's Realignment",
+   "url": "https://www.thetragedyacademy.com/from-wine-culture-to-wake-up-call-jenns-realignment/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "INNER CRITIC",
+   "title": "Matthew Scheall: The Battle of the Inner Critic",
+   "url": "https://www.thetragedyacademy.com/matthew-scheall-the-battle-of-the-inner-critic/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
