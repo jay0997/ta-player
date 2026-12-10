@@ -1,0 +1,69 @@
+{
+ "kit": {
+  "queue": 96,
+  "episode": "EP133",
+  "archiveId": "a74262d5-571c-4a3a-b771-b54faf17b8df",
+  "oldPage": "https://www.thetragedyacademy.com/embracing-vulnerability-a-journey-to-self-love-with-furkhan-dandia/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Furkhan only: show notes say Furkhan 'joins Jay' and Gary is never heard or named in the words. No links in the show notes (Furkhan names his Instagram handle and EZ Conversations podcast aloud, no URL), so the card has none.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 133,
+ "title": "Embracing Vulnerability",
+ "subtitle": "A Journey to Self-Love",
+ "guest": "Furkhan Dandia",
+ "guestShort": "Furkhan",
+ "speakers": [
+  "Jay",
+  "Furkhan Dandia"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Furkhan Dandia was an engineer with a solid career when fatherhood and a divorce started asking bigger questions. Shame that thrives on secrecy, men's groups, and why one honest guy in the room gives everyone else permission.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Author · Host, EZ Conversations",
+  "bio": "Furkhan Dandia is an author, mental health advocate and host of the EZ Conversations podcast. He wrote Pursuit of Self-Love and went from engineering to a master's in psychology.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "MEN'S MENTAL HEALTH",
+   "title": "Justin Long on Overcoming Trauma, Toxic Masculinity, and Finding Self-Worth",
+   "url": "https://www.thetragedyacademy.com/justin-long-on-overcoming-trauma-toxic-masculinity-and-finding-self-worth/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "FATHERHOOD",
+   "title": "Overcoming Obstacles and Self-Discovery as a Single Father: A Conversation with Kent Lawlor",
+   "url": "https://www.thetragedyacademy.com/overcoming-obstacles-and-self-discovery-as-a-single-father-a-conversation-with-kent-lawlor/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "VULNERABILITY",
+   "title": "Embracing Vulnerability and Authenticity with Dr. Samantha Harte",
+   "url": "https://www.thetragedyacademy.com/embracing-vulnerability-and-authenticity-with-dr-samantha-harte/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MINDFULNESS",
+   "title": "The Power of Self-Awareness: Being Present and Non-Judgmental with AmiLynne Carroll",
+   "url": "https://www.thetragedyacademy.com/the-power-of-self-awareness-being-present-and-non-judgmental-with-amilynne-carroll/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
