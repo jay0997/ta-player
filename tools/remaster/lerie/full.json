@@ -1,0 +1,92 @@
+{
+ "kit": {
+  "queue": 85,
+  "episode": "EP013",
+  "archiveId": "14b4e493-8581-43ce-99ab-83a5ccc909d7",
+  "oldPage": "https://www.thetragedyacademy.com/special-guest-amy-lerie-no-plan-bs-and-no-giving-up/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Amy only. Gary decided no: show notes say Amy joins Jay Hicks, Jay opens 'today I am joined by', catalog marks it no-Gary, and Gary is never named or heard. Archive speaker turns are rough. Links are the three from the show notes (website, Instagram, Spotify). One lesson quote (weighted vest) is Jay's line, sitting on the guest track.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 13,
+ "title": "No Plan B's",
+ "subtitle": "Leaving the Classroom for London & Music",
+ "guest": "Amy Lerie",
+ "guestShort": "Amy",
+ "speakers": [
+  "Jay",
+  "Amy Lerie"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Amy Lerie had a math teaching job in France she could have kept for 40 years. She couldn't picture it, so she moved to London to sing. Guilt, plan B's, the dad who built everything without being loud, and meditation.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Singer-songwriter",
+  "bio": "Amy Lerie is a French-born singer and songwriter who taught math in France before moving to London to pursue music. Her song Higher was recorded in Nashville.",
+  "links": [
+   [
+    "Website",
+    "https://www.amyleriemusic.com/"
+   ],
+   [
+    "Instagram",
+    "https://www.instagram.com/amy_lerie/"
+   ],
+   [
+    "Spotify",
+    "https://open.spotify.com/artist/0gc5iYMXD4Nb08xV3PE6Rq"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Amy Lerie Music",
+    "Amy's website",
+    "https://www.amyleriemusic.com/"
+   ],
+   [
+    "Amy Lerie on Instagram",
+    "Follow Amy",
+    "https://www.instagram.com/amy_lerie/"
+   ],
+   [
+    "Amy Lerie on Spotify",
+    "Listen to Higher and more",
+    "https://open.spotify.com/artist/0gc5iYMXD4Nb08xV3PE6Rq"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "MUSIC",
+   "title": "Unraveling the Healing Power of Music with Emma G",
+   "url": "https://www.thetragedyacademy.com/unraveling-the-healing-power-of-music-with-emma-g/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MUSIC & PERSISTENCE",
+   "title": "Harmonizing Through Hard Times: Alissa Musto Shares Her Story",
+   "url": "https://www.thetragedyacademy.com/harmonizing-through-hard-times-alissa-musto-shares-her-story/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MEDITATION",
+   "title": "Finding Calm Amidst Chaos with Ann Swanson",
+   "url": "https://www.thetragedyacademy.com/finding-calm-amidst-chaos-with-ann-swanson/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
