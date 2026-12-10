@@ -1,0 +1,89 @@
+{
+ "kit": {
+  "queue": 8,
+  "episode": "EP059",
+  "archiveId": "bd97e44e-d1fa-42bf-ac8c-219b3d254921",
+  "oldPage": "https://www.thetragedyacademy.com/kerri-mckinney-perfectly-imperfect/",
+  "gary": true,
+  "room": false,
+  "notes": "Kerri with Jay and Gary: show notes say 'Kerri joins Jay and Gary', and Gary is heard (archive host labels Jay + Gary; Gary's lines sit on the guest track in places, so lessons use only lines checked as Kerri's). Links are the website and Instagram from the show notes. Books mentioned (Untamed, Open Book) have no links in the notes.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 59,
+ "title": "Perfectly Imperfect",
+ "subtitle": "Sobriety, Shame & Taking Off the Mask",
+ "guest": "Kerri McKinney",
+ "guestShort": "Kerri",
+ "speakers": [
+  "Jay",
+  "Kerri McKinney"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "From the outside, Kerri McKinney's life looked like a win: big house, corporate career, champagne every night. She tells Jay and Gary what the mask was hiding, what getting sober finally made room for, and why being a beautiful hot mess beats pretending.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Empowerment coach & speaker",
+  "bio": "Kerri McKinney is an empowerment coach and speaker who shares her experience with addiction, sobriety, and self-acceptance. She spent about ten years in the corporate world before getting sober.",
+  "links": [
+   [
+    "Website",
+    "https://www.kerrimckinney.com/"
+   ],
+   [
+    "Instagram",
+    "https://www.instagram.com/kerrimckinney9/"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Kerri McKinney",
+    "Coaching and speaking",
+    "https://www.kerrimckinney.com/"
+   ],
+   [
+    "Kerri on Instagram",
+    "Follow Kerri",
+    "https://www.instagram.com/kerrimckinney9/"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "RECOVERY",
+   "title": "From Wine Culture to Wake-Up Call: Jenn's Realignment",
+   "url": "https://www.thetragedyacademy.com/from-wine-culture-to-wake-up-call-jenns-realignment/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "ADDICTION",
+   "title": "How to Breathe While Suffocating: Addiction, Recovery & Radical Self-Love with Bruce W. Brackett",
+   "url": "https://www.thetragedyacademy.com/how-to-breathe-while-suffocating-addiction-recovery-radical-self-love-with-bruce-w-brackett/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "RECOVERY",
+   "title": "Recovered On Purpose: From Addiction to a Life of Purpose with Adam Gunton",
+   "url": "https://www.thetragedyacademy.com/recovered-on-purpose-from-addiction-to-a-life-of-purpose-with-adam-gunton/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "TATTOOS",
+   "title": "Ink and Integrity: Sam 'High Noon' Suarez on Tattooing Tales and Artistic Truths",
+   "url": "https://www.thetragedyacademy.com/ink-and-integrity-sam-high-noon-suarez-on-tattooing-tales-and-artistic-truths/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
