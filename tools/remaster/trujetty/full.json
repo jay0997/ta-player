@@ -1,0 +1,89 @@
+{
+ "kit": {
+  "queue": 21,
+  "episode": "EP055",
+  "archiveId": "c80e264e-6c4a-4658-9958-b78115b7bdcd",
+  "oldPage": "https://www.thetragedyacademy.com/trujetty-jetty-nieuwenhuis-the-rebel-influencer/",
+  "gary": true,
+  "room": false,
+  "notes": "Jay, Gary and Jetty. Gary decided yes: the episode text says Jetty joins Jay and Gary, Jay says 'Gary and I talk about this' on air (43:01), and a third voice tells his Cleveland and Amsterdam stories; gets the in-memoriam card. Archive speaker turns are rough (most host lines sit on the guest track); check at release. Links: website and Instagram from the show notes. Lyme and doctor claims left out of lessons.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 55,
+ "title": "The Rebel Influencer",
+ "subtitle": "Masks, Body Image & Being a Whole Person",
+ "guest": "Jetty Nieuwenhuis",
+ "guestShort": "Jetty",
+ "speakers": [
+  "Jay",
+  "Jetty Nieuwenhuis"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Jetty Nieuwenhuis, TruJetty, calls herself the rebel influencer. From a Dutch dairy farm to Canada, she talks with Jay and Gary about body image, bulimia, Lyme disease and why the whole person belongs in the picture, hard days included.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Speaker · Model · Wellness advocate (TruJetty)",
+  "bio": "Jetty Nieuwenhuis, known as TruJetty, is a speaker, model and wellness advocate. She grew up in the Netherlands and now lives on a dairy farm in Canada.",
+  "links": [
+   [
+    "Website",
+    "https://www.trujetty.com/"
+   ],
+   [
+    "Instagram",
+    "https://www.instagram.com/trujetty/"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "TruJetty",
+    "Jetty's website",
+    "https://www.trujetty.com/"
+   ],
+   [
+    "TruJetty on Instagram",
+    "Follow Jetty",
+    "https://www.instagram.com/trujetty/"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "BODY IMAGE",
+   "title": "Olivia Blair: Body Dysmorphia",
+   "url": "https://www.thetragedyacademy.com/olivia-blair-body-dysmorphia/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "BEING HEARD",
+   "title": "Rachel Macdonald: Supposed to Suffer",
+   "url": "https://www.thetragedyacademy.com/special-guest-rachel-macdonald-supposed-to-suffer/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "SELF-WORTH",
+   "title": "Kerri McKinney: Perfectly Imperfect",
+   "url": "https://www.thetragedyacademy.com/kerri-mckinney-perfectly-imperfect/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "NEW COUNTRY",
+   "title": "Navigating the Immigrant Experience: A Conversation with Krishnni Khanna",
+   "url": "https://www.thetragedyacademy.com/navigating-the-immigrant-experience-a-conversation-with-krishnni-khanna/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
