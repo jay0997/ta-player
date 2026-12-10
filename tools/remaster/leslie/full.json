@@ -1,0 +1,69 @@
+{
+ "kit": {
+  "queue": 19,
+  "episode": "EP137",
+  "archiveId": "bd8b9ff6-a6c9-4ca6-a382-f910c1b15ed1",
+  "oldPage": "https://www.thetragedyacademy.com/unmasking-femininity-and-embracing-the-present-a-conversation-with-leslie-draffin/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Leslie only. Gary decided no: show notes say Leslie joins Jay, archive host labels are Jay only (Riverside separate tracks), and Gary isn't heard or named. No links in the current show notes, so the guest card and resources are empty until verified ones are added. Left out of lessons: her diagnosis story, the medical-study and C-section claims, and the default-mode-network science.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 137,
+ "title": "Unmasking Femininity",
+ "subtitle": "Identity, Shame & Embracing the Present",
+ "guest": "Leslie Draffin",
+ "guestShort": "Leslie",
+ "speakers": [
+  "Jay",
+  "Leslie Draffin"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Leslie Draffin spent years reading the news while feeling like a stranger in her own life. She and Jay get into shame, achievement as armor, femininity, and what happens when you finally take the mask off.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Former TV news anchor · Somatic psychedelic guide",
+  "bio": "Leslie Draffin is a former TV news anchor who now describes her work as somatic psychedelic guidance, helping women come back home to themselves.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "MASKS",
+   "title": "Unveiling the Masks: An Exploration of Personal Authenticity with Jisun Sunny Fisher, Ph.D.",
+   "url": "https://www.thetragedyacademy.com/unveiling-the-masks-an-exploration-of-personal-authenticity-with-jisun-sunny-fisher-phd/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "PSYCHEDELICS",
+   "title": "Inside the Magic Mushroom with Special Guest Rev. Gabriel Castillo",
+   "url": "https://www.thetragedyacademy.com/inside-the-magic-mushroom-with-special-guest-rev-gabriel-castillo/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "VULNERABILITY",
+   "title": "Embracing Vulnerability and Authenticity with Dr. Samantha Harte",
+   "url": "https://www.thetragedyacademy.com/embracing-vulnerability-and-authenticity-with-dr-samantha-harte/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "PRESENCE",
+   "title": "The Power of Self-Awareness: Being Present and Non-Judgmental with AmiLynne Carroll",
+   "url": "https://www.thetragedyacademy.com/the-power-of-self-awareness-being-present-and-non-judgmental-with-amilynne-carroll/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
