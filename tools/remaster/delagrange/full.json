@@ -1,0 +1,80 @@
+{
+ "kit": {
+  "queue": 119,
+  "episode": "EP106",
+  "archiveId": "32a7a0f9-87a5-4e04-b8d8-c37850e35fe0",
+  "oldPage": "https://www.thetragedyacademy.com/the-transformative-journey-of-fighter-jordan-delagrange/",
+  "gary": true,
+  "room": false,
+  "notes": "Gary co-hosts: the episode text says Jordan joins Jay and Gary, Jay greets him at 1:38, Jordan says 'like Gary was saying' at 25:27, and Gary's Ultimate Fighter production talk runs on the host track (~13:00-18:00). Separate tracks, so no room mode. One guest link (Sanctuary of Art and Healing) from this episode's notes; his Instagram is only on the EP10 page, so it's left out. Second visit: EP10 is in more.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 106,
+ "title": "The Transformative Journey",
+ "subtitle": "A Fighter's Heart, Two Losses & Prevention",
+ "guest": "Jordan Delagrange",
+ "guestShort": "Jordan",
+ "speakers": [
+  "Jay",
+  "Jordan Delagrange"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Jordan Delagrange comes back to Jay and Gary as an amateur MMA fighter. Two losses, a mentor gone, a book written out of anger, and the question every fighter eventually asks: why am I in here?",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Martial artist · Founder, Sanctuary of Art and Healing",
+  "bio": "Jordan Delagrange is a Marine Corps veteran, martial artist and founder of Sanctuary of Art and Healing. At the time of this conversation he was fighting as an amateur and finishing his book, The Five Elements of Preventative Medicine.",
+  "links": [
+   [
+    "Sanctuary of Art and Healing",
+    "https://www.sanctuaryofartandhealing.com/"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Sanctuary of Art and Healing",
+    "Jordan's practice and community care",
+    "https://www.sanctuaryofartandhealing.com/"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "FIRST VISIT",
+   "title": "Special Guest: Jordan Delagrange - Martial Arts & Wellness",
+   "url": "https://www.thetragedyacademy.com/special-guest-jordan-delagrange-martial-arts-wellness/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "FIGHTERS",
+   "title": "Fighter's Philosophy: How Bobby Maximus Knocks Out Fear with Kindness",
+   "url": "https://www.thetragedyacademy.com/fighters-philosophy-how-bobby-maximus-knocks-out-fear-with-kindness/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MMA",
+   "title": "UFC Fighter Vince Murdock | Fighting through a traumatic brain disorder",
+   "url": "https://www.thetragedyacademy.com/ufc-fighter-vince-murdock-fighting-through-a-traumatic-brain-disorder/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MARTIAL ARTS",
+   "title": "Belts, Bali, & Business: Nico Verresen’s Path from Champion to Coach",
+   "url": "https://www.thetragedyacademy.com/belts-bali-business-nico-verresens-path-from-champion-to-coach/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
