@@ -1,0 +1,69 @@
+{
+ "kit": {
+  "queue": 95,
+  "episode": "EP136",
+  "archiveId": "705bb866-dfc9-4fb3-b12c-1e83ba5b8b4e",
+  "oldPage": "https://www.thetragedyacademy.com/unveiling-the-masks-an-exploration-of-personal-authenticity-with-jisun-sunny-fisher-phd/",
+  "gary": true,
+  "room": false,
+  "notes": "Gary co-hosts: show notes say Dr. J 'joins Jay and Gary', and he's named in the words (Jay: 'Gary's from Cleveland' 4:24; Dr. J: 'I wonder if Gary has thoughts on the mask' 11:34). Gary rides Jay's track. No guest links in the show notes, so the card has none.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 136,
+ "title": "Unveiling the Masks",
+ "subtitle": "An Exploration of Personal Authenticity",
+ "guest": "Jisun Sunny Fisher, Ph.D.",
+ "guestShort": "Dr. J",
+ "speakers": [
+  "Jay",
+  "Jisun Sunny Fisher, Ph.D."
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Dr. J sits down with Jay and Gary and a hypnosis joke turns into a real look at the masks we carry. Flow, the stories we adopted as toddlers, and what happens when you finally check the map you've been driving with.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Psychologist · Author, The Bodhi Blueprint",
+  "bio": "Jisun Sunny Fisher, Ph.D., known as Dr. J, is a licensed psychologist and the author of The Bodhi Blueprint. Her work looks at identity, personal narratives and self-compassion.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "AUTHENTICITY",
+   "title": "Embracing Vulnerability and Authenticity with Dr. Samantha Harte",
+   "url": "https://www.thetragedyacademy.com/embracing-vulnerability-and-authenticity-with-dr-samantha-harte/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MASKS",
+   "title": "Behind the Mask: Aaron Gold's Journey of Comedy and Candidness",
+   "url": "https://www.thetragedyacademy.com/behind-the-mask-aaron-golds-journey-of-comedy-and-candidness/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "BEING PRESENT",
+   "title": "The Power of Self-Awareness: Being Present and Non-Judgmental with AmiLynne Carroll",
+   "url": "https://www.thetragedyacademy.com/the-power-of-self-awareness-being-present-and-non-judgmental-with-amilynne-carroll/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "IDENTITY",
+   "title": "Unmasking Femininity and Embracing the Present: A Conversation with Leslie Draffin",
+   "url": "https://www.thetragedyacademy.com/unmasking-femininity-and-embracing-the-present-a-conversation-with-leslie-draffin/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
