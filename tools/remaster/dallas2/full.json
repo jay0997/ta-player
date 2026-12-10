@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 47, "episode": "EP095", "archiveId": "d38f5907-eef6-4f5c-be57-f5d03ef5587a",
+  "oldPage": "https://www.thetragedyacademy.com/dallas-fueston-creativity-challenges-and-persistence-part-2/",
+  "gary": true, "room": false,
+  "notes": "Gary is on: episode text says Dallas 'continues his conversation with Jay and Gary' and gives Gary his own bullet (still wants the trick explained); in the words Dallas thanks him ('gary i appreciate', 'go draw like Gary's saying') and the close thanks Gary. The host track is heavily Gary's (UNLV, Vegas, TV production stories) and the archive words are patchy, so all lessons are Dallas's own lines. No guest links in the show notes, so links are empty.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 95,
+ "title": "The Art of Detachment",
+ "subtitle": "Creativity, Challenges & Persistence, Part 2",
+ "guest": "Dallas Fueston",
+ "guestShort": "Dallas",
+ "speakers": ["Jay", "Dallas Fueston"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Part 2 with magician Dallas Fueston and Jay and Gary: the shows that bomb, notes that turn your favorite idea vanilla, and the freedom of letting the work go once it's out there. Gary still wants to know how that trick works. Some mysteries survive the interview.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Magician & illusionist",
+  "bio": "Dallas Fueston is a magician, illusionist, and creator who develops performances and illusion projects. His work brings together magic, theatrical storytelling, and other forms of visual expression.",
+  "links": []
+ },
+ "resources": {"links": []},
+ "more": [
+  {"tag": "PART 1", "title": "Dallas Fueston: Creativity, Inspiration, and Relationships — Part 1", "url": "https://www.thetragedyacademy.com/dallas-fueston-creativity-inspiration-and-relationships-part-1/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "MENTALISM", "title": "Exploring Mentalism, Martial Arts, and Self-Discovery with Jon Pritchard", "url": "https://www.thetragedyacademy.com/exploring-mentalism-martial-arts-and-self-discovery-with-jon-pritchard/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "CREATIVITY", "title": "Navigating Creativity and Adversity with Stephen V. Stone", "url": "https://www.thetragedyacademy.com/navigating-creativity-and-adversity-with-stephen-v-stone/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "CREATIVE CHAOS", "title": "Navigating Creative Chaos: From Letterman to Unlikely Discoveries with Steve Young", "url": "https://www.thetragedyacademy.com/navigating-creative-chaos-from-letterman-to-unlikely-discoveries-with-steve-young/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
