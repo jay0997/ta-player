@@ -1,0 +1,69 @@
+{
+ "kit": {
+  "queue": 12,
+  "episode": "DET 2023-12-20",
+  "archiveId": "3695afd8-e8b4-4c8f-8eaf-e8ab832833c8",
+  "oldPage": "https://www.thetragedyacademy.com/bonus-detention-indie-films-unscripted-laughs/",
+  "gary": false,
+  "room": true,
+  "notes": "Jay and Jonah only: show notes say Jonah 'joins Jay', and Jay says on air that Gary is not here and skipped the film festival (Gary is talked about, not heard). One mixed track, so words run in 'the room' mode. Detention: comedy first, four light lessons. No guest links in the old show notes (the Reel Idiots are named without a link).",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": null,
+ "title": "Indie Films & Unscripted Laughs",
+ "subtitle": "Bonus Detention with Jonah",
+ "guest": "Jonah",
+ "guestShort": "Jonah",
+ "speakers": [
+  "The room",
+  "The room"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Jay and Jonah went to the Tampa Bay Underground Film Festival to cheer on the Reel Idiots. The report back makes it about two minutes before the ADHD spider monkey takes the wheel: knockoff toys, a smoking Lightning McQueen and Michael Jordan's mustache.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Former Tragedy Academy intern",
+  "bio": "Jonah is a former Tragedy Academy intern and a returning guest who has been around the studio since day one.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "DETENTION",
+   "title": "Detention Episode: Tyler Council of The Reel Idiots",
+   "url": "https://www.thetragedyacademy.com/detention-episode-tyler-council-of-the-reel-idiots/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "JONAH",
+   "title": "Bonus Detention: Generational Gaps and Unconventional Wisdom",
+   "url": "https://www.thetragedyacademy.com/bonus-detention-generational-gaps-and-unconventional-wisdom/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "ADHD",
+   "title": "Embracing ADHD: A Journey of Authenticity and Self-Discovery",
+   "url": "https://www.thetragedyacademy.com/embracing-adhd-a-journey-of-authenticity-and-self-discovery/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "DETENTION",
+   "title": "Detention Episode: Would You Smoke Willie Nelson's Braid?",
+   "url": "https://www.thetragedyacademy.com/detention-episode-would-you-smoke-willie-nelsons-braid/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
