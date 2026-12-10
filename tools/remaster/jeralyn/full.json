@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 43, "episode": "EP139", "archiveId": "32cb2a5e-6394-468f-ab20-6efc573d6a19",
+  "oldPage": "https://www.thetragedyacademy.com/sound-as-a-path-to-healing-with-jeralyn-glass/",
+  "gary": true, "room": false,
+  "notes": "Gary is on: episode text says 'Jeralyn joins Jay and Gary', Jay brings Gary in on the host track ('gary, do you have anything you want to interject here?') and Jeralyn speaks to him ('gary, do you know?'). Host track mixes Jay and Gary; the one host lesson is Jay's own waypoint line. Links are the three from the current show notes. Book Sacred Vibrations and the app have no URL in the notes, so none added.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 139,
+ "title": "Sound as a Path to Healing",
+ "subtitle": "Broadway, Opera, Grief & the Singing Bowls",
+ "guest": "Jeralyn Glass",
+ "guestShort": "Jeralyn",
+ "speakers": ["Jay", "Jeralyn Glass"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Jeralyn Glass went from Broadway at 19 to opera stages across Europe, then lost her son and found her way through it with crystal singing bowls. She sits down with Jay and Gary on humming, memory, grief, and why every voice has its own fingerprint.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Singer · Founder, Crystal Cadence · Author, Sacred Vibrations",
+  "bio": "Jeralyn Glass is a singer, sound meditation practitioner, founder of Crystal Cadence, and author of Sacred Vibrations. Her career took her from Broadway to opera and later into crystal sound meditation.",
+  "links": [["Website", "http://www.jeralynglass.com/"], ["Crystal Cadence", "http://www.crystalcadence.com/"], ["Instagram", "https://www.instagram.com/crystalcadencela/"]]
+ },
+ "resources": {"links": [["Jeralyn Glass", "Jeralyn's website", "http://www.jeralynglass.com/"], ["Crystal Cadence", "Crystal sound meditation and trainings", "http://www.crystalcadence.com/"], ["Crystal Cadence on Instagram", "Follow along", "https://www.instagram.com/crystalcadencela/"]]},
+ "more": [
+  {"tag": "MUSIC", "title": "Unraveling the Healing Power of Music with Emma G", "url": "https://www.thetragedyacademy.com/unraveling-the-healing-power-of-music-with-emma-g/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "GRIEF", "title": "Navigating the Grief of Losing Both Parents with Aliza Sherman", "url": "https://www.thetragedyacademy.com/navigating-the-grief-of-losing-both-parents-with-aliza-sherman/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "MUSIC", "title": "Harmonizing Through Hard Times: Alissa Musto Shares Her Story", "url": "https://www.thetragedyacademy.com/harmonizing-through-hard-times-alissa-musto-shares-her-story/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "GRIEF & HEALING", "title": "Better Off Bald: Andrea Wilson Woods on Advocacy, Grief & Healing Through Action", "url": "https://www.thetragedyacademy.com/better-off-bald-andrea-wilson-woods-on-advocacy-grief-healing-through-action/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
