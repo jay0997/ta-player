@@ -1,0 +1,63 @@
+{
+ "kit": {
+  "queue": 27,
+  "episode": "EP061",
+  "archiveId": "5729e803-2931-4f20-a1e7-d3983e9b6fd0",
+  "oldPage": "https://www.thetragedyacademy.com/dan-lambert-american-top-team-aew/",
+  "gary": true,
+  "room": false,
+  "notes": "Gary co-hosts: show notes say 'Dan joins Jay Hicks and Gary DeFranco' in the episode text, and in the words Jay hands Gary the guest intro ('I'm going to let Gary who's here today introduce our guests'). Archive turns are coarse auto-turns (most lines land on the guest), so every lesson quote was checked in context to be Dan's. Kept two-speaker mode like the archive pass. No guest links in the show notes. Heavy profanity in the words; quotes and copy are clean.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 61,
+ "title": "American Top Team & AEW",
+ "subtitle": "Dan Lambert on MMA, Wrestling & Passion",
+ "guest": "Dan Lambert",
+ "guestShort": "Dan",
+ "speakers": [
+  "Jay",
+  "Dan Lambert"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Dan Lambert built American Top Team out of love for MMA, then found his way into pro wrestling. Jay and Gary get the stories, the business behind the passion, and why luck looks a lot like hard work.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Owner · American Top Team",
+  "bio": "Dan Lambert is the owner of American Top Team, the MMA gym he built around his love of the sport. He also stepped into professional wrestling, including AEW.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "MMA",
+   "title": "Ultimate Fighter Kelvin Gastelum",
+   "url": "https://www.thetragedyacademy.com/ultimate-fighter-kelvin-gastelum/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "WRESTLING",
+   "title": "The Power of Love and Wrestling: A Conversation with Ellie Neidhart",
+   "url": "https://www.thetragedyacademy.com/the-power-of-love-and-wrestling-a-conversation-with-ellie-neidhart/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "FIGHTERS",
+   "title": "Artem Lobov - The Russian Hammer",
+   "url": "https://www.thetragedyacademy.com/artem-lobov-the-russian-hammer/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
