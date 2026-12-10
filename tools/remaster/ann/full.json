@@ -1,0 +1,69 @@
+{
+ "kit": {
+  "queue": 42,
+  "episode": "EP142",
+  "archiveId": "6ee8b58b-cd11-4c27-902e-ab8b46408646",
+  "oldPage": "https://www.thetragedyacademy.com/finding-calm-amidst-chaos-with-ann-swanson/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Ann only (show notes say she joins Jay Hicks; Gary is only mentioned near the end, as someone Jay will pass the book to). No links in the show notes, so none. Left out her health-benefit stats (blood pressure, telomeres) and the astral force field story.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 142,
+ "title": "Finding Calm Amidst Chaos",
+ "subtitle": "Meditation for the Real World",
+ "guest": "Ann Swanson",
+ "guestShort": "Ann",
+ "speakers": [
+  "Jay",
+  "Ann Swanson"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Ann Swanson figured her busy brain made her the wrong person for meditation. Turns out she needed a different kind. Jay gets walked through a muscle-relaxation exercise on camera, plus a one-minute pause you can take anywhere.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Yoga Therapist · Author",
+  "bio": "Ann Swanson holds a Master of Science in Yoga Therapy and is the author of Science of Yoga and Meditation for the Real World. Her work makes yoga and meditation practical for everyday life.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "SELF-AWARENESS",
+   "title": "The Power of Self-Awareness: Being Present and Non-Judgmental with AmiLynne Carroll",
+   "url": "https://www.thetragedyacademy.com/the-power-of-self-awareness-being-present-and-non-judgmental-with-amilynne-carroll/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MINDFULNESS",
+   "title": "Harnessing Positive Psychology: A Discussion on Take Two Minutes with Marc S. Fussell",
+   "url": "https://www.thetragedyacademy.com/harnessing-positive-psychology-a-discussion-on-take-two-minutes-with-marc-s-fussell/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "HEALING",
+   "title": "Sound as a Path to Healing with Jeralyn Glass",
+   "url": "https://www.thetragedyacademy.com/sound-as-a-path-to-healing-with-jeralyn-glass/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "SPIRITUALITY & SCIENCE",
+   "title": "Bridging Spirituality and Science with Crystal Cassidy",
+   "url": "https://www.thetragedyacademy.com/bridging-spirituality-and-science-with-crystal-cassidy/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
