@@ -1,0 +1,92 @@
+{
+ "kit": {
+  "queue": 61,
+  "episode": "EP069",
+  "archiveId": "02a66678-276e-4f5d-ae82-bd68b8ea0315",
+  "oldPage": "https://www.thetragedyacademy.com/dr-victor-manzo-decoding-the-matrix/",
+  "gary": true,
+  "room": false,
+  "notes": "Gary decided yes: show notes say Vic 'joins Jay Hicks and Gary DeFranco', and Gary is heard (Jay: 'gary, gary, are you in the matrix?' 0:20 during his glitchy call-in; 'gary, do you have anything you want to ask' 46:36). Archive speaker turns were hand-marked and lump Jay/Gary into the guest track in places, so three lessons are host lines (human being vs. human doing, authentic, art). Links are the three from the show notes.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 69,
+ "title": "Decoding the Matrix",
+ "subtitle": "Dr. Victor Manzo on Burnout, Fulfillment & Living on E",
+ "guest": "Dr. Victor Manzo",
+ "guestShort": "Vic",
+ "speakers": [
+  "Jay",
+  "Dr. Victor Manzo"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Dr. Vic Manzo hit his financial peak as a chiropractor and felt exhausted anyway. Golden handcuffs, being a human being instead of a human doing, and why he'd rather live on E than live with regrets. Gary's call-in glitches make the matrix very literal.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Chiropractor · Business & spiritual mindset coach",
+  "bio": "Dr. Victor Manzo is a chiropractor, business and spiritual mindset coach, author, and host of The Mindful Experiment.",
+  "links": [
+   [
+    "Website",
+    "https://www.empoweryourreality.com/coaching"
+   ],
+   [
+    "LinkedIn",
+    "https://www.linkedin.com/in/drmanzo/"
+   ],
+   [
+    "The Mindful Experiment",
+    "https://drvicmanzo.wixsite.com/themindfulexperiment"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Empower Your Reality",
+    "Vic's coaching",
+    "https://www.empoweryourreality.com/coaching"
+   ],
+   [
+    "The Mindful Experiment",
+    "Vic's podcast",
+    "https://drvicmanzo.wixsite.com/themindfulexperiment"
+   ],
+   [
+    "Dr. Vic Manzo on LinkedIn",
+    "Connect with Vic",
+    "https://www.linkedin.com/in/drmanzo/"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "SPIRITUALITY",
+   "title": "Bridging Spirituality and Science with Crystal Cassidy",
+   "url": "https://www.thetragedyacademy.com/bridging-spirituality-and-science-with-crystal-cassidy/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "ENTREPRENEURSHIP",
+   "title": "Scott Edwards - Comedy Club Pioneer & Entrepreneur",
+   "url": "https://www.thetragedyacademy.com/scott-edwards-comedy-club-pioneer-entrepreneur/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "COACHING",
+   "title": "Belts, Bali, & Business: Nico Verresen's Path from Champion to Coach",
+   "url": "https://www.thetragedyacademy.com/belts-bali-business-nico-verresens-path-from-champion-to-coach/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
