@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 102, "episode": "EP099", "archiveId": "5d68a671-3c35-4ab5-bab7-92ed89040597",
+  "oldPage": "https://www.thetragedyacademy.com/perception-action-and-self-development-unveiling-the-truths-with-vin-infante/",
+  "gary": false, "room": false,
+  "notes": "Solo Jay. Show notes say 'Vin joins Jay Hicks'; Gary is never named or heard in the words. Separate guest track. Link is the one website from the current show notes (Vin names his free Mission Board resource there in the words).",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 99,
+ "title": "Perception & Action",
+ "subtitle": "Vin Infante on Identity, Accountability & Change",
+ "guest": "Vin Infante",
+ "guestShort": "Vin",
+ "speakers": ["Jay", "Vin Infante"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Vin Infante got bullied most of his life, spent thirteen years in mental health, then had one honest conversation with himself in the mirror. Identities, accountability, and the question that changes everything: who do you want to be?",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Mindset coach · Psychotherapist",
+  "bio": "Vincent \"Vin\" Infante is a mindset coach and psychotherapist with experience in inpatient, outpatient, community and private practice settings. His work draws on his professional training and his own experience of personal change.",
+  "links": [["Website", "https://www.vincentinfante.life"]]
+ },
+ "resources": {"links": [["Vin Infante", "Coaching, plus his free Mission Board resource", "https://www.vincentinfante.life"]]},
+ "more": [
+  {"tag": "VULNERABILITY", "title": "Embracing Vulnerability and Authenticity with Dr. Samantha Harte", "url": "https://www.thetragedyacademy.com/embracing-vulnerability-and-authenticity-with-dr-samantha-harte/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "SELF-AWARENESS", "title": "The Power of Self-Awareness: Being Present and Non-Judgmental with AmiLynne Carroll", "url": "https://www.thetragedyacademy.com/the-power-of-self-awareness-being-present-and-non-judgmental-with-amilynne-carroll/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "MINDSET", "title": "Harnessing Positive Psychology: A Discussion on Take Two Minutes with Marc S. Fussell", "url": "https://www.thetragedyacademy.com/harnessing-positive-psychology-a-discussion-on-take-two-minutes-with-marc-s-fussell/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "MENTAL HEALTH", "title": "Daniel Maigler on Mental Health, Emotional Support Animals, and Authenticity", "url": "https://www.thetragedyacademy.com/daniel-maigler-on-mental-health-emotional-support-animals-and-authenticity/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
