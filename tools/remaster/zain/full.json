@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 110, "episode": "EP023", "archiveId": "234d7dad-0c53-4f25-8d7c-b9b94f0b6d1e",
+  "oldPage": "https://www.thetragedyacademy.com/the-power-of-vulnerability-zain-of-aftersound-gets-real-about-making-music/",
+  "gary": false, "room": false,
+  "notes": "Solo Jay with Zain of Aftersound. Gary not on: show notes say only Jay and the words never mention Gary. Links are the two from the current show notes (Linktree, Instagram).",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 23,
+ "title": "The Power of Vulnerability",
+ "subtitle": "Zain of Aftersound Gets Real About Making Music",
+ "guest": "Zain of Aftersound",
+ "guestShort": "Zain",
+ "speakers": ["Jay", "Zain of Aftersound"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Zain wanted the drums. His college roommates handed him the mic instead. Rock Band, sad songs, Coffee with Aftersound, and why your weird, unique self is exactly what people want to hear.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Singer, songwriter & producer · Aftersound",
+  "bio": "Zain is the singer, songwriter, musician, and producer behind Aftersound. He also hosts Coffee with Aftersound, where he shares conversations and reflections on creativity and life.",
+  "links": [["Aftersound links", "https://linktr.ee/aftersound"], ["Instagram", "https://www.instagram.com/aftersound/"]]
+ },
+ "resources": {"links": [["Aftersound", "Music and links", "https://linktr.ee/aftersound"], ["Aftersound on Instagram", "Follow Zain", "https://www.instagram.com/aftersound/"]]},
+ "more": [
+  {"tag": "MUSIC", "title": "Unraveling the Healing Power of Music with Emma G", "url": "https://www.thetragedyacademy.com/unraveling-the-healing-power-of-music-with-emma-g/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "MUSIC", "title": "Harmonizing Through Hard Times: Alissa Musto Shares Her Story", "url": "https://www.thetragedyacademy.com/harmonizing-through-hard-times-alissa-musto-shares-her-story/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "CREATIVITY", "title": "Resilience and Creativity: A Conversation with Dani Meza of The Crushed Velvets", "url": "https://www.thetragedyacademy.com/resilience-and-creativity-a-conversation-with-dani-meza-of-the-crushed-velvets/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "VULNERABILITY", "title": "Embracing Vulnerability: A Journey to Self-Love with Furkhan Dandia", "url": "https://www.thetragedyacademy.com/embracing-vulnerability-a-journey-to-self-love-with-furkhan-dandia/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
