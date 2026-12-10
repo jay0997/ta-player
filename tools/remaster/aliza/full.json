@@ -1,0 +1,63 @@
+{
+ "kit": {
+  "queue": 29,
+  "episode": "EP036",
+  "archiveId": "993c4fa3-6f46-40da-a8d7-e6702b40f116",
+  "oldPage": "https://www.thetragedyacademy.com/navigating-the-grief-of-losing-both-parents-with-aliza-sherman/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Aliza only: Jay hosts alone, Gary not heard or named in the words or the episode text (archive meta listed Gary as a host label only). No guest links in the show notes, so guestCard and resources links are empty; Aliza names her website and Twitter in the words but nothing in the notes confirms them.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 36,
+ "title": "Losing Both Parents",
+ "subtitle": "Grief, Caregiving & the Help Families Need",
+ "guest": "Aliza Sherman",
+ "guestShort": "Aliza",
+ "speakers": [
+  "Jay",
+  "Aliza Sherman"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Aliza Sherman lost both parents inside two years, one fast, one slow. Grief that starts before the goodbye, anger turned into fuel, asking for help, and why we need to talk about death out loud.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Author · Entrepreneur · Web pioneer",
+  "bio": "Aliza Sherman is an author, entrepreneur, and web pioneer. She co-founded Ellementa, a company focused on educating women about cannabis and wellness.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "GRIEF",
+   "title": "Better Off Bald: Andrea Wilson Woods on Advocacy, Grief & Healing Through Action",
+   "url": "https://www.thetragedyacademy.com/better-off-bald-andrea-wilson-woods-on-advocacy-grief-healing-through-action/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "CAREGIVING",
+   "title": "Special Guest: Dee McB - Compassion Fatigue",
+   "url": "https://www.thetragedyacademy.com/special-guest-dee-mcb-compassion-fatigue/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "FAMILY",
+   "title": "The Art of Forgiveness with Dara McKinley",
+   "url": "https://www.thetragedyacademy.com/the-art-of-forgiveness-with-dara-mckinley/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
