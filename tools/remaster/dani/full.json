@@ -1,0 +1,69 @@
+{
+ "kit": {
+  "queue": 23,
+  "episode": "EP165",
+  "archiveId": "4cf4b7ac-799a-4603-b236-027831a9017b",
+  "oldPage": "https://www.thetragedyacademy.com/resilience-and-creativity-a-conversation-with-dani-meza-of-the-crushed-velvets/",
+  "gary": false,
+  "room": false,
+  "notes": "Solo Jay; Gary is only mentioned near the end as the part-time co-host who could join a future Detention. Archive has two ids: chose dani (4cf4b7ac) over dani2 (83407778) because it has more words (7,972 vs 7,910), real Riverside separate-track speakers and only short gaps (intro music and one 22 s gap), while dani2 drops three stretches mid-conversation (17 s, 19 s, 34 s). Site has two pages with identical notes; chose the base slug (no -1 suffix). No guest links in the show notes; the website and Bandcamp are only spoken, so links stay empty.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 165,
+ "title": "Resilience and Creativity",
+ "subtitle": "A Conversation with Dani Meza of The Crushed Velvets",
+ "guest": "Dani Meza",
+ "guestShort": "Dani",
+ "speakers": [
+  "Jay",
+  "Dani Meza"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "An aneurysm and two strokes took Dani Meza away from the music that defined him. He found his way back through The Crushed Velvets by letting other musicians in, and by learning that the funk is in the space.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Multi-instrumentalist · The Crushed Velvets",
+  "bio": "Dani Meza is a Southern California multi-instrumentalist and the artist behind The Crushed Velvets. His album I Planted, Apollos Watered, But God Kept Making It Grow was recorded with producer Chris Schlarb at Big Ego Studios in Long Beach.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "MUSIC",
+   "title": "Unraveling the Healing Power of Music with Emma G",
+   "url": "https://www.thetragedyacademy.com/unraveling-the-healing-power-of-music-with-emma-g/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MAKING MUSIC",
+   "title": "The Power of Vulnerability: Zain of Aftersound Gets Real About Making Music",
+   "url": "https://www.thetragedyacademy.com/the-power-of-vulnerability-zain-of-aftersound-gets-real-about-making-music/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "HARD TIMES",
+   "title": "Harmonizing Through Hard Times: Alissa Musto Shares Her Story",
+   "url": "https://www.thetragedyacademy.com/harmonizing-through-hard-times-alissa-musto-shares-her-story/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "CREATIVITY",
+   "title": "Creativity, Consciousness & the Breath Between: A Conversation with Leo Marrs",
+   "url": "https://www.thetragedyacademy.com/creativity-consciousness-the-breath-between-a-conversation-with-leo-marrs/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
