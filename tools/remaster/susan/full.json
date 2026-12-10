@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 113, "episode": "EP168", "archiveId": "48fbd98e-9693-4582-986b-178f9fafe73a",
+  "oldPage": "https://www.thetragedyacademy.com/special-rerelease-susan-gold-breaking-cycles-finding-freedom-and-transforming-trauma/",
+  "gary": false, "room": false,
+  "notes": "Solo Jay with Susan (show notes: 'Susan joins Jay Hicks'; Gary never named or heard in the words). This is the 2025 rerelease id; the 2023 original (Wake Up Little Susie, susan11) is a separate page and is kept out of 'more'. Links are the two from the current show notes.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 168,
+ "title": "Breaking Cycles",
+ "subtitle": "Finding Freedom & Transforming Trauma",
+ "guest": "Susan Gold",
+ "guestShort": "Susan",
+ "speakers": ["Jay", "Susan Gold"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Susan Gold learned to read people in a chaotic home, then turned it into a career brokering talent, Andy Warhol included. Recovery, a quiet move to Montana, and finally looking back at little Susie with the compassion she always deserved.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Producer, talent broker & coach · Author, Toxic Family",
+  "bio": "Susan Gold is a producer, talent broker, coach, and author of Toxic Family. Her work and writing draw on her experiences in entertainment, recovery, and understanding the effects of childhood trauma.",
+  "links": [["Website", "https://www.susangold.us/"], ["Instagram", "https://www.instagram.com/susangoldismagical/"]]
+ },
+ "resources": {"links": [["Susan Gold", "Coaching, the book and the newsletter", "https://www.susangold.us/"], ["Susan Gold on Instagram", "Follow Susan", "https://www.instagram.com/susangoldismagical/"]]},
+ "more": [
+  {"tag": "BREAKING CYCLES", "title": "Breaking the Cycle: Cindy Benezra's Journey of Healing and Empowerment", "url": "https://www.thetragedyacademy.com/breaking-the-cycle-cindy-benezras-journey-of-healing-and-empowerment-1/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "RECOVERY", "title": "How to Breathe While Suffocating: Addiction, Recovery & Radical Self-Love with Bruce W. Brackett", "url": "https://www.thetragedyacademy.com/how-to-breathe-while-suffocating-addiction-recovery-radical-self-love-with-bruce-w-brackett/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "SOBRIETY", "title": "From Wine Culture to Wake-Up Call: Jenn's Realignment", "url": "https://www.thetragedyacademy.com/from-wine-culture-to-wake-up-call-jenns-realignment/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "MASKS", "title": "Unveiling the Masks: An Exploration of Personal Authenticity with Jisun Sunny Fisher, Ph.D.", "url": "https://www.thetragedyacademy.com/unveiling-the-masks-an-exploration-of-personal-authenticity-with-jisun-sunny-fisher-phd/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
