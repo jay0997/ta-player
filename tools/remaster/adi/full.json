@@ -1,0 +1,63 @@
+{
+ "kit": {
+  "queue": 41,
+  "episode": "EP172",
+  "archiveId": "3d4b7272-3f23-4ce9-89d6-620f9ef1134e",
+  "oldPage": "https://www.thetragedyacademy.com/breaking-the-chains-addiction-perspective-the-power-of-self-redefinition/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Adi only (show notes say he joins Jay Hicks; no Gary in the words). Show notes name his books, IGNTD and @dradijaffe but give no URLs, so no links until verified ones are added. Number 172 from the queue (page has none). Left out the meth/withdrawal detail and his IGNTD price pitch.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 172,
+ "title": "Breaking the Chains",
+ "subtitle": "Addiction, Perspective & the Power of Self-Redefinition",
+ "guest": "Dr. Adi Jaffe",
+ "guestShort": "Adi",
+ "speakers": [
+  "Jay",
+  "Dr. Adi Jaffe"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Dr. Adi Jaffe went from dealing drugs in LA and a jail cell to a UCLA PhD, and he'll tell you addiction was never really about the drugs. Shame, perspective, purpose, and turning around to say hello to your monsters.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Psychologist · Founder, IGNTD",
+  "bio": "Dr. Adi Jaffe is a UCLA-trained psychologist, TEDx speaker, and author of The Abstinence Myth and Unhooked. He founded IGNTD, an approach to addiction and mental health that focuses on empowerment and addressing shame.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "RECOVERY",
+   "title": "How to Breathe While Suffocating: Addiction, Recovery & Radical Self-Love with Bruce W. Brackett",
+   "url": "https://www.thetragedyacademy.com/how-to-breathe-while-suffocating-addiction-recovery-radical-self-love-with-bruce-w-brackett/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "ADDICTION",
+   "title": "Recovered On Purpose: From Addiction to a Life of Purpose with Adam Gunton",
+   "url": "https://www.thetragedyacademy.com/recovered-on-purpose-from-addiction-to-a-life-of-purpose-with-adam-gunton/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "REALIGNMENT",
+   "title": "From Wine Culture to Wake-Up Call: Jenn's Realignment",
+   "url": "https://www.thetragedyacademy.com/from-wine-culture-to-wake-up-call-jenns-realignment/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
