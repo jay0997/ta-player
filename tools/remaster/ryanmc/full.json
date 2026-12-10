@@ -1,0 +1,69 @@
+{
+ "kit": {
+  "queue": 3,
+  "episode": "EP116",
+  "archiveId": "41ec8b04-fc91-4e78-b805-624de32b1df4",
+  "oldPage": "https://www.thetragedyacademy.com/overcoming-adversity-ryan-mccarthys-inspirational-story/",
+  "gary": true,
+  "room": false,
+  "notes": "Jay and Gary in studio, Ryan remote from Brisbane. Gary decided yes: show notes say Ryan 'joins Jay and Gary', and Gary is heard on Jay's track (Ryan asks 'gary, what does that look like for you?' and Gary answers about beats and boxing). No guest links in the show notes (Ryan only mentions his Instagram/Linktree by voice), so guest card and resources are empty.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 116,
+ "title": "Overcoming Adversity",
+ "subtitle": "Ryan McCarthy's Inspirational Story",
+ "guest": "Ryan McCarthy",
+ "guestShort": "Ryan",
+ "speakers": [
+  "Jay",
+  "Ryan McCarthy"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Ryan McCarthy got sober at 18 and met every feeling the drugs had been covering since he was 11. He calls in from Brisbane to talk meditation, mentors, being where your feet are, and why the work fills his cup.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Host, One Talk Podcast",
+  "bio": "Ryan McCarthy is the Australian host of One Talk Podcast. He draws on his experience with addiction, recovery and mental health to create conversations about growth and purpose.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "RECOVERY",
+   "title": "Recovered On Purpose: From Addiction to a Life of Purpose with Adam Gunton",
+   "url": "https://www.thetragedyacademy.com/recovered-on-purpose-from-addiction-to-a-life-of-purpose-with-adam-gunton/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "ADDICTION",
+   "title": "How to Breathe While Suffocating: Addiction, Recovery & Radical Self-Love with Bruce W. Brackett",
+   "url": "https://www.thetragedyacademy.com/how-to-breathe-while-suffocating-addiction-recovery-radical-self-love-with-bruce-w-brackett/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "PRESENCE",
+   "title": "The Power of Self-Awareness: Being Present and Non-Judgmental with AmiLynne Carroll",
+   "url": "https://www.thetragedyacademy.com/the-power-of-self-awareness-being-present-and-non-judgmental-with-amilynne-carroll/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MINDFULNESS",
+   "title": "Finding Calm Amidst Chaos with Ann Swanson",
+   "url": "https://www.thetragedyacademy.com/finding-calm-amidst-chaos-with-ann-swanson/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
