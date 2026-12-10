@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 98, "episode": "EP120", "archiveId": "2bb9965c-b01d-48e8-a61d-06081157fa0d",
+  "oldPage": "https://www.thetragedyacademy.com/embracing-spirituality-kimberly-brauns-journey/",
+  "gary": true, "room": false,
+  "notes": "Jay and Gary with Kimberly. Gary decided from the show notes ('Kimberly joins Jay Hicks and Gary DeFranco') and the words (Jay hands Gary the floor at 12:36; Kimberly answers 'Gary' at 31:15). Separate tracks, Gary on the host side. Links are the three from the current show notes.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 120,
+ "title": "Embracing Spirituality",
+ "subtitle": "A Carmelite Nun on Ritual, Presence & Surrender",
+ "guest": "Kimberly Braun",
+ "guestShort": "Kimberly",
+ "speakers": ["Jay", "Kimberly Braun"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Kimberly Braun spent ten and a half years as a Carmelite nun and ended up building a monastery from the ground up. She sits down with Jay and Gary on meditation inside Christianity, why ritual has to stay alive, and the breath you never had to take over.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Author, speaker · Former Carmelite nun",
+  "bio": "Kimberly Braun is an author, speaker and former Carmelite nun. She holds a master's degree in theology and has taught meditation at the Omega Institute.",
+  "links": [["Website", "https://www.kimberlybraun.com"], ["Instagram", "https://www.instagram.com/kimberlybraun09/"], ["YouTube", "https://www.youtube.com/kimberlybraunmedia"]]
+ },
+ "resources": {"links": [["Kimberly Braun", "Her books, teaching and TEDx talk", "https://www.kimberlybraun.com"], ["Kimberly on YouTube", "Talks and meditations", "https://www.youtube.com/kimberlybraunmedia"]]},
+ "more": [
+  {"tag": "SPIRITUALITY", "title": "Bridging Spirituality and Science with Crystal Cassidy", "url": "https://www.thetragedyacademy.com/bridging-spirituality-and-science-with-crystal-cassidy/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "MEDITATION", "title": "Finding Calm Amidst Chaos with Ann Swanson", "url": "https://www.thetragedyacademy.com/finding-calm-amidst-chaos-with-ann-swanson/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "BREATH", "title": "Creativity, Consciousness & the Breath Between: A Conversation with Leo Marrs", "url": "https://www.thetragedyacademy.com/creativity-consciousness-the-breath-between-a-conversation-with-leo-marrs/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "FAITH", "title": "The Blue Collar Mystic, Bootsy Greenwood", "url": "https://www.thetragedyacademy.com/the-blue-collar-mystic-bootsy-greenwood/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
