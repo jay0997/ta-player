@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 68, "episode": "EP163b", "archiveId": "abd2e264-5efd-47fa-ac74-c95b469981e8",
+  "oldPage": "https://www.thetragedyacademy.com/authenticity-in-action-zelda-khan-black-on-overcoming-challenges-in-voice-acting/",
+  "gary": false, "room": false,
+  "notes": "Jay and Zelda only: show notes say Zelda 'returns to talk with Jay', and Gary is never heard or introduced in the words. Zelda's return visit (first was EP033, Butterfly Words). Shares number 163 with the Chuck Duran episode, hence EP163b. Links are the two from the current show notes.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 163,
+ "title": "Authenticity in Action",
+ "subtitle": "Voice Acting, Identity & Letting Go",
+ "guest": "Zelda Khan Black",
+ "guestShort": "Zelda",
+ "speakers": ["Jay", "Zelda Khan Black"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Zelda Khan Black is back at the Academy, trading viral impressions for acting in her own voice. Project Parasomnia, advice to change her name that was really fear, a gas leak that took her voice for a while, and why letting go is what finally let her land.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Voice actor, author & artist",
+  "bio": "Zelda Khan Black is a voice actor, author, and artist. Her creative work includes poetry, character performance, and independent animation.",
+  "links": [["Website", "http://zeldakhanblack.com"], ["Instagram", "https://www.instagram.com/zeldakhanb/"]]
+ },
+ "resources": {"links": [["Zelda Khan Black", "Zelda's website", "http://zeldakhanblack.com"], ["Zelda on Instagram", "Follow Zelda's work", "https://www.instagram.com/zeldakhanb/"]]},
+ "more": [
+  {"tag": "ZELDA", "title": "Overcoming Adversity Through Butterfly Words: A Conversation with Zelda Black", "url": "https://www.thetragedyacademy.com/overcoming-adversity-through-butterfly-words-a-conversation-with-zelda-black/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "VOICE ACTING", "title": "Amplifying Authenticity with Chuck Duran: Voice Acting, Rock Sugar, and Living Your Best Life", "url": "https://www.thetragedyacademy.com/amplifying-authenticity-with-chuck-duran-voice-acting-rock-sugar-and-living-your-best-life/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "MASKS", "title": "Unveiling the Masks: An Exploration of Personal Authenticity with Jisun Sunny Fisher, Ph.D.", "url": "https://www.thetragedyacademy.com/unveiling-the-masks-an-exploration-of-personal-authenticity-with-jisun-sunny-fisher-phd/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "ART", "title": "Unveiling Synesthesia: Heather Eck's Artistic Journey", "url": "https://www.thetragedyacademy.com/unveiling-synesthesia-heather-ecks-artistic-journey/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
