@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 50, "episode": "EP171", "archiveId": "6ee4ff43-7be5-4b5b-95c1-64162b685a33",
+  "oldPage": "https://www.thetragedyacademy.com/from-medical-survival-to-unhinged-comedy-the-reawakening-of-rachel/",
+  "gary": false, "room": false,
+  "notes": "Solo Jay with Rachel (Riverside separate tracks). Gary decided no: the episode text says Rachel 'joins Jay Hicks' and Gary is never mentioned or heard. No links in the show notes (she names YouTube and Instagram on air without handles), so the guest card and resources are empty. First name only, as on the page. She may be the Rachel Macdonald of EP032 (also a pain story), not confirmed; that episode is in 'more' as a topic match only.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 171,
+ "title": "The Reawakening of Rachel",
+ "subtitle": "From Medical Survival to Unhinged Comedy",
+ "guest": "Rachel",
+ "guestShort": "Rachel",
+ "speakers": ["Jay", "Rachel"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Rachel lived 14 years with cranial-cervical instability before anyone named it, and learned that sometimes success is simply not sliding backwards. Then her sketch characters showed up, dorky and oddly confident, and brought the creativity illness had pushed aside back with them.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Creator & sketch comedian",
+  "bio": "Rachel is a Vancouver-based creator who shares her lived experience with cranial-cervical instability. Her sketch comedy includes the characters Cindy and Laurn.",
+  "links": []
+ },
+ "resources": {"links": []},
+ "more": [
+  {"tag": "CHRONIC PAIN", "title": "Special Guest: Rachel Macdonald - Supposed to Suffer", "url": "https://www.thetragedyacademy.com/special-guest-rachel-macdonald-supposed-to-suffer/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "SELF-ADVOCACY", "title": "Jessica Baladad: How Self-Advocacy & AI are Revolutionizing Breast Cancer Awareness", "url": "https://www.thetragedyacademy.com/jessica-baladad-how-self-advocacy-ai-are-revolutionizing-breast-cancer-awareness/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "COMEDY", "title": "Behind the Mask: Aaron Gold's Journey of Comedy and Candidness", "url": "https://www.thetragedyacademy.com/behind-the-mask-aaron-golds-journey-of-comedy-and-candidness/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "DETENTION", "title": "Detention Episode: Tyler Council of The Reel Idiots", "url": "https://www.thetragedyacademy.com/detention-episode-tyler-council-of-the-reel-idiots/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
