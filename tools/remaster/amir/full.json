@@ -1,0 +1,80 @@
+{
+ "kit": {
+  "queue": 28,
+  "episode": "EP040",
+  "archiveId": "e0f20319-ec28-44d1-95d8-0841a55be019",
+  "oldPage": "https://www.thetragedyacademy.com/just-be-kind-living-unapologetically-as-a-queer-muslim-with-amir-yass/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Amir only: Jay opens solo ('My name is Jay and today I am joined by'), no Gary in the words or the episode text (archive meta listed Gary as a host label only). Speaker turns in the archive were marked by hand and some Jay lines sit on the guest track. One link, Instagram, from the show notes.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 40,
+ "title": "Just Be Kind",
+ "subtitle": "Living Unapologetically as a Queer Muslim",
+ "guest": "Amir Yass",
+ "guestShort": "Amir",
+ "speakers": [
+  "Jay",
+  "Amir Yass"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Amir Yass got told to kill himself on a dating app, then turned the hate into sold-out panels. Faith, femininity, comedy, coming out on nobody's schedule, and the simplest rule there is: just be kind.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Creator & comedian · Host, The Take On",
+  "bio": "Amir Yass is a digital creator, comedian, LGBTQ advocate, and host of The Take On podcast.",
+  "links": [
+   [
+    "Instagram",
+    "https://www.instagram.com/amiryassofficial/"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Amir Yass on Instagram",
+    "Follow Amir",
+    "https://www.instagram.com/amiryassofficial/"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "QUEER VOICES",
+   "title": "Special Guest: Hernando Del Castillo - I Am Just Gaying",
+   "url": "https://www.thetragedyacademy.com/special-guest-hernando-del-castillo-i-am-just-gaying/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "COMING OUT",
+   "title": "From Sheltered Child to Queer Host: The Inspiring Story of Jaymes The Face Anthony",
+   "url": "https://www.thetragedyacademy.com/from-sheltered-child-to-queer-host-the-inspiring-story-of-jaymes-the-face-anthony/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "LIVING AUTHENTICALLY",
+   "title": "The Art of Survival: Iden Crockett on PTSD, Trans Rights, and Living Authentically",
+   "url": "https://www.thetragedyacademy.com/the-art-of-survival-iden-crockett-on-ptsd-trans-rights-and-living-authentically/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "COMEDY",
+   "title": "Behind the Mask: Aaron Gold's Journey of Comedy and Candidness",
+   "url": "https://www.thetragedyacademy.com/behind-the-mask-aaron-golds-journey-of-comedy-and-candidness/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
