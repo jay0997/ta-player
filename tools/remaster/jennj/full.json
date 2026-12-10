@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 114, "episode": "EP155", "archiveId": "497d88b2-2ca8-47d4-bd35-e3b30960ef65",
+  "oldPage": "https://www.thetragedyacademy.com/harnessing-intuition-in-nursing-with-jennifer-johnson/",
+  "gary": false, "room": false,
+  "notes": "Solo Jay with Jenn (show notes: 'joins Jay'; Gary never named or heard; Riverside two-track transcript). No guest links: the only link in the show notes is the site's own guest profile, and Instagram/TikTok/Amazon are only mentioned by name, so the guest card has none until the publish copy adds verified ones.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 155,
+ "title": "Harnessing Intuition",
+ "subtitle": "Nursing, Burnout & Trusting Your Gut",
+ "guest": "Jennifer Johnson",
+ "guestShort": "Jenn",
+ "speakers": ["Jay", "Jennifer Johnson"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Sixteen years in Ontario ERs taught Jenn Johnson that the vitals don't always tell the whole story. Gut feelings, triage, bullying, pandemic fear, and why you were a person long before you were a nurse.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "ER nurse · Author, Nursing Intuition",
+  "bio": "Jennifer Johnson is an Ontario registered nurse with experience in emergency departments at both large and small hospitals. She is the author of Nursing Intuition: How to Trust Your Gut, Save Your Sanity and Survive Your Career.",
+  "links": []
+ },
+ "resources": {"links": []},
+ "more": [
+  {"tag": "COMPASSION FATIGUE", "title": "Special Guest: Dee McB - Compassion Fatigue", "url": "https://www.thetragedyacademy.com/special-guest-dee-mcb-compassion-fatigue/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "HEALTH", "title": "The Harmonics of Health and Humanity: A Conversation with Dr. Nic Martinez", "url": "https://www.thetragedyacademy.com/the-harmonics-of-health-and-humanity-a-conversation-with-dr-nic-martinez/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "SELF-ADVOCACY", "title": "Jessica Baladad: How Self-Advocacy & AI are Revolutionizing Breast Cancer Awareness", "url": "https://www.thetragedyacademy.com/jessica-baladad-how-self-advocacy-ai-are-revolutionizing-breast-cancer-awareness/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "SELF-AWARENESS", "title": "The Power of Self-Awareness: Being Present and Non-Judgmental with AmiLynne Carroll", "url": "https://www.thetragedyacademy.com/the-power-of-self-awareness-being-present-and-non-judgmental-with-amilynne-carroll/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
