@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 100, "episode": "DET 2023-07-24", "archiveId": "f2c9a169-3a85-48a6-8b36-4fd4e1d15e50",
+  "oldPage": "https://www.thetragedyacademy.com/detention-episode-the-unringable-bell-power-slap-heavyweight-champ-damien-dibbell/",
+  "gary": true, "room": true,
+  "notes": "Detention special, no episode number. Gary decided from the show notes ('Damien \"The Bell\" Dibbell joins Jay and Gary for a Detention conversation'); voices aren't separated in the words, so he isn't confirmed by ear. One mixed track (archive speakers 'The room'), so room mode. Old recording has an audio-issues note. No links in the old show notes. Comedy first; 5 light lessons.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": null,
+ "title": "The Unringable Bell",
+ "subtitle": "Detention with Power Slap Heavyweight Champ Damien Dibbell",
+ "guest": "Damien Dibbell",
+ "guestShort": "Damien",
+ "speakers": ["The room", "The room"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Damien \"The Bell\" Dibbell pulls up to Detention with Jay and Gary. Power Slap from the inside, a Hot Wheels bet that ends in a tattoo, a mozzarella stick that betrays everyone, and why every one of us has a fighter in there somewhere.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Power Slap heavyweight",
+  "bio": "Damien \"The Bell\" Dibbell is a Power Slap competitor from Ruskin, Florida. This conversation reflects his career at the time it was recorded.",
+  "links": []
+ },
+ "resources": {"links": []},
+ "more": [
+  {"tag": "DETENTION", "title": "Professional Fighter Pearl Gonzalez - The Slappening", "url": "https://www.thetragedyacademy.com/detention-episode-professional-fighter-pearl-gonzalez-the-slappening/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "DETENTION", "title": "Would You Smoke Willie Nelson's Braid?", "url": "https://www.thetragedyacademy.com/detention-episode-would-you-smoke-willie-nelsons-braid/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "FIGHTERS", "title": "Ultimate Fighter Kelvin Gastelum", "url": "https://www.thetragedyacademy.com/ultimate-fighter-kelvin-gastelum/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "HUMOR", "title": "Cam F. Awesome: Embracing Adversity with Humor", "url": "https://www.thetragedyacademy.com/cam-f-awesome-embracing-adversity-with-humor/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
