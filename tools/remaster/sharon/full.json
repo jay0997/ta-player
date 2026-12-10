@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 89, "episode": "EP007", "archiveId": "b4165170-4b33-4888-99d5-70fbe18ee426",
+  "oldPage": "https://www.thetragedyacademy.com/special-guest-sharon-green-everything-is-written-within-our-stars/",
+  "gary": false, "room": false,
+  "notes": "Jay and Sharon only. Gary: show notes say Sharon 'joins Jay', and no Gary in the words (archive meta hostLabels lists Gary, but that is the default). No links: the current show notes have none; Christopher's Haven (her charity) and her YouTube vlog are mentioned in the words but have no link in the notes, so they are left out. Speaker turns in the archive are rough (some Jay lines sit on the guest track); the 'removing a mask' lesson is Jay's line.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 7,
+ "title": "Everything Is Written Within Our Stars",
+ "subtitle": "Astrology, Awakening & Taking Off the Mask",
+ "guest": "Sharon Green",
+ "guestShort": "Sharon",
+ "speakers": ["Jay", "Sharon Green"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Sharon Green spent years carrying a sack of unfinished business, then started emptying it. Astrology, awakening, twin flames, ego death, and why a life of \"supposed to\" is a bad trade for your time.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Reiki practitioner",
+  "bio": "Sharon Green is a Reiki practitioner with an interest in astrology and spiritual development.",
+  "links": []
+ },
+ "resources": {"links": []},
+ "more": [
+  {"tag": "SPIRITUALITY", "title": "Bridging Spirituality and Science with Crystal Cassidy", "url": "https://www.thetragedyacademy.com/bridging-spirituality-and-science-with-crystal-cassidy/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "MASKS", "title": "Unveiling the Masks: An Exploration of Personal Authenticity with Jisun Sunny Fisher, Ph.D.", "url": "https://www.thetragedyacademy.com/unveiling-the-masks-an-exploration-of-personal-authenticity-with-jisun-sunny-fisher-phd/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "HEALING", "title": "Special Guest: Christine Twyman - We're all traumatized children", "url": "https://www.thetragedyacademy.com/special-guest-christine-twyman-were-all-traumatized-children/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "PRESENCE", "title": "The Power of Self-Awareness: Being Present and Non-Judgmental with AmiLynne Carroll", "url": "https://www.thetragedyacademy.com/the-power-of-self-awareness-being-present-and-non-judgmental-with-amilynne-carroll/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
