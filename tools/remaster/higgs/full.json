@@ -1,0 +1,80 @@
+{
+ "kit": {
+  "queue": 93,
+  "episode": "EP145",
+  "archiveId": "3079f808-74fd-4fb5-afc8-5cda4e119e3f",
+  "oldPage": "https://www.thetragedyacademy.com/enhancing-parental-guidance-building-strong-identities-in-children-with-m-aurelias-higgs/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Marcus only: show notes say Marcus 'joins Jay' and Gary is never heard or named in the words. Page title spells it 'Aurelias'; notes body and archive say 'Aurelius', used here. One guest link (website) from the show notes.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 145,
+ "title": "Show Up",
+ "subtitle": "Building Strong Identities in Kids",
+ "guest": "M. Aurelius Higgs",
+ "guestShort": "Marcus",
+ "speakers": [
+  "Jay",
+  "M. Aurelius Higgs"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Former teacher Marcus Aurelius Higgs coaches parents of preteens through the years when kids start asking who they are. Trust, curiosity over control, the victim chair, and why the best thing you can be for your kid is a place to come back to.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Communication coach for parents of preteens",
+  "bio": "Marcus Aurelius Higgs is a communication coach who works with parents of preteens. A former English language arts teacher with international teaching experience, he created the Show Up Framework to help families build trust and open communication.",
+  "links": [
+   [
+    "Website",
+    "https://marcushiggs.com"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Marcus Higgs",
+    "Coaching for parents of preteens",
+    "https://marcushiggs.com"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "PARENTING",
+   "title": "Sasha Rogers on Self-Discovery, Authenticity, and Parenting a Child with Autism",
+   "url": "https://www.thetragedyacademy.com/sasha-rogers-on-self-discovery-authenticity-and-parenting-a-child-with-autism/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "TEENS",
+   "title": "Transforming Teenage Lives: A Conversation with Austin Davis",
+   "url": "https://www.thetragedyacademy.com/transforming-teenage-lives-a-conversation-with-austin-davis/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "YOUNG MINDS",
+   "title": "Crafting Young Visionaries: Inspiring Futures with Nico Gutierrez and Code Ninjas",
+   "url": "https://www.thetragedyacademy.com/crafting-young-visionaries-inspiring-futures-with-nico-gutierrez-and-code-ninjas/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "POSITIVE PSYCHOLOGY",
+   "title": "Harnessing Positive Psychology: A Discussion on Take Two Minutes with Marc S. Fussell",
+   "url": "https://www.thetragedyacademy.com/harnessing-positive-psychology-a-discussion-on-take-two-minutes-with-marc-s-fussell/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
