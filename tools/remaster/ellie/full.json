@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 13, "episode": "EP046", "archiveId": "f5b0987a-f670-424d-acd0-640958dc2189",
+  "oldPage": "https://www.thetragedyacademy.com/the-power-of-love-and-wrestling-a-conversation-with-ellie-neidhart/",
+  "gary": true, "room": false,
+  "notes": "Jay and Gary with Ellie. Gary decided from the episode-specific show notes ('joins Jay and Gary') and the words (Jay: 'my co-host Gary's in studio today'); gets the in-memoriam card. Two-track words (Jay/guest marked by hand). No guest links in the show notes, so guest card and resources have none.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 46,
+ "title": "The Power of Love and Wrestling",
+ "subtitle": "Ellie Neidhart on Jim, the Hart Family & the Fans",
+ "guest": "Ellie Neidhart",
+ "guestShort": "Ellie",
+ "speakers": ["Jay", "Ellie Neidhart"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Fans knew Jim \"The Anvil\" Neidhart from the ring. Ellie knew the man who came home. Stu Hart's dungeon, raising kids while Jim lived on the road, forty years of real love, and why wrestling is nothing without the fans.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Hart wrestling family",
+  "bio": "Ellie Neidhart is the widow of Jim \"The Anvil\" Neidhart and a member of the Hart wrestling family. She shares a personal view of the people behind the names wrestling fans grew up with.",
+  "links": []
+ },
+ "resources": {"links": []},
+ "more": [
+  {"tag": "WRESTLING", "title": "Dan Lambert - American Top Team & AEW", "url": "https://www.thetragedyacademy.com/dan-lambert-american-top-team-aew/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "LOVE", "title": "Special Guest: Glauco Araujo - Nurture your love", "url": "https://www.thetragedyacademy.com/special-guest-glauco-araujo-nurture-your-love/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "MOTHERHOOD", "title": "Heather Jess - Momma Squad", "url": "https://www.thetragedyacademy.com/heather-jess-momma-squad/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "FAMILY", "title": "Navigating the Grief of Losing Both Parents with Aliza Sherman", "url": "https://www.thetragedyacademy.com/navigating-the-grief-of-losing-both-parents-with-aliza-sherman/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
