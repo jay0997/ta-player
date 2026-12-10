@@ -1,0 +1,30 @@
+{
+ "kit": {
+  "queue": 14, "episode": "EP156", "archiveId": "19048afa-647e-4645-9ed0-08d101761232",
+  "oldPage": "https://www.thetragedyacademy.com/matt-dawson-on-authenticity-fear-and-life-beyond-world-records/",
+  "gary": false, "room": false,
+  "notes": "Solo Jay with Matt Dawson (show notes: 'joins Jay Hicks', 'Hosted by Jay Hicks.'; no Gary in the words). Speakers from the Riverside separate tracks. No links in the show notes; Matt names his website on air but no URL for it is in the notes, so guest card and resources have none.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 156,
+ "title": "Life Beyond World Records",
+ "subtitle": "Matt Dawson on Authenticity, Fear & Strength in Surrender",
+ "guest": "Matt Dawson",
+ "guestShort": "Matt",
+ "speakers": ["Jay", "Matt Dawson"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Matt Dawson has climbed the Seven Summits and rowed the Atlantic, but the moment that changed him was a bowl of oatmeal in a Nepal tea house. Purpose, fear, and why surrender is not the same as giving up.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Endurance athlete · Co-founder, Dawson's Peak Foundation",
+  "bio": "Matt Dawson is an endurance and adventure athlete, speaker, and co-founder of Dawson's Peak Foundation. His expeditions include the Seven Summits, a journey to the South Pole, and an Atlantic Ocean crossing by rowboat.",
+  "links": []
+ },
+ "resources": {"links": []},
+ "more": [
+  {"tag": "FEAR", "title": "Fighter's Philosophy: How Bobby Maximus Knocks Out Fear with Kindness", "url": "https://www.thetragedyacademy.com/fighters-philosophy-how-bobby-maximus-knocks-out-fear-with-kindness/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "ENDURANCE", "title": "The Ripped Grandpa: Shaun Hadsall on Fitness, Family, and Finding Purpose", "url": "https://www.thetragedyacademy.com/the-ripped-grandpa-shaun-hadsall-on-fitness-family-and-finding-purpose/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "PURPOSE", "title": "Recovered On Purpose: From Addiction to a Life of Purpose with Adam Gunton", "url": "https://www.thetragedyacademy.com/recovered-on-purpose-from-addiction-to-a-life-of-purpose-with-adam-gunton/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
