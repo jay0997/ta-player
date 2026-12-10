@@ -1,0 +1,80 @@
+{
+ "kit": {
+  "queue": 11,
+  "episode": "EP159",
+  "archiveId": "c48f491d-b9b6-4e0d-baa9-2fc3193c8e64",
+  "oldPage": "https://www.thetragedyacademy.com/transforming-teenage-lives-a-conversation-with-austin-davis/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Austin only: show notes say 'Austin Davis joins Jay', separate-track Riverside transcript, no Gary heard. One link: Clearfork Academy from the show notes (Austin also says clearforkacademy.com on air).",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 159,
+ "title": "Transforming Teenage Lives",
+ "subtitle": "Micro-Wins, Family & Who Am I",
+ "guest": "Austin Davis",
+ "guestShort": "Austin",
+ "speakers": [
+  "Jay",
+  "Austin Davis"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Austin Davis works with teenagers in the thick of addiction and mental health struggles, and every one of them walks in asking the same question: who am I? Micro-wins, phones in a drawer, and why you can't heal a kid without the family around them.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Licensed professional counselor · Clearfork Academy",
+  "bio": "Austin Davis is a licensed professional counselor whose work focuses on adolescents and families. He came to counseling from youth ministry and works in adolescent mental health and addiction treatment at Clearfork Academy.",
+  "links": [
+   [
+    "Clearfork Academy",
+    "http://www.clearforkacademy.com"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Clearfork Academy",
+    "Adolescent mental health and addiction treatment",
+    "http://www.clearforkacademy.com"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "RECOVERY",
+   "title": "Recovered On Purpose: From Addiction to a Life of Purpose with Adam Gunton",
+   "url": "https://www.thetragedyacademy.com/recovered-on-purpose-from-addiction-to-a-life-of-purpose-with-adam-gunton/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "PARENTING",
+   "title": "Enhancing Parental Guidance: Building Strong Identities in Children with M. Aurelias Higgs",
+   "url": "https://www.thetragedyacademy.com/enhancing-parental-guidance-building-strong-identities-in-children-with-m-aurelias-higgs/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "YOUTH",
+   "title": "Crafting Young Visionaries: Inspiring Futures with Nico Gutierrez and Code Ninjas",
+   "url": "https://www.thetragedyacademy.com/crafting-young-visionaries-inspiring-futures-with-nico-gutierrez-and-code-ninjas/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "FAMILY",
+   "title": "Sasha Rogers on Self-Discovery, Authenticity, and Parenting a Child with Autism",
+   "url": "https://www.thetragedyacademy.com/sasha-rogers-on-self-discovery-authenticity-and-parenting-a-child-with-autism/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
