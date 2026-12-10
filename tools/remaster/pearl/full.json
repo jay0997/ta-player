@@ -1,0 +1,80 @@
+{
+ "kit": {
+  "queue": 7,
+  "episode": "DET 2023-01-17",
+  "archiveId": "abab571a-4098-41f3-9c9a-4cd20c54b4c0",
+  "oldPage": "https://www.thetragedyacademy.com/detention-episode-professional-fighter-pearl-gonzalez-the-slappening/",
+  "gary": true,
+  "room": true,
+  "notes": "Detention, recorded at Pearl's home with Jay and Gary. Gary decided yes (queue flag GARY): show notes say Pearl 'joins Jay and Gary', and in the words Jay says 'gary has brought us a guest' and Gary takes the slap. One mixed track, so words run in 'the room' mode. Comedy first; six light lessons. Guest link is Pearl's Instagram from the show notes. No episode number (Detention special).",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": null,
+ "title": "The Slappening",
+ "subtitle": "Detention with Professional Fighter Pearl Gonzalez",
+ "guest": "Pearl Gonzalez",
+ "guestShort": "Pearl",
+ "speakers": [
+  "The room",
+  "The room"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Professional fighter Pearl Gonzalez brings Jay and Gary into her home for a nighttime Detention. Training under Amanda Serrano, fighting for the girls back in Chicago, the grandmother who showed her strength, and Gary volunteering his face for science.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Professional fighter · MMA, bare-knuckle & boxing",
+  "bio": "Pearl Gonzalez is a professional fighter with experience in MMA, bare-knuckle boxing and boxing. She grew up in Chicago and fights to show her younger relatives another possibility.",
+  "links": [
+   [
+    "Instagram",
+    "https://www.instagram.com/pearlgonzalez/"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Pearl Gonzalez on Instagram",
+    "Follow Pearl's fights",
+    "https://www.instagram.com/pearlgonzalez/"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "POWER SLAP",
+   "title": "The Unringable Bell: Power Slap Heavyweight Champ Damien Dibbell",
+   "url": "https://www.thetragedyacademy.com/detention-episode-the-unringable-bell-power-slap-heavyweight-champ-damien-dibbell/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "FIGHTERS",
+   "title": "The Transformative Journey of Fighter Jordan Delagrange",
+   "url": "https://www.thetragedyacademy.com/the-transformative-journey-of-fighter-jordan-delagrange/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MMA",
+   "title": "Ultimate Fighter Kelvin Gastelum",
+   "url": "https://www.thetragedyacademy.com/ultimate-fighter-kelvin-gastelum/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "DETENTION",
+   "title": "Would You Smoke Willie Nelson's Braid?",
+   "url": "https://www.thetragedyacademy.com/detention-episode-would-you-smoke-willie-nelsons-braid/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
