@@ -1,0 +1,80 @@
+{
+ "kit": {
+  "queue": 54,
+  "episode": "EP154",
+  "archiveId": "8dd4adcc-dca2-4716-bf93-930fbd389ea4",
+  "oldPage": "https://www.thetragedyacademy.com/the-art-of-forgiveness-with-dara-mckinley/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Dara. Gary no: show notes say Dara 'joins Jay' (footer 'Hosted by Jay Hicks.'), and Gary is never named or heard in the words. One link, How to Forgive, from the show notes.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 154,
+ "title": "The Art of Forgiveness",
+ "subtitle": "What If Forgiveness Isn't Pardoning?",
+ "guest": "Dara McKinley",
+ "guestShort": "Dara",
+ "speakers": [
+  "Jay",
+  "Dara McKinley"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Dara McKinley studied Buddhism and psychology for years. Then her heart broke, and three years later she still wasn't over it. Everybody said forgive. Nobody said how. So she built the how.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Founder, How to Forgive",
+  "bio": "Dara McKinley is the founder of How to Forgive. Her work draws on her studies in psychology and spirituality and her own experience developing a forgiveness practice.",
+  "links": [
+   [
+    "How to Forgive",
+    "https://www.howtoforgive.com/"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "How to Forgive",
+    "Dara's step-by-step forgiveness course",
+    "https://www.howtoforgive.com/"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "HEALING",
+   "title": "Roots of Healing: Breaking Free from Trauma with Hannah Spanke",
+   "url": "https://www.thetragedyacademy.com/roots-of-healing-breaking-free-from-trauma-with-hannah-spanke/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "SPIRITUALITY",
+   "title": "Bridging Spirituality and Science with Crystal Cassidy",
+   "url": "https://www.thetragedyacademy.com/bridging-spirituality-and-science-with-crystal-cassidy/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "FAITH",
+   "title": "Embracing Spirituality: Kimberly Braun's Journey",
+   "url": "https://www.thetragedyacademy.com/embracing-spirituality-kimberly-brauns-journey/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "BREAKING CYCLES",
+   "title": "Susan Gold: Breaking Cycles, Finding Freedom, and Transforming Trauma",
+   "url": "https://www.thetragedyacademy.com/special-rerelease-susan-gold-breaking-cycles-finding-freedom-and-transforming-trauma/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
