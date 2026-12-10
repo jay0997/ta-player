@@ -1,0 +1,30 @@
+{
+ "kit": {
+  "queue": 69, "episode": "DET 2024-05-20", "archiveId": "077bb0ab-5dc8-4fa4-ab01-950fc460d803",
+  "oldPage": "https://www.thetragedyacademy.com/bonus-live-uncut-detention-episode-unfiltered-conversations-and-hilarious-escapades-part-ii/",
+  "gary": true, "room": true,
+  "notes": "Andre & Niki Detention, Part II. Gary is on: the episode text says Dre and Niki 'join Jay and Gary' and Gary is addressed in the words. Archive words carry one speaker letter, so 'the room' mode. Detention: three light lessons on craft and AI. No guest links in the show notes. More list holds no Andre & Niki episodes.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": null,
+ "title": "Unfiltered Conversations, Part II",
+ "subtitle": "Detention with Andre & Niki Linear",
+ "guest": "Andre & Niki Linear",
+ "guestShort": "Dre & Niki",
+ "speakers": ["The room", "The room"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Part II of a live Detention session with Andre and Niki Linear, Jay and Gary. VHS-era memories, disposable cameras, DJing, AI and music, a bachelor party, and Gary's Canadian-currency story.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Returning guests",
+  "bio": "Andre \"Dre\" and Niki Linear are longtime friends of Jay's and returning guests on The Tragedy Academy.",
+  "links": []
+ },
+ "resources": {"links": []},
+ "more": [
+  {"tag": "DETENTION", "title": "Detention Episode: Would You Smoke Willie Nelson's Braid?", "url": "https://www.thetragedyacademy.com/detention-episode-would-you-smoke-willie-nelsons-braid/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "DETENTION", "title": "Detention Diaries: Rule-Breaking, Rental Wrecks, and Retro Beats", "url": "https://www.thetragedyacademy.com/detention-diaries-rule-breaking-rental-wrecks-and-retro-beats/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "LIVE", "title": "Detention Episode! Exploring New Live Formats and Fun Conversations", "url": "https://www.thetragedyacademy.com/detention-episode-exploring-new-live-formats-and-fun-conversations/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
