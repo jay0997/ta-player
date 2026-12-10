@@ -1,0 +1,63 @@
+{
+ "kit": {
+  "queue": 60,
+  "episode": "EP108",
+  "archiveId": "e08cde94-8b33-4c57-8733-9adeb10549d0",
+  "oldPage": "https://www.thetragedyacademy.com/deeper-connections-through-introspection-featuring-dr-david-hawkins/",
+  "gary": true,
+  "room": false,
+  "notes": "Gary decided yes: show notes say Dr. Hawkins 'joins Jay and Gary', and Gary is heard on Jay's track (Jay: 'gary, how you doing this morning?' 2:01; 'can you pick up from there, gary?' 29:23, then Gary asks about moving past a betrayal). Show notes have no outside link (only the TA guest page, excluded). He says marriagerecoverycenter.com on air, but it is not in the notes, so it is left out until verified. Funny moment kept out of copy: Jay quoted Power vs. Force, which is by a different David Hawkins.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 108,
+ "title": "Deeper Connections Through Introspection",
+ "subtitle": "Featuring Dr. David Hawkins",
+ "guest": "Dr. David Hawkins",
+ "guestShort": "Dr. Hawkins",
+ "speakers": [
+  "Jay",
+  "Dr. David Hawkins"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Dr. David Hawkins has spent a career helping couples see the eye-roll they didn't know they made. Triggers, ownership, adding good ingredients to the soup, and why you don't have to attend every fight you're invited to.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Clinical psychologist · Director, Marriage Recovery Center",
+  "bio": "Dr. David Hawkins is a clinical psychologist, author, and director of the Marriage Recovery Center. His work focuses on relationships and emotional health.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "SELF-AWARENESS",
+   "title": "The Power of Self-Awareness: Being Present and Non-Judgmental with AmiLynne Carroll",
+   "url": "https://www.thetragedyacademy.com/the-power-of-self-awareness-being-present-and-non-judgmental-with-amilynne-carroll/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "FORGIVENESS",
+   "title": "The Art of Forgiveness with Dara McKinley",
+   "url": "https://www.thetragedyacademy.com/the-art-of-forgiveness-with-dara-mckinley/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MINDFULNESS",
+   "title": "Finding Calm Amidst Chaos with Ann Swanson",
+   "url": "https://www.thetragedyacademy.com/finding-calm-amidst-chaos-with-ann-swanson/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
