@@ -1,0 +1,69 @@
+{
+ "kit": {
+  "queue": 56,
+  "episode": "EP148",
+  "archiveId": "29572f39-c3da-46c8-9513-5a03adccb045",
+  "oldPage": "https://www.thetragedyacademy.com/the-power-of-self-awareness-being-present-and-non-judgmental-with-amilynne-carroll/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and AmiLynne. Gary no: show notes say AmiLynne 'joins Jay Hicks' (footer 'Hosted by Jay Hicks.'), and Gary is never named or heard in the words. No links in the show notes, so guest card and resources are empty. She mentions Instagram and a phone line in the words, but no handle or number was verified.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 148,
+ "title": "The Power of Self-Awareness",
+ "subtitle": "Being Present & Non-Judgmental",
+ "guest": "AmiLynne Carroll",
+ "guestShort": "AmiLynne",
+ "speakers": [
+  "Jay",
+  "AmiLynne Carroll"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "AmiLynne Carroll has been through a stroke, cancer and losing her first husband, and none of it gets to be her identity. Flashlights, mirrors, victim chairs with cup holders, and how to show up for a friend without judging them.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Holistic practitioner · Author · TEDx speaker",
+  "bio": "AmiLynne Carroll, also known as Babs, is a holistic practitioner, author and TEDx speaker. She describes her role as a Travel Partner, supporting people as they explore their voice, beliefs and direction in life.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "PRESENCE",
+   "title": "Finding Calm Amidst Chaos with Ann Swanson",
+   "url": "https://www.thetragedyacademy.com/finding-calm-amidst-chaos-with-ann-swanson/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MASKS",
+   "title": "Unveiling the Masks: An Exploration of Personal Authenticity with Jisun Sunny Fisher, Ph.D.",
+   "url": "https://www.thetragedyacademy.com/unveiling-the-masks-an-exploration-of-personal-authenticity-with-jisun-sunny-fisher-phd/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "PERCEPTION",
+   "title": "Perception, Action, and Self-Development: Unveiling the Truths with Vin Infante",
+   "url": "https://www.thetragedyacademy.com/perception-action-and-self-development-unveiling-the-truths-with-vin-infante/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "SELF-LOVE",
+   "title": "Embracing Vulnerability: A Journey to Self-Love with Furkhan Dandia",
+   "url": "https://www.thetragedyacademy.com/embracing-vulnerability-a-journey-to-self-love-with-furkhan-dandia/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
