@@ -1,0 +1,80 @@
+{
+ "kit": {
+  "queue": 18,
+  "episode": "EP084",
+  "archiveId": "3e0620a6-b705-4a80-a38d-811f71eef3b9",
+  "oldPage": "https://www.thetragedyacademy.com/inside-the-magic-mushroom-with-special-guest-rev-gabriel-castillo/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Gabriel only. Gary decided no: show notes say Gabriel joins Jay Hicks, nobody names or introduces Gary in the words, and only two voices are heard. Archive speaker turns are rough (some of Jay's questions sit on the guest track); check at release. One link, Finally Detached, from the show notes (Gabriel also says the site on air). Psilocybin is the subject; efficacy and health claims left out of lessons.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 84,
+ "title": "Inside the Magic Mushroom",
+ "subtitle": "Intention, Mindfulness & Being Your Own Guide",
+ "guest": "Rev. Gabriel Castillo",
+ "guestShort": "Gabriel",
+ "speakers": [
+  "Jay",
+  "Rev. Gabriel Castillo"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Rev. Gabriel Castillo of Finally Detached sits down with Jay to talk psilocybin, intention and the lenses we didn't know we were wearing. Mindfulness, inherited beliefs, and why the real work is learning to be your own guide.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Spiritual teacher & ceremony facilitator · Finally Detached",
+  "bio": "Rev. Gabriel Castillo is a spiritual teacher and ceremony facilitator and the founder of Finally Detached, which offers mindfulness-based psychedelic sessions and educational resources.",
+  "links": [
+   [
+    "Finally Detached",
+    "https://www.finallydetached.com"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Finally Detached",
+    "Gabriel's sessions and resources",
+    "https://www.finallydetached.com"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "PSYCHEDELICS",
+   "title": "Transformations Through Psychedelics: Adam Butler's Journey",
+   "url": "https://www.thetragedyacademy.com/transformations-through-psychedelics-adam-butlers-journey/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "PSYCHEDELICS",
+   "title": "Exploring Psychedelics and Mental Wellness with Matt Zemon",
+   "url": "https://www.thetragedyacademy.com/exploring-psychedelics-and-mental-wellness-with-matt-zemon/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "CONSCIOUSNESS",
+   "title": "Lucas Hill: The Spirit Molecule",
+   "url": "https://www.thetragedyacademy.com/special-guest-lucas-hill-the-spirit-molecule/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "SPIRITUALITY",
+   "title": "Bridging Spirituality and Science with Crystal Cassidy",
+   "url": "https://www.thetragedyacademy.com/bridging-spirituality-and-science-with-crystal-cassidy/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
