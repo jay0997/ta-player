@@ -1,0 +1,63 @@
+{
+ "kit": {
+  "queue": 120,
+  "episode": "EP104",
+  "archiveId": "6766b69b-dd31-4cbe-b0e2-941c167d0b28",
+  "oldPage": "https://www.thetragedyacademy.com/crafting-young-visionaries-inspiring-futures-with-nico-gutierrez-and-code-ninjas/",
+  "gary": true,
+  "room": false,
+  "notes": "Gary co-hosts: the episode text says Nico joins Jay and Gary, Jay addresses him at 5:05, and Gary's TV and UNLV stories run on the host track; archive meta lists Jay and Gary as hosts. Separate tracks, so no room mode. The old show notes have no guest links (Code Ninjas Wesley Chapel is named but not linked), so guest card and resources are empty.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 104,
+ "title": "Crafting Young Visionaries",
+ "subtitle": "Inspiring Futures with Code Ninjas",
+ "guest": "Nico Gutierrez",
+ "guestShort": "Nico",
+ "speakers": [
+  "Jay",
+  "Nico Gutierrez"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Nico Gutierrez teaches kids to code by building video games at Code Ninjas. Jay and Gary dig into AI, phones that think for us, and why kids should know what's happening under the hood.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Code Ninjas Wesley Chapel · Self-taught programmer",
+  "bio": "Nico Gutierrez is a self-taught programmer and entrepreneur. He works with Code Ninjas Wesley Chapel, helping children learn to code through building games.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "YOUTH",
+   "title": "Transforming Teenage Lives: A Conversation with Austin Davis",
+   "url": "https://www.thetragedyacademy.com/transforming-teenage-lives-a-conversation-with-austin-davis/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "PARENTING",
+   "title": "Enhancing Parental Guidance: Building Strong Identities in Children with M. Aurelias Higgs",
+   "url": "https://www.thetragedyacademy.com/enhancing-parental-guidance-building-strong-identities-in-children-with-m-aurelias-higgs/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "AI",
+   "title": "The Lens You Didn't Know You Needed",
+   "url": "https://www.thetragedyacademy.com/the-lens-you-didnt-know-you-needed/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
