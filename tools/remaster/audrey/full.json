@@ -1,0 +1,80 @@
+{
+ "kit": {
+  "queue": 34,
+  "episode": "EP083",
+  "archiveId": "efcc9ca7-cc6f-45fc-a50b-af1498a38d69",
+  "oldPage": "https://www.thetragedyacademy.com/finding-hope-in-tragedy-with-audrey-hope/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Audrey only (queue said gary?, archive meta lists Gary as a possible host label): show notes say Audrey 'joins Jay', and Gary is never named or heard in the words. Separate turns, not room mode; the hand-marked turns are coarse, so lessons use lines that are clearly Audrey's or Jay's. One link (her website) from the show notes. Spiritual-energy, body/illness and makeup/media claims kept out of the copy.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 83,
+ "title": "Finding Hope in Tragedy",
+ "subtitle": "Masks, Patterns & Loving Yourself First",
+ "guest": "Audrey Hope",
+ "guestShort": "Audrey",
+ "speakers": [
+  "Jay",
+  "Audrey Hope"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Audrey Hope has spent years sitting with people in addiction and pain, and she still believes hope is the fuel. Masks, the stories we keep carrying, the patterns that keep showing up, and why loving yourself comes first.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Healing arts & addiction recovery",
+  "bio": "Audrey Hope works in the healing arts and addiction recovery. Her approach draws on spiritual perspectives and her own personal experience.",
+  "links": [
+   [
+    "Website",
+    "https://www.audreyhope.com/"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "AudreyHope.com",
+    "Audrey's website",
+    "https://www.audreyhope.com/"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "RECOVERY",
+   "title": "Recovered On Purpose: From Addiction to a Life of Purpose with Adam Gunton",
+   "url": "https://www.thetragedyacademy.com/recovered-on-purpose-from-addiction-to-a-life-of-purpose-with-adam-gunton/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "HEALING",
+   "title": "Ann Hince - Tap Into Your Trauma",
+   "url": "https://www.thetragedyacademy.com/ann-hince-tap-into-your-trauma/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MASKS",
+   "title": "Unveiling the Masks: An Exploration of Personal Authenticity with Jisun Sunny Fisher PhD",
+   "url": "https://www.thetragedyacademy.com/unveiling-the-masks-an-exploration-of-personal-authenticity-with-jisun-sunny-fisher-phd/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "FORGIVENESS",
+   "title": "The Art of Forgiveness with Dara McKinley",
+   "url": "https://www.thetragedyacademy.com/the-art-of-forgiveness-with-dara-mckinley/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
