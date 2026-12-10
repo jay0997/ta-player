@@ -1,0 +1,30 @@
+{
+ "kit": {
+  "queue": 99, "episode": "EP112", "archiveId": "fdd1f70d-cb54-43d4-ac10-8239207dbbd8",
+  "oldPage": "https://www.thetragedyacademy.com/behind-the-mask-aaron-golds-journey-of-comedy-and-candidness/",
+  "gary": false, "room": false,
+  "notes": "Solo Jay. Show notes say 'Aaron Gold joins Jay'; Gary is only mentioned in passing at 12:54 (a t-shirt story), never heard. Riverside separate tracks. No links in the old show notes, so the guest card and resources are empty until the publish copy adds verified ones.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 112,
+ "title": "Behind the Mask",
+ "subtitle": "Comedy, Depression & Different Flavors of You",
+ "guest": "Aaron Gold",
+ "guestShort": "Aaron",
+ "speakers": ["Jay", "Aaron Gold"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Comedian Aaron Gold built a whole show out of the depression he wasn't talking about. Grilled cheese, Batman, the grind of selling your own art, and why every side of you is the real one.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Comedian · Creator, You Are Not Alone",
+  "bio": "Aaron Gold is a comedian, performer and creator of You Are Not Alone: An Uplifting Show About Depression. His work brings humor and candid conversations about mental health together.",
+  "links": []
+ },
+ "resources": {"links": []},
+ "more": [
+  {"tag": "COMEDY", "title": "From Medical Survival to Unhinged Comedy – The Reawakening of Rachel", "url": "https://www.thetragedyacademy.com/from-medical-survival-to-unhinged-comedy-the-reawakening-of-rachel/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "HUMOR", "title": "Cam F. Awesome: Embracing Adversity with Humor", "url": "https://www.thetragedyacademy.com/cam-f-awesome-embracing-adversity-with-humor/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "MENTAL HEALTH", "title": "Daniel Maigler on Mental Health, Emotional Support Animals, and Authenticity", "url": "https://www.thetragedyacademy.com/daniel-maigler-on-mental-health-emotional-support-animals-and-authenticity/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
