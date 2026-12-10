@@ -1,0 +1,80 @@
+{
+ "kit": {
+  "queue": 94,
+  "episode": "EP143",
+  "archiveId": "3724865f-ddc8-4dac-9348-a28daadeb60e",
+  "oldPage": "https://www.thetragedyacademy.com/justin-long-on-overcoming-trauma-toxic-masculinity-and-finding-self-worth/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Justin only: show notes say Justin 'joins Jay' and Gary is never heard or named in the words. One guest link (website and books) from the show notes; the notes carry a content note on childhood trauma and alcohol addiction.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 143,
+ "title": "The Lock Is on the Inside",
+ "subtitle": "Trauma, Shame & Finding Self-Worth",
+ "guest": "Justin B. Long",
+ "guestShort": "Justin",
+ "speakers": [
+  "Jay",
+  "Justin B. Long"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Justin B. Long spent years running on beliefs he picked up as a kid, then drinking to quiet them. Shame stacked on shame, the man mask, and the moment he realized the lock was on the inside the whole time.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Author · Advocate for men's emotional health",
+  "bio": "Justin B. Long is an author and advocate for men's emotional health. His book The Righteous Rage of a Ten-Year-Old Boy examines his childhood and his work through trauma in therapy.",
+  "links": [
+   [
+    "Website & books",
+    "https://jboydlong.com"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Justin B. Long",
+    "Website and The Righteous Rage of a Ten-Year-Old Boy",
+    "https://jboydlong.com"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "RECOVERY",
+   "title": "How to Breathe While Suffocating: Addiction, Recovery & Radical Self-Love with Bruce W. Brackett",
+   "url": "https://www.thetragedyacademy.com/how-to-breathe-while-suffocating-addiction-recovery-radical-self-love-with-bruce-w-brackett/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MEN'S MENTAL HEALTH",
+   "title": "Embracing Vulnerability: A Journey to Self-Love with Furkhan Dandia",
+   "url": "https://www.thetragedyacademy.com/embracing-vulnerability-a-journey-to-self-love-with-furkhan-dandia/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "BREAKING CYCLES",
+   "title": "Breaking the Cycle: Cindy Benezra's Journey of Healing and Empowerment",
+   "url": "https://www.thetragedyacademy.com/breaking-the-cycle-cindy-benezras-journey-of-healing-and-empowerment-1/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "HEALING",
+   "title": "Roots of Healing: Breaking Free from Trauma with Hannah Spanke",
+   "url": "https://www.thetragedyacademy.com/roots-of-healing-breaking-free-from-trauma-with-hannah-spanke/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
