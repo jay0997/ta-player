@@ -1,0 +1,69 @@
+{
+ "kit": {
+  "queue": 66,
+  "episode": "EP025",
+  "archiveId": "93372320-8b0c-4453-85ca-5b4e4e5ecead",
+  "oldPage": "https://www.thetragedyacademy.com/from-sheltered-child-to-queer-host-the-inspiring-story-of-jaymes-the-face-anthony/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Jaymes only. Gary decided no: show notes say Jaymes 'joins Jay' (footer 'Hosted by Jay Hicks.'), Jay opens with 'today I am joined by James the face Anthony', and Gary is only talked about (Jay mentions having had Gary DeFranco on as a guest, 5:11), never heard. Hand-marked turns lump some of Jay's lines onto the guest track. No guest links in the show notes (Jaymes Kickback and @JaymesTheFace are named without URLs), so the guest card and resources have none. A cancer mention near 46:19 is not attributed with certainty and kept out of copy. Post-roll apparel sponsor read left out.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 25,
+ "title": "From Sheltered Child to Queer Host",
+ "subtitle": "Jaymes \"The Face\" Anthony on Modeling, Faith & Finding His Lane",
+ "guest": "Jaymes Anthony",
+ "guestShort": "Jaymes",
+ "speakers": [
+  "Jay",
+  "Jaymes Anthony"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Jaymes Anthony always knew he wanted a life in entertainment. Modeling rejections, a pandemic stall, growing up queer in the church, and the show where everything he loves finally lives in one room.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Host, Jaymes Kickback · Model",
+  "bio": "Jaymes \"The Face\" Anthony is a host and model. His show Jaymes Kickback features conversations with celebrities, influencers and artists about their work and lives.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "QUEER & FAITH",
+   "title": "Just Be Kind - Living Unapologetically as a Queer Muslim with Amir Yass",
+   "url": "https://www.thetragedyacademy.com/just-be-kind-living-unapologetically-as-a-queer-muslim-with-amir-yass/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "LGBTQ+",
+   "title": "Special Guest: Hernando Del Castillo - I Am Just Gaying",
+   "url": "https://www.thetragedyacademy.com/special-guest-hernando-del-castillo-i-am-just-gaying/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "LIVING AUTHENTICALLY",
+   "title": "The Art of Survival: Iden Crockett on PTSD, Trans Rights, and Living Authentically",
+   "url": "https://www.thetragedyacademy.com/the-art-of-survival-iden-crockett-on-ptsd-trans-rights-and-living-authentically/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "CAREGIVING",
+   "title": "Special Guest: Jennifer Menendez - The Yellow Rose",
+   "url": "https://www.thetragedyacademy.com/special-guest-jennifer-menendez-the-yellow-rose/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
