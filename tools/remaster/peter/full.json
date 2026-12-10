@@ -1,0 +1,89 @@
+{
+ "kit": {
+  "queue": 58,
+  "episode": "EP125",
+  "archiveId": "d553ad61-e74d-4fc0-b7bd-105a7d8e46d0",
+  "oldPage": "https://www.thetragedyacademy.com/the-covert-control-of-cults-peter-youngs-story/",
+  "gary": true,
+  "room": false,
+  "notes": "Jay and Gary in studio, Peter remote. Gary decided yes: show notes say Peter 'joins Jay and Gary', and Gary is greeted on Jay's track ('gary, how you doing bud?' 0:40) and brought in again near the end. Links are the two from the current show notes (author website, Instagram).",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 125,
+ "title": "The Covert Control of Cults",
+ "subtitle": "Peter Young's Story",
+ "guest": "Peter Young",
+ "guestShort": "Peter",
+ "speakers": [
+  "Jay",
+  "Peter Young"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Peter Young married the woman of his dreams and, over twenty years, watched a man called Uncle Robert take over their lives. How control hides in plain sight, why the truth never minds a question, and how Peter found his way back to himself.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Sports broadcaster · Author",
+  "bio": "Peter Young is a sports broadcaster and author. His memoir Stop the Tall Man, Save the Tiger recounts his experience in a small religious cult and the aftermath of leaving.",
+  "links": [
+   [
+    "Website",
+    "https://www.authorpeteryoung.com"
+   ],
+   [
+    "Instagram",
+    "https://www.instagram.com/peterbyoung/"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Author Peter Young",
+    "Peter's website and books, including Stop the Tall Man, Save the Tiger",
+    "https://www.authorpeteryoung.com"
+   ],
+   [
+    "Peter Young on Instagram",
+    "Follow Peter",
+    "https://www.instagram.com/peterbyoung/"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "MASKS",
+   "title": "Unveiling the Masks: An Exploration of Personal Authenticity with Jisun Sunny Fisher, Ph.D.",
+   "url": "https://www.thetragedyacademy.com/unveiling-the-masks-an-exploration-of-personal-authenticity-with-jisun-sunny-fisher-phd/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "SELF-WORTH",
+   "title": "Justin Long on Overcoming Trauma, Toxic Masculinity, and Finding Self-Worth",
+   "url": "https://www.thetragedyacademy.com/justin-long-on-overcoming-trauma-toxic-masculinity-and-finding-self-worth/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "BREAKING CYCLES",
+   "title": "Breaking the Cycle: Cindy Benezra's Journey of Healing and Empowerment",
+   "url": "https://www.thetragedyacademy.com/breaking-the-cycle-cindy-benezras-journey-of-healing-and-empowerment-1/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "FAITH",
+   "title": "Embracing Spirituality: Kimberly Braun's Journey",
+   "url": "https://www.thetragedyacademy.com/embracing-spirituality-kimberly-brauns-journey/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
