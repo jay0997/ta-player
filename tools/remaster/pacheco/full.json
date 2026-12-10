@@ -1,0 +1,69 @@
+{
+ "kit": {
+  "queue": 65,
+  "episode": "EP034",
+  "archiveId": "e4bc4bb3-e85b-4e9b-862d-1fdd175b8d78",
+  "oldPage": "https://www.thetragedyacademy.com/special-guest-alexandra-pacheco-lifes-ladder/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Alex only. Gary decided no: show notes say Alex 'joins Jay' (footer 'Hosted by Jay Hicks.'), and Gary is never named or heard in the words (archive meta listed Gary as a host label only). Hand-marked turns lump some of Jay's lines onto the guest track; two lessons are Jay's lines (loving what you do, the road to freedom). No guest links in the show notes, so the guest card and resources have none. Role says 'at the time' for firefighter training, per the notes. Medical details (hormones, lupus testing) kept out of quotes and copy. Post-roll apparel sponsor read left out.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 34,
+ "title": "Life's Ladder",
+ "subtitle": "Alexandra Pacheco on Gymnastics, Body Dysmorphia & Finding Her Strength",
+ "guest": "Alexandra Pacheco",
+ "guestShort": "Alex",
+ "speakers": [
+  "Jay",
+  "Alexandra Pacheco"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "A body that drew praise in gymnastics became a source of insecurity in the dance studio. Alex Pacheco on injuries, body dysmorphia, and finding the rooms where strength means something else: the circus ring and the fire station.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Former gymnast & dancer · Firefighter in training (at the time)",
+  "bio": "Alexandra Pacheco is a former gymnast and dancer with an interest in circus arts. She was a firefighter in training when this interview was recorded.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "BODY IMAGE",
+   "title": "Olivia Blair - Body Dysmorphia",
+   "url": "https://www.thetragedyacademy.com/olivia-blair-body-dysmorphia/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "DANCE",
+   "title": "Ivan \"Flipz\" Velez: Breaking Beats to Olympic Seats - A Dance Revolution",
+   "url": "https://www.thetragedyacademy.com/ivan-flipz-velez-breaking-beats-to-olympic-seats-a-dance-revolution/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "SELF-ACCEPTANCE",
+   "title": "Unmasking Femininity and Embracing the Present: A Conversation with Leslie Draffin",
+   "url": "https://www.thetragedyacademy.com/unmasking-femininity-and-embracing-the-present-a-conversation-with-leslie-draffin/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "GROWING UP",
+   "title": "Sara Donna: Everyone Needs an Awkward Phase",
+   "url": "https://www.thetragedyacademy.com/sara-donna-everyone-needs-an-awkward-phase/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
