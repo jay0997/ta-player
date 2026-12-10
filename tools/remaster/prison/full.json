@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 103, "episode": "EP090", "archiveId": "fed7aaeb-5631-47e3-b0d7-4cfeb9dac4b5",
+  "oldPage": "https://www.thetragedyacademy.com/breaking-down-the-walls-a-candid-conversation-about-the-prison-system-and-medical-negligence/",
+  "gary": false, "room": false,
+  "notes": "Solo Jay with Parrish Collins. Gary not on: show notes say Parrish 'joins Jay', and near the end Jay says Gary wanted to be here for this one. No guest links in the old show notes (he mentions his firm's website but no URL), so the guest card and resources are empty until verified links are added.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 90,
+ "title": "Breaking Down the Walls",
+ "subtitle": "The Prison System & Medical Negligence",
+ "guest": "Parrish Collins",
+ "guestShort": "Parrish",
+ "speakers": ["Jay", "Parrish Collins"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Parrish Collins walked away from corporate law and got hooked on the cases nobody wants: people denied medical care behind bars. Contractors, grievances, cameras that go dark, and why every one of us is only a decision away.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Civil Rights Attorney · Albuquerque, NM",
+  "bio": "Parrish Collins is a civil rights attorney based in Albuquerque, New Mexico. His work focuses on people alleging medical negligence in prisons and jails, and on the families who come to him for help.",
+  "links": []
+ },
+ "resources": {"links": []},
+ "more": [
+  {"tag": "PRISON", "title": "From Detainment to Domination: The Incredible Story of Surviving 14 Days in Beijing prison", "url": "https://www.thetragedyacademy.com/from-detainment-to-domination-the-incredible-story-of-surviving-14-days-in-beijing-prison/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "ADVOCACY", "title": "Better Off Bald: Andrea Wilson Woods on Advocacy, Grief & Healing Through Action", "url": "https://www.thetragedyacademy.com/better-off-bald-andrea-wilson-woods-on-advocacy-grief-healing-through-action/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "ACTIVISM", "title": "Returning to Innocence: Interview with Ryan Deitsch", "url": "https://www.thetragedyacademy.com/returning-to-innocence-interview-with-ryan-deitsch/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "SECOND CHANCES", "title": "Recovered On Purpose: From Addiction to a Life of Purpose with Adam Gunton", "url": "https://www.thetragedyacademy.com/recovered-on-purpose-from-addiction-to-a-life-of-purpose-with-adam-gunton/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
