@@ -1,0 +1,63 @@
+{
+ "kit": {
+  "queue": 25,
+  "episode": "EP144",
+  "archiveId": "f725899a-3ff7-47fd-9fa4-af29bdd6f46d",
+  "oldPage": "https://www.thetragedyacademy.com/the-florida-bushmans-journey-finding-joy-in-every-scare/",
+  "gary": false,
+  "room": false,
+  "notes": "Solo Jay: show notes say Chris joins Jay Hicks, and Gary is never named or heard in the words. Guest is Chris Hunt (the Florida Bushman). The archive meta's host label is an odd Riverside speaker name; speakers set to Jay / Chris Hunt. No guest links in the show notes (socials are only mentioned at the end), so links stay empty. Skipped the '-video' duplicate page.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 144,
+ "title": "The Florida Bushman's Journey",
+ "subtitle": "Finding Joy in Every Scare",
+ "guest": "Chris Hunt",
+ "guestShort": "Chris",
+ "speakers": [
+  "Jay",
+  "Chris Hunt"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Chris Hunt hides in a ghillie suit and scares strangers, and somehow it ends in smiles. A hole in his heart, a pacemaker, a stroke, and a guy who decided pity wasn't on the menu.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Creator · The Florida Bushman",
+  "bio": "Chris Hunt is the Florida Bushman, a Florida-based creator known for surprising passersby while disguised as a bush. He grew up with a heart condition and lives with a pacemaker.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "FLORIDA",
+   "title": "Tickle Me Florida: Unearthing the Hilarity of Human Nature with FMOFM",
+   "url": "https://www.thetragedyacademy.com/tickle-me-florida-unearthing-the-hilarity-of-human-nature-with-fmofm/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "HUMOR & HEALTH",
+   "title": "From Medical Survival to Unhinged Comedy – The Reawakening of Rachel",
+   "url": "https://www.thetragedyacademy.com/from-medical-survival-to-unhinged-comedy-the-reawakening-of-rachel/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "HUMOR",
+   "title": "Cam F. Awesome: Embracing Adversity with Humor",
+   "url": "https://www.thetragedyacademy.com/cam-f-awesome-embracing-adversity-with-humor/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
