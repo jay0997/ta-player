@@ -1,0 +1,74 @@
+{
+ "kit": {
+  "queue": 39,
+  "episode": "EP138",
+  "archiveId": "30404bd7-127c-4c1a-8693-f58320b48e95",
+  "oldPage": "https://www.thetragedyacademy.com/empowering-your-authentic-self-with-manny-bains/",
+  "gary": true,
+  "room": false,
+  "notes": "Gary co-hosts: episode text says Manny 'joins Jay and Gary', Jay says 'Gary is back' at 1:19 and asks Gary about Vegas at 2:50; archive hostLabels Jay+Gary. Gets the in-memoriam card. One link (Rising Star Movies) from the show notes.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 138,
+ "title": "Empowering Your Authentic Self",
+ "subtitle": "Film, Fear & Leaving the Corporate Script",
+ "guest": "Manny Bains",
+ "guestShort": "Manny",
+ "speakers": [
+  "Jay",
+  "Manny Bains"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Manny Bains had the corporate job and the okay paycheck, and still wasn't fulfilled. He joins Jay and Gary from Toronto to talk film, masks, and why most people are extras in their own movies.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Filmmaker · Founder, The Rising Star Movie Experience",
+  "bio": "Manny Bains is a filmmaker, actor, author and entrepreneur, and the founder of The Rising Star Movie Experience. His projects include Break Free, F.E.A.R. and The Cure.",
+  "links": [
+   [
+    "Rising Star Movies",
+    "https://risingstarmovies.com/"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Rising Star Movies",
+    "Manny's films and The Rising Star Movie Experience",
+    "https://risingstarmovies.com/"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "FILMMAKING",
+   "title": "Bonus! Detention: Indie Films & Unscripted Laughs",
+   "url": "https://www.thetragedyacademy.com/bonus-detention-indie-films-unscripted-laughs/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MASKS",
+   "title": "Unveiling the Masks: An Exploration of Personal Authenticity with Jisun Sunny Fisher, Ph.D.",
+   "url": "https://www.thetragedyacademy.com/unveiling-the-masks-an-exploration-of-personal-authenticity-with-jisun-sunny-fisher-phd/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "CREATIVITY",
+   "title": "Navigating Creative Chaos: From Letterman to Unlikely Discoveries with Steve Young",
+   "url": "https://www.thetragedyacademy.com/navigating-creative-chaos-from-letterman-to-unlikely-discoveries-with-steve-young/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
