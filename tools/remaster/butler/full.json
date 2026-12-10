@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 15, "episode": "EP130", "archiveId": "8fb8e3ed-3c52-4969-8498-1b210e4f9bbf",
+  "oldPage": "https://www.thetragedyacademy.com/transformations-through-psychedelics-adam-butlers-journey/",
+  "gary": true, "room": false,
+  "notes": "Jay and Gary with Adam Butler, though the queue file didn't flag it. Gary decided from the episode-specific show notes ('joins Jay Hicks and Gary DeFranco') and the words (Jay: 'Gary, you're here today'); gets the in-memoriam card. Speakers from the Riverside separate tracks; some of Adam's lines in the middle sit on Jay's track, so lessons quote Adam only where the words are plainly his. Show notes carry a content note (addiction and psychedelic drug experiences). Links are the three in the show notes (Instagram, X, book).",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 130,
+ "title": "Transformations Through Psychedelics",
+ "subtitle": "Adam Butler's Journey",
+ "guest": "Adam Butler",
+ "guestShort": "Adam",
+ "speakers": ["Jay", "Adam Butler"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Adam Butler had money, a Victorian house and every advantage, and he was still drinking and running from himself. A knock from a constable, a year and a half on the road, DMT, and the work of finally looking in the mirror.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Author, Butler's DMT Field Guide",
+  "bio": "Adam Butler is the author of Butler's DMT Field Guide. He writes and speaks about his own experiences with psychedelics, addiction, and personal change.",
+  "links": [["Instagram", "https://www.instagram.com/booksbyadambutler/"], ["X", "https://twitter.com/AdamButlerBooks"], ["Book", "https://www.amazon.com/dp/196050505X"]]
+ },
+ "resources": {"links": [["Butler's DMT Field Guide", "Adam's book", "https://www.amazon.com/dp/196050505X"], ["Adam Butler on Instagram", "Follow Adam", "https://www.instagram.com/booksbyadambutler/"], ["Adam Butler on X", "Follow Adam", "https://twitter.com/AdamButlerBooks"]]},
+ "more": [
+  {"tag": "PSYCHEDELICS", "title": "Exploring Psychedelics and Mental Wellness with Matt Zemon", "url": "https://www.thetragedyacademy.com/exploring-psychedelics-and-mental-wellness-with-matt-zemon/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "PSYCHEDELICS", "title": "Inside the Magic Mushroom with Special Guest Rev. Gabriel Castillo", "url": "https://www.thetragedyacademy.com/inside-the-magic-mushroom-with-special-guest-rev-gabriel-castillo/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "RECOVERY", "title": "Recovered On Purpose: From Addiction to a Life of Purpose with Adam Gunton", "url": "https://www.thetragedyacademy.com/recovered-on-purpose-from-addiction-to-a-life-of-purpose-with-adam-gunton/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "ADDICTION", "title": "How to Breathe While Suffocating: Addiction, Recovery & Radical Self-Love with Bruce W. Brackett", "url": "https://www.thetragedyacademy.com/how-to-breathe-while-suffocating-addiction-recovery-radical-self-love-with-bruce-w-brackett/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
