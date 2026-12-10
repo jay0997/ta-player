@@ -1,0 +1,63 @@
+{
+ "kit": {
+  "queue": 73,
+  "episode": "EP117",
+  "archiveId": "60d723cc-83c9-4ec9-93c7-82089558f0de",
+  "oldPage": "https://www.thetragedyacademy.com/returning-to-innocence-interview-with-ryan-deitsch/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Ryan only. Gary decided no: show notes say Ryan 'joins Jay', archive host labels are Jay only, and Gary is only mentioned in passing ('gary's motto is hype your friends'), never heard. No links in the show notes, so guest card and resources are empty. oldPage is the audio page, not the Special Video Release duplicate. Left out the gun and suicide statistics talk.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 117,
+ "title": "Returning to Innocence",
+ "subtitle": "Parkland, Advocacy & Making Room for Art",
+ "guest": "Ryan Deitsch",
+ "guestShort": "Ryan",
+ "speakers": [
+  "Jay",
+  "Ryan Deitsch"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Ryan Deitsch survived the Parkland shooting and spent years organizing with March For Our Lives. Now he's making room for the kid who started the school improv club: comedy, art, and being known as a whole person.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Human rights organizer · March For Our Lives",
+  "bio": "Ryan Deitsch is a survivor of the Parkland school shooting, a human rights organizer, and an advocate for gun violence prevention and youth empowerment. He is turning toward screen, stage and comedy.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "ADVOCACY",
+   "title": "From Tragedy to Empowerment: Unveiling the Rock Paper Scissors Foundation with Kristal Klear",
+   "url": "https://www.thetragedyacademy.com/from-tragedy-to-empowerment-unveiling-the-rock-paper-scissors-foundation-with-kristal-klear/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "COMEDY",
+   "title": "Behind the Mask: Aaron Gold's Journey of Comedy and Candidness",
+   "url": "https://www.thetragedyacademy.com/behind-the-mask-aaron-golds-journey-of-comedy-and-candidness/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "ART & IDENTITY",
+   "title": "The Power of Art and Personal Identity: A Conversation with Iden",
+   "url": "https://www.thetragedyacademy.com/the-power-of-art-and-personal-identity-a-conversation-with-iden/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
