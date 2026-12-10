@@ -1,0 +1,30 @@
+{
+ "kit": {
+  "queue": 72, "episode": "EP118", "archiveId": "30d35cf1-9385-419d-aa32-2eafea9bba08",
+  "oldPage": "https://www.thetragedyacademy.com/belts-bali-business-nico-verresens-path-from-champion-to-coach/",
+  "gary": true, "room": false,
+  "notes": "Gary co-hosts: the episode text says Nico 'joins Jay Hicks and Gary DeFranco' and 'Gary brings his experience producing The Ultimate Fighter', and Jay greets him on air ('gary, how are you doing today, buddy?' 1:01); Gary is heard on the host track. Gets the in-memoriam card. No guest links in the show notes (Nico says his domain was down at the time).",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 118,
+ "title": "Belts, Bali & Business",
+ "subtitle": "Nico Verresen's Path from Champion to Coach",
+ "guest": "Nico Verresen",
+ "guestShort": "Nico",
+ "speakers": ["Jay", "Nico Verresen"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "An eye injury ended Nico Verresen's Muay Thai career at 30, so he took the drive somewhere new: psychology, coaching, and helping people find what's under the burnout. Gary brings The Ultimate Fighter, Nico brings a castle gym, Bali and psychological safety.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Former Muay Thai champion · Psychologist & coach",
+  "bio": "Nico Verresen is a former Muay Thai champion, psychologist, and coach. His experience spans professional fighting, running a gym, and supporting people through personal and professional change.",
+  "links": []
+ },
+ "resources": {"links": []},
+ "more": [
+  {"tag": "MARTIAL ARTS", "title": "Exploring Mentalism, Martial Arts, and Self-Discovery with Jon Pritchard", "url": "https://www.thetragedyacademy.com/exploring-mentalism-martial-arts-and-self-discovery-with-jon-pritchard/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "FIGHTERS", "title": "Artem Lobov - The Russian Hammer", "url": "https://www.thetragedyacademy.com/artem-lobov-the-russian-hammer/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "STARTING OVER", "title": "Changing the Game: Billy 'The Extractor' Henderson on Evolving Through Adversity", "url": "https://www.thetragedyacademy.com/changing-the-game-billy-the-extractor-henderson-on-evolving-through-adversity/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
