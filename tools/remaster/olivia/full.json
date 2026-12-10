@@ -1,0 +1,98 @@
+{
+ "kit": {
+  "queue": 20,
+  "episode": "EP057",
+  "archiveId": "774f09ca-1943-44de-9300-7bc3df58bae2",
+  "oldPage": "https://www.thetragedyacademy.com/olivia-blair-body-dysmorphia/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Olivia only. Gary decided no: show notes say Olivia joins Jay, Jay introduces only Olivia, Gary isn't named or heard, and the catalog marks him off. Archive speaker turns are rough (most of Jay's lines sit on the guest track); check at release. Links: Instagram, TikTok and YouTube from the show notes (she gives the same handle on air). The sponsor read at the end and the roommate/suicide exchange are left out of lessons.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 57,
+ "title": "Body Dysmorphia",
+ "subtitle": "Self-Worth, Makeup & the Mirror",
+ "guest": "Olivia Blair",
+ "guestShort": "Olivia",
+ "speakers": [
+  "Jay",
+  "Olivia Blair"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Actress Olivia Blair has been arguing with the mirror since she was 12. She and Jay swap stories about acne, eyelashes and dolphin teeth, take on the beauty industry, and land on something simple: confidence is a choice you get to make.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Actress · Singer · Creator",
+  "bio": "Olivia Blair is an actress, singer and creator from Edinburgh, now based in London. She co-hosts Five Fab Films, a podcast about actors and their films.",
+  "links": [
+   [
+    "Instagram",
+    "https://www.instagram.com/oliviablair.xx/"
+   ],
+   [
+    "TikTok",
+    "https://www.tiktok.com/@olivia.blair.xx/"
+   ],
+   [
+    "YouTube",
+    "https://m.youtube.com/channel/UCxBk_BtJpR1HMNVCS-eL3aA"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Olivia on Instagram",
+    "Follow Olivia",
+    "https://www.instagram.com/oliviablair.xx/"
+   ],
+   [
+    "Olivia on TikTok",
+    "Her videos",
+    "https://www.tiktok.com/@olivia.blair.xx/"
+   ],
+   [
+    "Olivia on YouTube",
+    "Her channel",
+    "https://m.youtube.com/channel/UCxBk_BtJpR1HMNVCS-eL3aA"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "BODY IMAGE",
+   "title": "TRUJETTY, Jetty Nieuwenhuis: The Rebel Influencer",
+   "url": "https://www.thetragedyacademy.com/trujetty-jetty-nieuwenhuis-the-rebel-influencer/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "BODY IMAGE",
+   "title": "Janet Conroy-Quirk: National Plus Guide",
+   "url": "https://www.thetragedyacademy.com/janet-conroy-quirk-national-plus-guide/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "SELF-WORTH",
+   "title": "Kerri McKinney: Perfectly Imperfect",
+   "url": "https://www.thetragedyacademy.com/kerri-mckinney-perfectly-imperfect/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "BEING YOURSELF",
+   "title": "From Sheltered Child to Queer Host: The Inspiring Story of Jaymes The Face Anthony",
+   "url": "https://www.thetragedyacademy.com/from-sheltered-child-to-queer-host-the-inspiring-story-of-jaymes-the-face-anthony/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
