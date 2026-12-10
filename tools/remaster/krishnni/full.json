@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 91, "episode": "EP149", "archiveId": "633133e8-ec11-48a2-a1ca-5751c62606e5",
+  "oldPage": "https://www.thetragedyacademy.com/navigating-the-immigrant-experience-a-conversation-with-krishnni-khanna/",
+  "gary": false, "room": false,
+  "notes": "Jay and Krishnni only (Riverside separate tracks). Gary: show notes say Krishnni 'joins Jay Hicks', and no Gary in the words. Krishnni was 16 at the time of the interview (show notes), so copy stays plain. Links are her website and Detoximind from the show notes; the notes' book link is an a.co short link, left out like other shorteners (add it back if Jay wants the book linked).",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 149,
+ "title": "Navigating the Immigrant Experience",
+ "subtitle": "Words That Stick & Finding Your Voice",
+ "guest": "Krishnni Khanna",
+ "guestShort": "Krishnni",
+ "speakers": ["Jay", "Krishnni Khanna"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Krishnni Khanna was ten when she left India for the United States, and the words thrown at her in a new classroom became a novel, a TEDx talk and a peer support movement. Letting it out, words that stick, and the courage to be disliked.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Author, TEDx speaker & founder of Detoximind",
+  "bio": "Krishnni Khanna is an author, TEDx speaker and youth mental health advocate. She created Detoximind, a student-led peer support initiative, and published her novel I Am Not Who You See in 2024.",
+  "links": [["Website", "https://www.krishnnikhanna.com/"], ["Detoximind", "https://www.detoximind.com/"]]
+ },
+ "resources": {"links": [["Krishnni Khanna", "Krishnni's website and her novel I Am Not Who You See", "https://www.krishnnikhanna.com/"], ["Detoximind", "Student-led peer support", "https://www.detoximind.com/"]]},
+ "more": [
+  {"tag": "IMMIGRATION", "title": "An Immigrant's Journey: From Basketball Star in Colombia to Street Baller in NYC", "url": "https://www.thetragedyacademy.com/an-immigrants-journey-from-basketball-star-in-colombia-to-street-baller-in-nyc/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "NEW COUNTRY", "title": "Special Guest: Glauco Araujo - Nurture your love", "url": "https://www.thetragedyacademy.com/special-guest-glauco-araujo-nurture-your-love/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "TEENS", "title": "Transforming Teenage Lives: A Conversation with Austin Davis", "url": "https://www.thetragedyacademy.com/transforming-teenage-lives-a-conversation-with-austin-davis/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "WRITING", "title": "Embracing Authenticity in Writing with Meg Calvin", "url": "https://www.thetragedyacademy.com/embracing-authenticity-in-writing-with-meg-calvin/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
