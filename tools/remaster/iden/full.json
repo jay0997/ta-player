@@ -1,0 +1,80 @@
+{
+ "kit": {
+  "queue": 57,
+  "episode": "EP129",
+  "archiveId": "75b01795-09dd-419c-93bf-4f58f9c143bf",
+  "oldPage": "https://www.thetragedyacademy.com/the-power-of-art-and-personal-identity-a-conversation-with-iden/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Iden, Iden's return visit (first visit is EP058, kit 'iden22'). Gary no: show notes say Iden talks 'with Jay Hicks' (footer 'Hosted by Jay Hicks.'), and Gary is never named or heard in the words. The EP129 show notes have no links; the one website link is the domain Iden spells out at 62:55, which matches the website in the EP058 show notes. A second spoken site for the documentary was not verified and is left out. Pronouns follow the show notes (her).",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 129,
+ "title": "The Power of Art & Personal Identity",
+ "subtitle": "Iden Returns: Honesty Over the Algorithm",
+ "guest": "Iden Crockett",
+ "guestShort": "Iden",
+ "speakers": [
+  "Jay",
+  "Iden Crockett"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Iden Crockett walked away from thousands of followers for a mailing list of twenty, because the algorithm was asking for content and Iden came to make art. Honesty, imperfection as a brand, and the courage to step away from the flock.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Multimedia artist · Writer · First responder",
+  "bio": "Iden Crockett is a multimedia artist, writer and first responder. Her work explores identity, mental health and lived experience.",
+  "links": [
+   [
+    "Website",
+    "http://www.mynameisiden.com"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Iden Crockett",
+    "Iden's art, poetry and newsletter",
+    "http://www.mynameisiden.com"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "IDEN",
+   "title": "The Art of Survival: Iden Crockett on PTSD, Trans Rights, and Living Authentically",
+   "url": "https://www.thetragedyacademy.com/the-art-of-survival-iden-crockett-on-ptsd-trans-rights-and-living-authentically/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "ART",
+   "title": "Unveiling Synesthesia: Heather Eck's Artistic Journey",
+   "url": "https://www.thetragedyacademy.com/unveiling-synesthesia-heather-ecks-artistic-journey/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "CREATIVITY",
+   "title": "Navigating Creativity and Adversity with Stephen V. Stone",
+   "url": "https://www.thetragedyacademy.com/navigating-creativity-and-adversity-with-stephen-v-stone/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "PHOTOGRAPHY",
+   "title": "Capturing True Essence: The Power of Photography with Elizabeth Snyder",
+   "url": "https://www.thetragedyacademy.com/capturing-true-essence-the-power-of-photography-with-elizabeth-snyder/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
