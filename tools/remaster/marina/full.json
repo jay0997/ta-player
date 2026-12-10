@@ -1,0 +1,63 @@
+{
+ "kit": {
+  "queue": 26,
+  "episode": "EP076",
+  "archiveId": "771a2760-3e34-4dd3-91b0-0c8cbeb25675",
+  "oldPage": "https://www.thetragedyacademy.com/marina-hernandez-chicana-pride/",
+  "gary": true,
+  "room": false,
+  "notes": "Gary co-hosts: show notes say 'Marina joins Jay and Gary' in the episode text, and Gary is named in the words (e.g. 'I tell Gary this all the time'). Archive speaker turns are coarse and hand-marked (Jay + Gary as J, Marina as G, banter often lands on G), so every lesson quote was checked in context to be Marina's. Kept two-speaker mode like the archive pass; room mode could be reconsidered at release. Only contact in the notes is the handle @memori.es702 on Instagram and TikTok, with no URL, so links stay empty. Left out the depression/suicide passage and crude banter.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 76,
+ "title": "Chicana Pride",
+ "subtitle": "Marina Hernandez on Photography, Family & Community",
+ "guest": "Marina Hernandez",
+ "guestShort": "Marina",
+ "speakers": [
+  "Jay",
+  "Marina Hernandez"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Marina Hernandez started with pop-up tents at a swap meet and built a studio with her dad. Jay and Gary talk old-school photos, being told she was too Chicana, and staying to make the neighborhood better.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Photographer · East Las Vegas",
+  "bio": "Marina Hernandez is a Chicana photographer and business owner in East Las Vegas. Her photography draws on the visual style, memories, and community she grew up around.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "PHOTOGRAPHY",
+   "title": "Capturing True Essence: The Power of Photography with Elizabeth Snyder",
+   "url": "https://www.thetragedyacademy.com/capturing-true-essence-the-power-of-photography-with-elizabeth-snyder/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "ARTISTS",
+   "title": "Jodie Shihadeh: Empowering Artists and Advocating Change",
+   "url": "https://www.thetragedyacademy.com/jodie-shihadeh-empowering-artists-and-advocating-change/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "IDENTITY",
+   "title": "Navigating the Immigrant Experience: A Conversation with Krishnni Khanna",
+   "url": "https://www.thetragedyacademy.com/navigating-the-immigrant-experience-a-conversation-with-krishnni-khanna/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
