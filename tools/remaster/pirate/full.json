@@ -1,0 +1,30 @@
+{
+ "kit": {
+  "queue": 17, "episode": "EP102", "archiveId": "c45ab69b-e50b-4aba-a694-2bc3884b3d60",
+  "oldPage": "https://www.thetragedyacademy.com/pirate-broadcast-tragedy-academy-hijacks-florida-men-on-florida-man/",
+  "gary": true, "room": true,
+  "notes": "Jay and Gary in Josh and Wayne's studio. Gary decided from the episode-specific show notes ('Jay and Gary visit', 'Gary's elevator ordeal') and the words ('Gary flew in for this'); gets the in-memoriam card. One mixed track, so words run in 'the room' mode and lessons are room voices. Show notes give first names only (Josh and Wayne) and carry an explicit-language note. No guest links in the show notes, so guest card and resources have none. Left out the suicide story and the Robin Williams segment.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 102,
+ "title": "Pirate Broadcast",
+ "subtitle": "Tragedy Academy Hijacks Florida Men on Florida Man",
+ "guest": "Josh & Wayne",
+ "guestShort": "FMOFM",
+ "speakers": ["The room", "The room"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Jay and Gary take over the Florida Men on Florida Man studio. Gary's elevator ordeal, a high school fight club, a Jesus peeking around the door frame, Florida's frontier legends, and why making stuff with your best friend beats any competition.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Hosts · Florida Men on Florida Man",
+  "bio": "Josh and Wayne host Florida Men on Florida Man, a podcast exploring Florida's unusual stories and history. This episode was recorded with them in their studio.",
+  "links": []
+ },
+ "resources": {"links": []},
+ "more": [
+  {"tag": "FMOFM", "title": "Tickle Me Florida: Unearthing the Hilarity of Human Nature with FMOFM", "url": "https://www.thetragedyacademy.com/tickle-me-florida-unearthing-the-hilarity-of-human-nature-with-fmofm/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "FLORIDA", "title": "The Florida Bushman's Journey: Finding Joy in Every Scare", "url": "https://www.thetragedyacademy.com/the-florida-bushmans-journey-finding-joy-in-every-scare/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "DETENTION", "title": "Would You Smoke Willie Nelson's Braid?", "url": "https://www.thetragedyacademy.com/detention-episode-would-you-smoke-willie-nelsons-braid/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
