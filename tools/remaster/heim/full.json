@@ -1,0 +1,69 @@
+{
+ "kit": {
+  "queue": 118,
+  "episode": "EP107",
+  "archiveId": "18991cc7-d5a8-4b02-9a4a-5b799f21898a",
+  "oldPage": "https://www.thetragedyacademy.com/help-ancient-sharks-save-living-sharks-with-jeffrey-heim-of-shrkco/",
+  "gary": false,
+  "room": false,
+  "notes": "Solo Jay with Jeff (show notes say Jeff joins Jay; Gary is only mentioned in passing, never heard). The old show notes have no guest links, so the guest card and resources are empty; Jeff spells out his site on air but it isn't in the notes, so it stays out until verified.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 107,
+ "title": "Help Ancient Sharks Save Living Sharks",
+ "subtitle": "Fossil Hunting, a Gator Bite & Getting Back In",
+ "guest": "Jeffrey Heim",
+ "guestShort": "Jeff",
+ "speakers": [
+  "Jay",
+  "Jeffrey Heim"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Jeffrey Heim dove a Florida river for megalodon teeth and came up with an alligator on his head. Passion that outlasts the paycheck, getting judged before the video surfaced, and going back in the water anyway.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Founder, SHRKco · Fossil shark tooth hunter",
+  "bio": "Jeffrey Heim is a fossil shark tooth hunter and founder of SHRKco. His work connects the discovery and sale of fossilized shark teeth with support for marine conservation.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "FLORIDA",
+   "title": "The Florida Bushman's Journey: Finding Joy in Every Scare",
+   "url": "https://www.thetragedyacademy.com/the-florida-bushmans-journey-finding-joy-in-every-scare/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "FEAR",
+   "title": "Mike Talerico - Skydiving",
+   "url": "https://www.thetragedyacademy.com/mike-talerico-skydiving/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "PASSION",
+   "title": "Matt Dawson on Authenticity, Fear, and Life Beyond World Records",
+   "url": "https://www.thetragedyacademy.com/matt-dawson-on-authenticity-fear-and-life-beyond-world-records/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "EXPLORATION",
+   "title": "Exploring the Unknown: A Conversation on Astrophotography and Deep Space with Damien Boath",
+   "url": "https://www.thetragedyacademy.com/exploring-the-unknown-a-conversation-on-astrophotography-and-deep-space-with-damien-boath/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
