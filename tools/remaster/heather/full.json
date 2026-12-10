@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 71, "episode": "EP131", "archiveId": "0c47eaa2-bc23-41c4-a31e-5d6ba8080d16",
+  "oldPage": "https://www.thetragedyacademy.com/unveiling-synesthesia-heather-ecks-artistic-journey/",
+  "gary": false, "room": false,
+  "notes": "Jay and Heather only: show notes say Heather 'joins Jay' and Gary is never heard or introduced in the words. No guest links in the show notes (Heather reads out her site at the end, but it isn't in the notes, so it's left off).",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 131,
+ "title": "Unveiling Synesthesia",
+ "subtitle": "Heather Eck's Artistic Journey",
+ "guest": "Heather Eck",
+ "guestShort": "Heather",
+ "speakers": ["Jay", "Heather Eck"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Heather Eck had a good job and a spirit that was worn out, so she went back to the art she loved as a kid. Synesthesia, color that helps people heal, a rescued beaver building a dam out of a Christmas tree, and why the star never looks over their shoulder.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Multimedia abstract artist",
+  "bio": "Heather Eck is a multimedia abstract artist based in Raleigh, North Carolina. Her paintings draw on color, her experience of synesthesia, and her personal spiritual perspective.",
+  "links": []
+ },
+ "resources": {"links": []},
+ "more": [
+  {"tag": "ART", "title": "Cultivating Creativity & Compassion: Niloo's Artistic Journey", "url": "https://www.thetragedyacademy.com/cultivating-creativity-compassion-niloos-artistic-journey/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "CREATIVITY", "title": "Finding Self-Discovery Through Art and Superheroes with Christian Valera", "url": "https://www.thetragedyacademy.com/finding-self-discovery-through-art-and-superheroes-with-christian-valera/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "MASKS", "title": "Unveiling the Masks: An Exploration of Personal Authenticity with Jisun Sunny Fisher, Ph.D.", "url": "https://www.thetragedyacademy.com/unveiling-the-masks-an-exploration-of-personal-authenticity-with-jisun-sunny-fisher-phd/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "AUTHENTICITY", "title": "Authenticity in Action: Zelda Khan Black on Overcoming Challenges in Voice Acting", "url": "https://www.thetragedyacademy.com/authenticity-in-action-zelda-khan-black-on-overcoming-challenges-in-voice-acting/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
