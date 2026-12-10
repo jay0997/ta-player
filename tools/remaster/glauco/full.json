@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 88, "episode": "EP009", "archiveId": "882e0588-9273-4300-b277-8a5b356113c1",
+  "oldPage": "https://www.thetragedyacademy.com/special-guest-glauco-araujo-nurture-your-love/",
+  "gary": false, "room": false,
+  "notes": "Jay and Glauco only. Gary: show notes say Glauco 'joins Jay', and no Gary in the words (archive meta hostLabels lists Gary, but that is the default). Speaker turns in the archive are rough (some Jay lines sit on the guest track), so lesson quotes were checked by meaning, not by track. Links are the two from the current show notes; the Episcopal Actors' Guild charity is mentioned but has no link in the notes, so it is left out.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 9,
+ "title": "Nurture Your Love",
+ "subtitle": "From a Farm Outside Rio to the Ballet Stage",
+ "guest": "Glauco Araujo",
+ "guestShort": "Glauco",
+ "speakers": ["Jay", "Glauco Araujo"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Glauco Araujo hated ballet at first. Then it carried him from a farm outside Rio to stages in Chicago and New York. Nureyev, growing up gay in a macho world, therapy, and the freedom of finally being yourself.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Actor & dancer",
+  "bio": "Glauco Araujo is a Brazilian actor and dancer whose career has taken him from Brazil to dance companies in Chicago and New York, and on to acting in independent films.",
+  "links": [["Website", "https://www.glaucoaraujo.com/"], ["Instagram", "https://www.instagram.com/glaucoaraujonyc/"]]
+ },
+ "resources": {"links": [["Glauco Araujo", "Glauco's official website", "https://www.glaucoaraujo.com/"], ["Glauco on Instagram", "Follow Glauco", "https://www.instagram.com/glaucoaraujonyc/"]]},
+ "more": [
+  {"tag": "DANCE", "title": "Ivan \"Flipz\" Velez: Breaking Beats to Olympic Seats - A Dance Revolution", "url": "https://www.thetragedyacademy.com/ivan-flipz-velez-breaking-beats-to-olympic-seats-a-dance-revolution/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "BEING YOURSELF", "title": "Just Be Kind - Living Unapologetically as a Queer Muslim with Amir Yass", "url": "https://www.thetragedyacademy.com/just-be-kind-living-unapologetically-as-a-queer-muslim-with-amir-yass/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "IDENTITY", "title": "Special Guest: Hernando Del Castillo - I Am Just Gaying", "url": "https://www.thetragedyacademy.com/special-guest-hernando-del-castillo-i-am-just-gaying/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "NEW COUNTRY", "title": "Navigating the Immigrant Experience: A Conversation with Krishnni Khanna", "url": "https://www.thetragedyacademy.com/navigating-the-immigrant-experience-a-conversation-with-krishnni-khanna/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
