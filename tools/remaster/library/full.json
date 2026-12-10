@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 79, "episode": "EP054", "archiveId": "80fb24e4-4787-4832-8cfd-72c33842328b",
+  "oldPage": "https://www.thetragedyacademy.com/the-tragedy-academy-library/",
+  "gary": true, "room": true,
+  "notes": "Gary co-hosts (queue flag GARY; show notes say Jennifer joins 'Jay and Gary' and 'Gary brings the questions'; Jennifer: 'Gary, I am ready to hear about it' 34:41). One mixed track, so words run in 'the room' mode. Guest is Jennifer (first name only in the notes). One guest link (Big Book Energy Instagram) from the show notes; the spoken bookshop.org shop link is not in the notes, so it's left out.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 54,
+ "title": "The Tragedy Academy Library",
+ "subtitle": "Books, Escape & What Libraries Really Do",
+ "guest": "Jennifer",
+ "guestShort": "Jennifer",
+ "speakers": ["The room", "The room"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Jennifer steps out from behind the scenes to open the TA Library with Jay and Gary. Reading as an escape, who decides which stories get published, and why the public library is so much more than a stack of books.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Librarian · Host, Big Book Energy",
+  "bio": "Jennifer is the Academy's librarian, archivist and project manager, with a master's in library and information studies. She hosts the book podcast Big Book Energy.",
+  "links": [["Big Book Energy on Instagram", "https://www.instagram.com/big_book_energy/"]]
+ },
+ "resources": {"links": [["Big Book Energy", "Jennifer's book podcast on Instagram", "https://www.instagram.com/big_book_energy/"]]},
+ "more": [
+  {"tag": "LIBRARIES", "title": "Embracing ADHD: A Journey of Authenticity and Self-Discovery", "url": "https://www.thetragedyacademy.com/embracing-adhd-a-journey-of-authenticity-and-self-discovery/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "WRITING", "title": "Embracing Authenticity in Writing with Meg Calvin", "url": "https://www.thetragedyacademy.com/embracing-authenticity-in-writing-with-meg-calvin/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "THE ACADEMY", "title": "The Tragedy Academy 2.0", "url": "https://www.thetragedyacademy.com/the-tragedy-academy-20/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "BEHIND THE MIC", "title": "Jay - The Origin Story", "url": "https://www.thetragedyacademy.com/jay-the-origin-story/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
