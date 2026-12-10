@@ -1,0 +1,80 @@
+{
+ "kit": {
+  "queue": 53,
+  "episode": "EP164",
+  "archiveId": "5ee9e10a-d2a9-46c9-be8b-27fd5bbf7f40",
+  "oldPage": "https://www.thetragedyacademy.com/jessica-baladad-how-self-advocacy-ai-are-revolutionizing-breast-cancer-awareness/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Jessica. Gary no: show notes say Jessica 'joins Jay' (footer 'Hosted by Jay Hicks.'), and Gary is never named or heard in the words. Two identical audio pages exist (base slug and '-1'); oldPage is the base slug. One link, Feel For Your Life, from the show notes.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 164,
+ "title": "Self-Advocacy & AI",
+ "subtitle": "Revolutionizing Breast Cancer Awareness",
+ "guest": "Jessica Baladad",
+ "guestShort": "Jessica",
+ "speakers": [
+  "Jay",
+  "Jessica Baladad"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Jessica Baladad found a lump at 33, in the best shape of her life, then had to fight just to be taken seriously. Self-exams, an app that turns pathology reports into plain language, and why fear is just a sign you need a plan.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Breast cancer survivor · Creator, Feel For Your Life",
+  "bio": "Jessica Baladad is a breast cancer survivor, patient advocate and creator of Feel For Your Life. Her work focuses on education, self-advocacy and helping people take part in conversations about their health.",
+  "links": [
+   [
+    "Feel For Your Life",
+    "https://feelforyourlife.com"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Feel For Your Life",
+    "Jessica's app and breast health resources",
+    "https://feelforyourlife.com"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "CANCER",
+   "title": "Juni Bucher: Tata Cancer",
+   "url": "https://www.thetragedyacademy.com/juni-bucher-tata-cancer/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "ADVOCACY",
+   "title": "Better Off Bald: Andrea Wilson Woods on Advocacy, Grief & Healing Through Action",
+   "url": "https://www.thetragedyacademy.com/better-off-bald-andrea-wilson-woods-on-advocacy-grief-healing-through-action/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "HEALTH CARE",
+   "title": "Harnessing Intuition in Nursing with Jennifer Johnson",
+   "url": "https://www.thetragedyacademy.com/harnessing-intuition-in-nursing-with-jennifer-johnson/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "SURVIVAL",
+   "title": "From Medical Survival to Unhinged Comedy: The Reawakening of Rachel",
+   "url": "https://www.thetragedyacademy.com/from-medical-survival-to-unhinged-comedy-the-reawakening-of-rachel/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
