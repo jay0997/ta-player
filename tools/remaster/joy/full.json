@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 92, "episode": "EP147", "archiveId": "5a3c378f-51b3-4a22-adef-2fa24b0594ef",
+  "oldPage": "https://www.thetragedyacademy.com/the-healing-arts-joy-giovanni-on-embracing-authenticity/",
+  "gary": true, "room": false,
+  "notes": "Jay, Gary and Joy (Riverside separate tracks; Gary sits on the host side). Gary: show notes say Joy 'joins Jay Hicks and Gary DeFranco' in the episode text, and Gary is heard (Jay: 'Gary, how you doing brother?' 1:13; 'Gary, you want to tell her about my rope analogy?' 62:32; Jay thanks Gary at the close). Link is Joyful Medium from the show notes (also spoken as joyfulmedium.com). Mediumship, aura and energy claims kept out of quotes and copy.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 147,
+ "title": "The Healing Arts",
+ "subtitle": "From the WWE Ring to Life as a Medium",
+ "guest": "Joy Giovanni",
+ "guestShort": "Joy",
+ "speakers": ["Jay", "Joy Giovanni"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Joy Giovanni was in the middle of a main event storyline when one phone call ended her WWE run. What came next: massage, Reiki, life as a psychic medium, and figuring out who you are once the character is gone.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Psychic medium · Former WWE performer",
+  "bio": "Joy Giovanni is a former WWE performer and the founder of Joyful Medium. Her path runs through entertainment, massage and wellness work, and her practice as a psychic medium.",
+  "links": [["Joyful Medium", "https://www.joyfulmedium.com"]]
+ },
+ "resources": {"links": [["Joyful Medium", "Joy's site and her free mini course", "https://www.joyfulmedium.com"]]},
+ "more": [
+  {"tag": "WRESTLING", "title": "The Power of Love and Wrestling: A Conversation with Ellie Neidhart", "url": "https://www.thetragedyacademy.com/the-power-of-love-and-wrestling-a-conversation-with-ellie-neidhart/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "SPIRITUALITY", "title": "Embracing Spirituality: Kimberly Braun's Journey", "url": "https://www.thetragedyacademy.com/embracing-spirituality-kimberly-brauns-journey/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "REIKI & THE STARS", "title": "Special Guest - Sharon Green - Everything is written within our stars", "url": "https://www.thetragedyacademy.com/special-guest-sharon-green-everything-is-written-within-our-stars/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "MASKS", "title": "Unmasking Femininity and Embracing the Present: A Conversation with Leslie Draffin", "url": "https://www.thetragedyacademy.com/unmasking-femininity-and-embracing-the-present-a-conversation-with-leslie-draffin/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
