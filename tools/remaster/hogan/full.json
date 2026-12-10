@@ -1,0 +1,80 @@
+{
+ "kit": {
+  "queue": 121,
+  "episode": "EP093",
+  "archiveId": "57307f5c-fe24-435b-992c-0b75eb59b04a",
+  "oldPage": "https://www.thetragedyacademy.com/unveiling-the-primal-instincts-of-the-human-experience-with-dr-hogan-sherrow/",
+  "gary": true,
+  "room": false,
+  "notes": "Gary co-hosts: the episode text says Hogan joins Jay and Gary, Jay asks 'what'd you have going on, Gary?' at 1:39 and thanks him at 71:11; archive meta lists Jay and Gary as hosts. Separate tracks, so no room mode. One link (You Evolving) from the show notes; Hogan also spells it out on air.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 93,
+ "title": "Unveiling the Primal Instincts",
+ "subtitle": "Chimps, Belonging & the Human Experience",
+ "guest": "Dr. Hogan Sherrow",
+ "guestShort": "Hogan",
+ "speakers": [
+  "Jay",
+  "Dr. Hogan Sherrow"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Dr. Hogan Sherrow has spent his life watching chimpanzees, and he keeps seeing us. Jay and Gary talk play, bullying, belonging, and giving kids room to figure themselves out. Plus the Hogan hug.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Primatologist · Evolutionary anthropologist",
+  "bio": "Dr. Hogan Sherrow is a primatologist and evolutionary anthropologist who has studied primates in the field. Through You Evolving, he applies what he's learned about behavior to coaching, leadership and conflict resolution.",
+  "links": [
+   [
+    "You Evolving",
+    "http://www.you-evolving.com"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "You Evolving",
+    "Hogan's coaching and consulting",
+    "http://www.you-evolving.com"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "INTROSPECTION",
+   "title": "Deeper Connections Through Introspection. Featuring: Dr. David Hawkins",
+   "url": "https://www.thetragedyacademy.com/deeper-connections-through-introspection-featuring-dr-david-hawkins/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "SELF-DEVELOPMENT",
+   "title": "Perception, Action, and Self-Development: Unveiling the Truths with Vin Infante",
+   "url": "https://www.thetragedyacademy.com/perception-action-and-self-development-unveiling-the-truths-with-vin-infante/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "PARENTING",
+   "title": "Enhancing Parental Guidance: Building Strong Identities in Children with M. Aurelias Higgs",
+   "url": "https://www.thetragedyacademy.com/enhancing-parental-guidance-building-strong-identities-in-children-with-m-aurelias-higgs/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MASKS",
+   "title": "Unveiling the Masks: An Exploration of Personal Authenticity with Jisun Sunny Fisher, Ph.D.",
+   "url": "https://www.thetragedyacademy.com/unveiling-the-masks-an-exploration-of-personal-authenticity-with-jisun-sunny-fisher-phd/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
