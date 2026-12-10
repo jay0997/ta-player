@@ -1,0 +1,89 @@
+{
+ "kit": {
+  "queue": 84,
+  "episode": "EP014",
+  "archiveId": "96d794b9-b9a0-4a6d-a122-bc296c1f29c6",
+  "oldPage": "https://www.thetragedyacademy.com/special-guest-theoni-bekiari-i-am-here/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Theoni only. Gary decided no: show notes say Theoni joins Jay, Jay opens 'today I am joined by', catalog marks it no-Gary, and Gary is never named or heard. Archive speaker turns are rough. Links are the two from the show notes (Instagram, Blend It YouTube channel).",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 14,
+ "title": "I Am Here",
+ "subtitle": "Coming Out, Acting & Making Art Through a Pandemic",
+ "guest": "Theoni Bekiari",
+ "guestShort": "Theoni",
+ "speakers": [
+  "Jay",
+  "Theoni Bekiari"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Theoni Bekiari came from Greece to LA for acting school and finished it online in a pandemic. She kept making art anyway. Coming out as pansexual, asking honest questions, and why you play any character from a place of love.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Actor",
+  "bio": "Theoni Bekiari is a Greek actor who moved to Los Angeles to study at the American Academy of Dramatic Arts. Her short film I Am Here came out of the pandemic, and she co-hosts the Blend It channel.",
+  "links": [
+   [
+    "Instagram",
+    "https://www.instagram.com/theoni.bekiari/"
+   ],
+   [
+    "Blend It",
+    "https://www.youtube.com/channel/UCD23I_Bj27bECu_gtb5XrHA"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Theoni Bekiari on Instagram",
+    "Follow Theoni",
+    "https://www.instagram.com/theoni.bekiari/"
+   ],
+   [
+    "Blend It",
+    "Theoni's YouTube channel blending cultures and food",
+    "https://www.youtube.com/channel/UCD23I_Bj27bECu_gtb5XrHA"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "IDENTITY",
+   "title": "Just Be Kind - Living Unapologetically as a Queer Muslim with Amir Yass",
+   "url": "https://www.thetragedyacademy.com/just-be-kind-living-unapologetically-as-a-queer-muslim-with-amir-yass/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "LIVING AUTHENTICALLY",
+   "title": "The Art of Survival: Iden Crockett on PTSD, Trans Rights, and Living Authentically",
+   "url": "https://www.thetragedyacademy.com/the-art-of-survival-iden-crockett-on-ptsd-trans-rights-and-living-authentically/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "STARTING OVER ABROAD",
+   "title": "Navigating the Immigrant Experience: A Conversation with Krishnni Khanna",
+   "url": "https://www.thetragedyacademy.com/navigating-the-immigrant-experience-a-conversation-with-krishnni-khanna/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "ACTING & ART",
+   "title": "Special Guest: Christine Twyman - We're all traumatized children",
+   "url": "https://www.thetragedyacademy.com/special-guest-christine-twyman-were-all-traumatized-children/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
