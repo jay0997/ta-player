@@ -1,0 +1,80 @@
+{
+ "kit": {
+  "queue": 33,
+  "episode": "EP089",
+  "archiveId": "5c773189-4691-401d-9253-fbd7a2e60a75",
+  "oldPage": "https://www.thetragedyacademy.com/recovered-on-purpose-from-addiction-to-a-life-of-purpose-with-adam-gunton/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Adam only (queue said gary?): show notes say Adam 'joins Jay Hicks', and Gary is never named or heard in the words (the only similar name is Jay's late friend Garrett). Separate tracks, not room mode. One link from the show notes (Linktree); Adam also says recoveredonpurpose.org on air, but it isn't in the notes, so left out. Treatment success-rate stats and the suicide story kept out of the copy.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 89,
+ "title": "Recovered On Purpose",
+ "subtitle": "From Addiction to a Life of Purpose",
+ "guest": "Adam Gunton",
+ "guestShort": "Adam",
+ "speakers": [
+  "Jay",
+  "Adam Gunton"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "For nearly a decade Adam Gunton carried a phone call he couldn't talk about, and drugs and alcohol kept it quiet. Homelessness, a moment at an IHOP, the 12 steps, and why your recovery story should sound like you.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Founder, Recovered On Purpose",
+  "bio": "Adam Gunton is the founder of Recovered On Purpose, an author and a speaker. Drawing on his own experience with addiction and recovery, he helps people develop and share their recovery stories.",
+  "links": [
+   [
+    "Recovered On Purpose",
+    "https://linktr.ee/recoveredonpurpose"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Recovered On Purpose",
+    "Adam's links: the show, the book and his recovery story work",
+    "https://linktr.ee/recoveredonpurpose"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "ADDICTION & RECOVERY",
+   "title": "How to Breathe While Suffocating: Addiction, Recovery & Radical Self-Love",
+   "url": "https://www.thetragedyacademy.com/how-to-breathe-while-suffocating-addiction-recovery-radical-self-love-with-bruce-w-brackett/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "ADDICTION",
+   "title": "Breaking the Chains: Addiction, Perspective & The Power of Self-Redefinition",
+   "url": "https://www.thetragedyacademy.com/breaking-the-chains-addiction-perspective-the-power-of-self-redefinition/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "SOBRIETY",
+   "title": "From Wine Culture to Wake-Up Call: Jenn’s Realignment",
+   "url": "https://www.thetragedyacademy.com/from-wine-culture-to-wake-up-call-jenns-realignment/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "HOPE",
+   "title": "Finding Hope in Tragedy with Audrey Hope",
+   "url": "https://www.thetragedyacademy.com/finding-hope-in-tragedy-with-audrey-hope/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
