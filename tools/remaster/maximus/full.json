@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 107, "episode": "EP049", "archiveId": "b90156b6-df1f-40a1-a989-c424d3c63663",
+  "oldPage": "https://www.thetragedyacademy.com/fighters-philosophy-how-bobby-maximus-knocks-out-fear-with-kindness/",
+  "gary": true, "room": false,
+  "notes": "Gary co-hosts: show notes say Bobby 'joins Jay and longtime friend Gary', and Gary introduces Bobby himself (4:23, 'me and Bobby go way back', met on season two of The Ultimate Fighter, Gary is the show's executive producer). Separate Jay/guest tracks, Gary on the host side. Ends with a sponsor read (Into the AM), nothing used from it. One guest link from the show notes (website).",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 49,
+ "title": "Fighter's Philosophy",
+ "subtitle": "Knocking Out Fear with Kindness",
+ "guest": "Bobby Maximus",
+ "guestShort": "Bobby",
+ "speakers": ["Jay", "Bobby Maximus"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Bobby Maximus and Gary go back to season two of The Ultimate Fighter. Losing his dad young, redefining success on his own terms, a small town that looks after its people, and owning your Magic: The Gathering habit without apology.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Fighter · Fitness Coach · The Ultimate Fighter",
+  "bio": "Bobby Maximus is a fighter and fitness coach who competed in the UFC and on The Ultimate Fighter. He grew up in a small community in Northern Ontario.",
+  "links": [["Website", "https://www.bobbymaximus.com/"]]
+ },
+ "resources": {"links": [["Bobby Maximus", "Training, coaching and more from Bobby", "https://www.bobbymaximus.com/"]]},
+ "more": [
+  {"tag": "THE ULTIMATE FIGHTER", "title": "Ultimate Fighter Kelvin Gastelum", "url": "https://www.thetragedyacademy.com/ultimate-fighter-kelvin-gastelum/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "FIGHTERS", "title": "The Transformative Journey of Fighter Jordan Delagrange", "url": "https://www.thetragedyacademy.com/the-transformative-journey-of-fighter-jordan-delagrange/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "KINDNESS", "title": "Just Be Kind - Living Unapologetically as a Queer Muslim with Amir Yass", "url": "https://www.thetragedyacademy.com/just-be-kind-living-unapologetically-as-a-queer-muslim-with-amir-yass/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "FITNESS", "title": "The Ripped Grandpa: Shaun Hadsall on Fitness, Family, and Finding Purpose", "url": "https://www.thetragedyacademy.com/the-ripped-grandpa-shaun-hadsall-on-fitness-family-and-finding-purpose/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
