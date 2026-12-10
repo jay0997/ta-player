@@ -1,0 +1,80 @@
+{
+ "kit": {
+  "queue": 40,
+  "episode": "EP053",
+  "archiveId": "e7567c91-bfff-48c3-a068-f2d12c554173",
+  "oldPage": "https://www.thetragedyacademy.com/artem-lobov-the-russian-hammer/",
+  "gary": true,
+  "room": false,
+  "notes": "Gary co-hosts: episode text says Artem 'joins Jay and Gary'; Jay hands Gary the intro and Gary says he produced The Ultimate Fighter (1:40); archive hostLabels Jay+Gary. Gets the in-memoriam card. Speaker turns were hand-marked, so some of Gary's lines sit on the guest track; every lesson quote was checked as Artem's. One link (Instagram) from the show notes. Episode ends with a sponsor read, not used.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 53,
+ "title": "The Russian Hammer",
+ "subtitle": "Artem Lobov on Fighting, Retirement & What Comes Next",
+ "guest": "Artem Lobov",
+ "guestShort": "Artem",
+ "speakers": [
+  "Jay",
+  "Artem Lobov"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Artem Lobov fought in the UFC and on bare knuckles, then walked away while he still could. He sits down with Jay and Gary to talk retirement, fatherhood, Ireland, a whiskey deal, and burning the ships.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "MMA Fighter & Bare-Knuckle Boxer",
+  "bio": "Artem Lobov, known as The Russian Hammer, is a mixed martial artist and bare-knuckle boxer who competed in the UFC. Born in Russia, he has made his home in Ireland.",
+  "links": [
+   [
+    "Instagram",
+    "https://www.instagram.com/rushammer/"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Artem Lobov on Instagram",
+    "Follow The Russian Hammer",
+    "https://www.instagram.com/rushammer/"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "UFC",
+   "title": "Ultimate Fighter Kelvin Gastelum",
+   "url": "https://www.thetragedyacademy.com/ultimate-fighter-kelvin-gastelum/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MMA",
+   "title": "Dan Lambert - American Top Team & AEW",
+   "url": "https://www.thetragedyacademy.com/dan-lambert-american-top-team-aew/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "FIGHTERS",
+   "title": "Fighter's Philosophy: How Bobby Maximus Knocks Out Fear with Kindness",
+   "url": "https://www.thetragedyacademy.com/fighters-philosophy-how-bobby-maximus-knocks-out-fear-with-kindness/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MARTIAL ARTS",
+   "title": "The Transformative Journey of Fighter Jordan Delagrange",
+   "url": "https://www.thetragedyacademy.com/the-transformative-journey-of-fighter-jordan-delagrange/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
