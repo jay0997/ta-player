@@ -1,0 +1,74 @@
+{
+ "kit": {
+  "queue": 31,
+  "episode": "DET 2025-04-01",
+  "archiveId": "ecc6f61b-b930-44d7-beaf-c1e529524878",
+  "oldPage": "https://www.thetragedyacademy.com/detention-episode-sniffies-stand-up-and-self-love/",
+  "gary": false,
+  "room": false,
+  "notes": "Detention, Jay and Hernando only (2025; Gary not in the words or the episode text). Speakers from the Riverside separate tracks. Comedy first; lessons kept light and away from the slur and trans-passing stretches. One link, I Am Just Gaying on Instagram, from the show notes. No episode number.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": null,
+ "title": "Sniffies, Stand-Up & Self-Love",
+ "subtitle": "A Detention Episode",
+ "guest": "Hernando Del Castillo",
+ "guestShort": "Hernando",
+ "speakers": [
+  "Jay",
+  "Hernando Del Castillo"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Hernando Del Castillo is back, and the polite warm-up never shows. Coming out as a comedian to a Colombian mom, sad beards, giving people grace, and the freedom of finally dropping the act.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Comedian · Host, I Am Just Gaying",
+  "bio": "Hernando Del Castillo is a Miami-based stand-up comedian and host of I Am Just Gaying. He brings his experience as a gay Colombian man to conversations about identity, family, and everyday life.",
+  "links": [
+   [
+    "Instagram",
+    "https://www.instagram.com/iamjustgaying/"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "I Am Just Gaying on Instagram",
+    "Hernando's show",
+    "https://www.instagram.com/iamjustgaying/"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "HERNANDO",
+   "title": "Special Guest: Hernando Del Castillo - I Am Just Gaying",
+   "url": "https://www.thetragedyacademy.com/special-guest-hernando-del-castillo-i-am-just-gaying/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "QUEER VOICES",
+   "title": "Just Be Kind - Living Unapologetically as a Queer Muslim with Amir Yass",
+   "url": "https://www.thetragedyacademy.com/just-be-kind-living-unapologetically-as-a-queer-muslim-with-amir-yass/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "DETENTION",
+   "title": "Would You Smoke Willie Nelson's Braid?",
+   "url": "https://www.thetragedyacademy.com/detention-episode-would-you-smoke-willie-nelsons-braid/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
