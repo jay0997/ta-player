@@ -1,0 +1,74 @@
+{
+ "kit": {
+  "queue": 30,
+  "episode": "EP175",
+  "archiveId": "f88d2c2b-6119-47a9-b61f-c0678c824e0c",
+  "oldPage": "https://www.thetragedyacademy.com/better-off-bald-andrea-wilson-woods-on-advocacy-grief-healing-through-action/",
+  "gary": false,
+  "room": false,
+  "notes": "Solo Jay (2025 episode, Jay hosts alone; Gary not in the words or the episode text). Speakers from the Riverside separate tracks. One link, Blue Faery, from the show notes. Old page has no episode number; 175 is from the queue.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 175,
+ "title": "Better Off Bald",
+ "subtitle": "Advocacy, Grief & Healing Through Action",
+ "guest": "Andrea Wilson Woods",
+ "guestShort": "Andrea",
+ "speakers": [
+  "Jay",
+  "Andrea Wilson Woods"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "At 22, Andrea Wilson Woods became a parent to her eight-year-old sister. Seven years later she lost Adrienne to liver cancer, and she built Blue Faery so the next family wouldn't walk in blind. Grief, advocacy, and a sister who set the example.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Author · Patient advocate · Founder, Blue Faery",
+  "bio": "Andrea Wilson Woods is an author, speaker, patient advocate, and founder of Blue Faery: The Adrienne Wilson Liver Cancer Association. Her memoir is Better Off Bald: A Life in 147 Days.",
+  "links": [
+   [
+    "Blue Faery",
+    "https://www.bluefaery.org/"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Blue Faery",
+    "The Adrienne Wilson Liver Cancer Association",
+    "https://www.bluefaery.org/"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "GRIEF",
+   "title": "Navigating the Grief of Losing Both Parents with Aliza Sherman",
+   "url": "https://www.thetragedyacademy.com/navigating-the-grief-of-losing-both-parents-with-aliza-sherman/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "SELF-ADVOCACY",
+   "title": "Jessica Baladad: How Self-Advocacy & AI are Revolutionizing Breast Cancer Awareness",
+   "url": "https://www.thetragedyacademy.com/jessica-baladad-how-self-advocacy-ai-are-revolutionizing-breast-cancer-awareness/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "CANCER",
+   "title": "Juni Bucher: Tata Cancer",
+   "url": "https://www.thetragedyacademy.com/juni-bucher-tata-cancer/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
