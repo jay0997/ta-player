@@ -1,0 +1,74 @@
+{
+ "kit": {
+  "queue": 38,
+  "episode": "EP140",
+  "archiveId": "2702949b-b30d-4e95-a24f-efe4165b9e17",
+  "oldPage": "https://www.thetragedyacademy.com/capturing-true-essence-the-power-of-photography-with-elizabeth-snyder/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Elizabeth only (show notes say she joins Jay; no Gary in the words). One link, her website, from the show notes; she also says it on air. Left out her toxins and illness-cause claims.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 140,
+ "title": "Capturing True Essence",
+ "subtitle": "The Power of Photography",
+ "guest": "Elizabeth Snyder",
+ "guestShort": "Elizabeth",
+ "speakers": [
+  "Jay",
+  "Elizabeth Snyder"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Elizabeth Snyder fell for photography in her aunt's attic darkroom at eight, then found her way back to it after years of soul-sucking bank work. Body image, cancer and surgery, and why you need to get in the family photo.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Portrait Photographer · Buffalo, NY",
+  "bio": "Elizabeth Snyder is a portrait photographer based in Buffalo, New York. Her work focuses on helping women feel seen and comfortable in front of the camera.",
+  "links": [
+   [
+    "Website",
+    "http://elizabethsnyderphotography.com"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Elizabeth Snyder Photography",
+    "Portraits that help women feel seen",
+    "http://elizabethsnyderphotography.com"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "BODY IMAGE",
+   "title": "Olivia Blair - Body Dysmorphia",
+   "url": "https://www.thetragedyacademy.com/olivia-blair-body-dysmorphia/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "CANCER",
+   "title": "Jessica Baladad: How Self-Advocacy & AI are Revolutionizing Breast Cancer Awareness",
+   "url": "https://www.thetragedyacademy.com/jessica-baladad-how-self-advocacy-ai-are-revolutionizing-breast-cancer-awareness/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "PHOTOGRAPHY",
+   "title": "Exploring the Unknown: A Conversation on Astrophotography and Deep Space with Damien Boath",
+   "url": "https://www.thetragedyacademy.com/exploring-the-unknown-a-conversation-on-astrophotography-and-deep-space-with-damien-boath/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
