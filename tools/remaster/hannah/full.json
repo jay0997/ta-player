@@ -1,0 +1,69 @@
+{
+ "kit": {
+  "queue": 9,
+  "episode": "EP153",
+  "archiveId": "f1e5361b-b4bd-4780-83e0-9e5508b432ca",
+  "oldPage": "https://www.thetragedyacademy.com/roots-of-healing-breaking-free-from-trauma-with-hannah-spanke/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Hannah only: show notes say 'Hannah joins Jay', separate-track Riverside transcript has two speakers, no Gary heard. No guest links in the old show notes, so the guest card and resources are empty until verified ones are added. Content note in show notes covers childhood abuse, family addiction and the sex industry.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 153,
+ "title": "Roots of Healing",
+ "subtitle": "Breaking Free from Trauma",
+ "guest": "Hannah Spanke",
+ "guestShort": "Hannah",
+ "speakers": [
+  "Jay",
+  "Hannah Spanke"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Hannah Spanke stopped trimming the weeds and went after the roots. A broken childhood, years in the sex industry, shame as a Ziploc bag around a flower, and why forgiveness is something you can only seek for yourself.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Somatic healer · Relationships & Tantra",
+  "bio": "Hannah Spanke works in somatic healing, relationships, and Tantra. Her work centers on getting to the roots of recurring patterns instead of trimming the weeds.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "FORGIVENESS",
+   "title": "The Art of Forgiveness with Dara McKinley",
+   "url": "https://www.thetragedyacademy.com/the-art-of-forgiveness-with-dara-mckinley/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "HEALING",
+   "title": "Breaking the Cycle: Cindy Benezra's Journey of Healing and Empowerment",
+   "url": "https://www.thetragedyacademy.com/breaking-the-cycle-cindy-benezras-journey-of-healing-and-empowerment-1/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "TRAUMA",
+   "title": "Special Rerelease: Susan Gold – Breaking Cycles, Finding Freedom, and Transforming Trauma",
+   "url": "https://www.thetragedyacademy.com/special-rerelease-susan-gold-breaking-cycles-finding-freedom-and-transforming-trauma/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "SPIRITUALITY",
+   "title": "Embracing Spirituality: Kimberly Braun's Journey",
+   "url": "https://www.thetragedyacademy.com/embracing-spirituality-kimberly-brauns-journey/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
