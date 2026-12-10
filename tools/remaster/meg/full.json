@@ -1,0 +1,74 @@
+{
+ "kit": {
+  "queue": 6,
+  "episode": "EP141",
+  "archiveId": "c181e3de-dc84-4348-a231-9a1b6699747e",
+  "oldPage": "https://www.thetragedyacademy.com/embracing-authenticity-in-writing-with-meg-calvin/",
+  "gary": false,
+  "room": false,
+  "notes": "Solo Jay with Meg (Riverside separate tracks). Gary decided no: show notes say Meg 'joins Jay Hicks' and Gary is never mentioned or heard. Guest link is the website from the show notes; Instagram appears only as a handle (@HeyMegCalvin) with no URL, so it's left out. Jay opens by calling her 'Meg Thompson' (her future pen name), corrected on air.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 141,
+ "title": "Embracing Authenticity in Writing",
+ "subtitle": "Fear, Voice & the Story You're Afraid to Tell",
+ "guest": "Meg Calvin",
+ "guestShort": "Meg",
+ "speakers": [
+  "Jay",
+  "Meg Calvin"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Meg Calvin helps authors find the story they're afraid to put on the page. Fear of judgment, people pleasing, writing two versions of the chapter, and why marketing a book that helps people is just throwing the life preserver.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Author · Writing & marketing coach",
+  "bio": "Meg Calvin is an author and writing and marketing coach. She works with authors on developing their books, finding their voice and connecting their work with readers.",
+  "links": [
+   [
+    "Website",
+    "https://www.megcalvin.com"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Meg Calvin",
+    "Writing and marketing coaching for authors",
+    "https://www.megcalvin.com"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "CREATIVITY",
+   "title": "Navigating Creativity and Adversity with Stephen V. Stone",
+   "url": "https://www.thetragedyacademy.com/navigating-creativity-and-adversity-with-stephen-v-stone/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MASKS",
+   "title": "Unveiling the Masks: An Exploration of Personal Authenticity with Jisun Sunny Fisher, Ph.D.",
+   "url": "https://www.thetragedyacademy.com/unveiling-the-masks-an-exploration-of-personal-authenticity-with-jisun-sunny-fisher-phd/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "ART",
+   "title": "Capturing True Essence: The Power of Photography with Elizabeth Snyder",
+   "url": "https://www.thetragedyacademy.com/capturing-true-essence-the-power-of-photography-with-elizabeth-snyder/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
