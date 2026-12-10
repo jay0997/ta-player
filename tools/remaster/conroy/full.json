@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 82, "episode": "EP027", "archiveId": "83134f5a-c0e7-49b0-b7ca-95d5bbe302df",
+  "oldPage": "https://www.thetragedyacademy.com/janet-conroy-quirk-national-plus-guide/",
+  "gary": false, "room": false,
+  "notes": "Solo Jay: show notes say Janet 'joins Jay', this page's footer reads 'Hosted by Jay Hicks.' and Gary is never named in the words. Jay / guest tracks, hand-marked (host lines often land on the guest track). No URLs in the show notes (nationalplusguide.com is said out loud at 1:42 but isn't on the page), so guest links and resources are empty. Notes carry a content note on harassment and assault; those stories and the health/statistics claims are kept out of lessons and copy.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 27,
+ "title": "National Plus Guide",
+ "subtitle": "Janet Conroy-Quirk on Size Bias, Shame & Finding the Places You Fit",
+ "guest": "Janet Conroy-Quirk",
+ "guestShort": "Janet",
+ "speakers": ["Jay", "Janet Conroy-Quirk"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Janet Conroy-Quirk has been just about every size there is, and the world treated her differently at each one. She and Jay get into typecasting, diet talk, trolls, and the directory she co-founded to point people to the places that get it right.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Writer, actor & speaker · Co-founder, National Plus Guide",
+  "bio": "Janet Conroy-Quirk is a writer, actor, speaker and advocate for size inclusion. She co-founded National Plus Guide, a directory connecting people with businesses that accommodate plus-sized customers.",
+  "links": []
+ },
+ "resources": {"links": []},
+ "more": [
+  {"tag": "BODY IMAGE", "title": "Olivia Blair - Body Dysmorphia", "url": "https://www.thetragedyacademy.com/olivia-blair-body-dysmorphia/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "SELF-WORTH", "title": "Kerri McKinney - Perfectly Imperfect", "url": "https://www.thetragedyacademy.com/kerri-mckinney-perfectly-imperfect/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "ACTING", "title": "Authenticity in Action: Zelda Khan Black on Overcoming Challenges in Voice Acting", "url": "https://www.thetragedyacademy.com/authenticity-in-action-zelda-khan-black-on-overcoming-challenges-in-voice-acting/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "ADVOCACY", "title": "Better Off Bald: Andrea Wilson Woods on Advocacy, Grief & Healing Through Action", "url": "https://www.thetragedyacademy.com/better-off-bald-andrea-wilson-woods-on-advocacy-grief-healing-through-action/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
