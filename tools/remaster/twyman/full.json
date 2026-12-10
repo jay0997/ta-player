@@ -1,0 +1,69 @@
+{
+ "kit": {
+  "queue": 86,
+  "episode": "EP012",
+  "archiveId": "85250b5d-bff5-4f20-bed4-505c5c53a23a",
+  "oldPage": "https://www.thetragedyacademy.com/special-guest-christine-twyman-were-all-traumatized-children/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Christine only. Gary decided no: show notes say Christine joins Jay, catalog marks it no-Gary, and Gary is never named or heard. Archive speaker turns are rough (many of Jay's lines sit on the guest track). No guest links in the show notes, so none.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 12,
+ "title": "We're All Traumatized Children",
+ "subtitle": "Art, Empathy & the Patterns We Inherit",
+ "guest": "Christine Twyman",
+ "guestShort": "Christine",
+ "speakers": [
+  "Jay",
+  "Christine Twyman"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Christine Twyman makes art to find words for things people carry without a name. Writing, acting, the gender roles nobody chose, and the emotional harm that gets handed down long before anyone calls it harm.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Actor & Director",
+  "bio": "Christine Twyman, also known as Chrissy, is an actor and director. Originally from Philadelphia, she works in Los Angeles.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "MASCULINITY",
+   "title": "Justin Long on Overcoming Trauma, Toxic Masculinity, and Finding Self-Worth",
+   "url": "https://www.thetragedyacademy.com/justin-long-on-overcoming-trauma-toxic-masculinity-and-finding-self-worth/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "FEMININITY",
+   "title": "Unmasking Femininity and Embracing the Present: A Conversation with Leslie Draffin",
+   "url": "https://www.thetragedyacademy.com/unmasking-femininity-and-embracing-the-present-a-conversation-with-leslie-draffin/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "INHERITED TRAUMA",
+   "title": "Roots of Healing: Breaking Free from Trauma with Hannah Spanke",
+   "url": "https://www.thetragedyacademy.com/roots-of-healing-breaking-free-from-trauma-with-hannah-spanke/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "ACTING",
+   "title": "Special Guest: Theoni Bekiari - I am here.",
+   "url": "https://www.thetragedyacademy.com/special-guest-theoni-bekiari-i-am-here/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
