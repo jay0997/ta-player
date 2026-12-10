@@ -1,0 +1,69 @@
+{
+ "kit": {
+  "queue": 83,
+  "episode": "EP022",
+  "archiveId": "1be1c2a3-b051-415f-8eb7-107260128f8f",
+  "oldPage": "https://www.thetragedyacademy.com/special-guest-hernando-del-castillo-i-am-just-gaying/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Hernando only. Gary decided no: show notes say Hernando joins Jay Hicks, catalog marks it no-Gary, and Gary is never named or heard. Archive speaker turns are rough (some of Jay's lines sit on the guest track). No guest links in the show notes, so none. Separate from the 2025 Detention kit 'hernando'.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 22,
+ "title": "I Am Just Gaying",
+ "subtitle": "Comedy, Coming Out Twice & Living Your Truth",
+ "guest": "Hernando Del Castillo",
+ "guestShort": "Hernando",
+ "speakers": [
+  "Jay",
+  "Hernando Del Castillo"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Hernando Del Castillo had the title, the theater room and the business card, and he still wasn't happy. A Hialeah kid on coming out twice to his mom, once as gay and once as a comedian, and why the masks get heavy.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Comedian · Host, I Am Just Gaying",
+  "bio": "Hernando Del Castillo is a comedian and the host of I Am Just Gaying. He spent years building a career in hospitality before turning to stand-up.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "COMEDY & SELF-LOVE",
+   "title": "Detention Episode: Sniffies, Stand-Up, and Self-Love",
+   "url": "https://www.thetragedyacademy.com/detention-episode-sniffies-stand-up-and-self-love/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "IDENTITY",
+   "title": "Just Be Kind - Living Unapologetically as a Queer Muslim with Amir Yass",
+   "url": "https://www.thetragedyacademy.com/just-be-kind-living-unapologetically-as-a-queer-muslim-with-amir-yass/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "COMEDY & MASKS",
+   "title": "Behind the Mask: Aaron Gold's Journey of Comedy and Candidness",
+   "url": "https://www.thetragedyacademy.com/behind-the-mask-aaron-golds-journey-of-comedy-and-candidness/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "COMING OUT",
+   "title": "From Sheltered Child to Queer Host: The Inspiring Story of Jaymes The Face Anthony",
+   "url": "https://www.thetragedyacademy.com/from-sheltered-child-to-queer-host-the-inspiring-story-of-jaymes-the-face-anthony/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
