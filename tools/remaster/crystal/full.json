@@ -1,0 +1,80 @@
+{
+ "kit": {
+  "queue": 37,
+  "episode": "EP160",
+  "archiveId": "1f0b96dd-a328-4e94-b3ab-88f97696ae46",
+  "oldPage": "https://www.thetragedyacademy.com/bridging-spirituality-and-science-with-crystal-cassidy/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Crystal only: show notes say Crystal 'joins Jay'; Jay mentions Gary once (about 29:40) as 'my co-host that comes on periodically', but Gary isn't on this one. Speakers from the Riverside separate-track transcript, not room mode. One link (SoulPod) from the show notes. Quantum-brain and biotech claims kept out of the copy.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 160,
+ "title": "Bridging Spirituality and Science",
+ "subtitle": "Curiosity, Meditation & Building SoulPod",
+ "guest": "Crystal Cassidy",
+ "guestShort": "Crystal",
+ "speakers": [
+  "Jay",
+  "Crystal Cassidy"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Crystal Cassidy has one foot in biochemistry and the other in a meditation practice that started on a martial arts mat at 12. Spiritual scientists, faith in the next breath, following your curiosity, and why she built SoulPod so nobody walks the weird parts alone.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Founder & CEO, SoulPod",
+  "bio": "Crystal Cassidy is the founder of SoulPod. Her background includes biochemistry, biotechnology, martial arts and meditation, and she brings those interests into her work on spiritual wellness and community.",
+  "links": [
+   [
+    "SoulPod",
+    "https://soulpodapp.com"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "SoulPod",
+    "An app for spiritual practice and connection with others",
+    "https://soulpodapp.com"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "MEDITATION",
+   "title": "Finding Calm Amidst Chaos with Ann Swanson",
+   "url": "https://www.thetragedyacademy.com/finding-calm-amidst-chaos-with-ann-swanson/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "SPIRITUALITY",
+   "title": "Embracing Spirituality: Kimberly Braun’s Journey",
+   "url": "https://www.thetragedyacademy.com/embracing-spirituality-kimberly-brauns-journey/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MINDFULNESS",
+   "title": "The Power of Self-Awareness: Being Present and Non-Judgmental with AmiLynne Carroll",
+   "url": "https://www.thetragedyacademy.com/the-power-of-self-awareness-being-present-and-non-judgmental-with-amilynne-carroll/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "CONSCIOUSNESS",
+   "title": "Creativity, Consciousness & the Breath Between: A Conversation with Leo Marrs",
+   "url": "https://www.thetragedyacademy.com/creativity-consciousness-the-breath-between-a-conversation-with-leo-marrs/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
