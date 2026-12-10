@@ -1,0 +1,74 @@
+{
+ "kit": {
+  "queue": 77,
+  "episode": "EP087",
+  "archiveId": "37ad7206-5708-4c64-acbc-768b0dbe1904",
+  "oldPage": "https://www.thetragedyacademy.com/cam-f-awesome-embracing-adversity-with-humor/",
+  "gary": true,
+  "room": false,
+  "notes": "Gary co-hosts: queue flag GARY, show notes say Cam 'joins Jay Hicks and Gary DeFranco', Jay hands it to him on air ('gary, you got anything you want to wrap up with?' 62:08), and archive host labels are Jay and Gary. Two tracks, not room mode; Gary's own stories (around 29:50-32:40 and his MMA/boxing work near the end) sit on the second track, so lesson quotes are Cam's clear lines or Jay's. Guest link is the website from the show notes. Left out the bathroom/naked/crude bits and the 'f in my name' explanation.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 87,
+ "title": "Embracing Adversity with Humor",
+ "subtitle": "Boxing, Comedy & Life After the Ring",
+ "guest": "Cam F. Awesome",
+ "guestShort": "Cam",
+ "speakers": [
+  "Jay",
+  "Cam F. Awesome"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Cam F. Awesome went from bullied kid to captain of the USA national boxing team, then built a runway into stand-up and speaking. Capes in the ring, a last name that filters out the haters, and life after the thing you're known for.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Comedian & speaker · Former USA national boxing team captain",
+  "bio": "Cam F. Awesome is a former USA national boxing team captain, stand-up comedian, and speaker. He draws on his experiences in sport, travel, and comedy to discuss resilience, gratitude, and cultural understanding.",
+  "links": [
+   [
+    "Website",
+    "https://www.camfawesome.com"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Cam F. Awesome",
+    "Cam's website: speaking, comedy and more",
+    "https://www.camfawesome.com"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "FIGHTERS",
+   "title": "Ultimate Fighter Kelvin Gastelum",
+   "url": "https://www.thetragedyacademy.com/ultimate-fighter-kelvin-gastelum/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "CHAMPION TO COACH",
+   "title": "Belts, Bali, & Business: Nico Verresen's Path from Champion to Coach",
+   "url": "https://www.thetragedyacademy.com/belts-bali-business-nico-verresens-path-from-champion-to-coach/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "COMEDY",
+   "title": "Behind the Mask: Aaron Gold's Journey of Comedy and Candidness",
+   "url": "https://www.thetragedyacademy.com/behind-the-mask-aaron-golds-journey-of-comedy-and-candidness/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
