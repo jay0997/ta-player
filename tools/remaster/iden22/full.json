@@ -1,0 +1,93 @@
+{
+ "kit": {
+  "queue": 4,
+  "episode": "EP058",
+  "archiveId": "411c9d65-5e91-40d3-aa4e-eca3812e38cd",
+  "oldPage": "https://www.thetragedyacademy.com/the-art-of-survival-iden-crockett-on-ptsd-trans-rights-and-living-authentically/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Iden. Gary decided no: show notes say Iden 'joins Jay Hicks' (footer 'Hosted by Jay Hicks.'), and in the words Jay only mentions Gary once in the intro ('gary and i love music'); Gary is never addressed or heard. Archive speaker turns were hand-marked and several of Jay's own lines (his MP and army stories) sit on the guest track, so lessons use lines that are clearly Iden's. Links are the four from the show notes. Iden's return visit is EP129 (kit 'iden').",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 58,
+ "title": "The Art of Survival",
+ "subtitle": "PTSD, Trans Rights & Living Authentically",
+ "guest": "Iden Crockett",
+ "guestShort": "Iden",
+ "speakers": [
+  "Jay",
+  "Iden Crockett"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Iden Crockett spent years as a paramedic and firefighter wearing the mask everyone expected. PTSD, coming out as a trans woman, being pushed out of her department, and the art and poetry she made when hiding got harder than being seen.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Artist, writer & poet · Former paramedic and firefighter",
+  "bio": "Iden Crockett is an artist, writer, poet, photographer and musician with a background in firefighting and paramedicine. Her work explores identity, mental health and lived experience.",
+  "links": [
+   [
+    "Website",
+    "http://www.mynameisiden.com"
+   ],
+   [
+    "Instagram",
+    "https://www.instagram.com/my_name_is_iden/"
+   ],
+   [
+    "Facebook",
+    "https://www.facebook.com/mynameisiden/"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "My Name Is Iden",
+    "Iden's art, writing and photography",
+    "http://www.mynameisiden.com"
+   ],
+   [
+    "Black, White, and Red All Over",
+    "Iden's poetry collection",
+    "https://www.amazon.com/Black-White-Red-All-Over-ebook/dp/B09R7P5YFQ"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "ART & IDENTITY",
+   "title": "The Power of Art and Personal Identity: A Conversation with Iden",
+   "url": "https://www.thetragedyacademy.com/the-power-of-art-and-personal-identity-a-conversation-with-iden/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MASKS",
+   "title": "Unveiling the Masks: An Exploration of Personal Authenticity with Jisun Sunny Fisher, Ph.D.",
+   "url": "https://www.thetragedyacademy.com/unveiling-the-masks-an-exploration-of-personal-authenticity-with-jisun-sunny-fisher-phd/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "IDENTITY",
+   "title": "Just Be Kind - Living Unapologetically as a Queer Muslim with Amir Yass",
+   "url": "https://www.thetragedyacademy.com/just-be-kind-living-unapologetically-as-a-queer-muslim-with-amir-yass/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "COMPASSION FATIGUE",
+   "title": "Special Guest: Dee McB - Compassion Fatigue",
+   "url": "https://www.thetragedyacademy.com/special-guest-dee-mcb-compassion-fatigue/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
