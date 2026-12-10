@@ -1,0 +1,89 @@
+{
+ "kit": {
+  "queue": 22,
+  "episode": "EP176",
+  "archiveId": "5828de23-8265-48fb-89f9-cda39e5ba27e",
+  "oldPage": "https://www.thetragedyacademy.com/creativity-consciousness-the-breath-between-a-conversation-with-leo-marrs/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Leo only (2025 episode). Gary decided no: show notes say Leo joins Jay Hicks, host labels are Jay only (Riverside separate tracks), and Gary isn't named or heard. Number 176 comes from the queue; the old page has no episode number set. Links: website and Ether from the show notes (Leo spells both on air). Fasting and breathwork health claims left out of lessons.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 176,
+ "title": "The Breath Between",
+ "subtitle": "Creativity, Consciousness & Finding Stillness",
+ "guest": "Leo Marrs",
+ "guestShort": "Leo",
+ "speakers": [
+  "Jay",
+  "Leo Marrs"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Leo Marrs was sure he was a lost cause at meditation until breathwork opened the door. He and Jay get into language, Integral Theory, fasting, AI as a paintbrush, and making room to notice what's happening inside you.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Founder & writer · Creator of Ether",
+  "bio": "Leo Marrs is a founder and writer whose work connects philosophy, creative practice and technology. He created Ether, a breathwork and mindfulness app, and is writing a book called The New Creator.",
+  "links": [
+   [
+    "Website",
+    "https://leomarrs.com"
+   ],
+   [
+    "Ether",
+    "https://ethr.one"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Leo Marrs",
+    "Leo's site and The New Creator",
+    "https://leomarrs.com"
+   ],
+   [
+    "Ether",
+    "Leo's breathwork and mindfulness app",
+    "https://ethr.one"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "AI & CREATIVITY",
+   "title": "The Lens You Didn't Know You Needed",
+   "url": "https://www.thetragedyacademy.com/the-lens-you-didnt-know-you-needed/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MINDFULNESS",
+   "title": "Finding Calm Amidst Chaos with Ann Swanson",
+   "url": "https://www.thetragedyacademy.com/finding-calm-amidst-chaos-with-ann-swanson/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "SPIRITUALITY & SCIENCE",
+   "title": "Bridging Spirituality and Science with Crystal Cassidy",
+   "url": "https://www.thetragedyacademy.com/bridging-spirituality-and-science-with-crystal-cassidy/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "CONSCIOUSNESS",
+   "title": "Hakeem Javaid: Viewing Time Through the Lens of Extuity",
+   "url": "https://www.thetragedyacademy.com/hakeem-javaid-viewing-time-through-the-lens-of-extuity/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
