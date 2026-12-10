@@ -1,0 +1,89 @@
+{
+ "kit": {
+  "queue": 32,
+  "episode": "EP119",
+  "archiveId": "1f24b175-b3bd-4156-a9e5-0658a633502b",
+  "oldPage": "https://www.thetragedyacademy.com/angelicas-journey-embracing-lifes-struggles-with-grace-and-courage/",
+  "gary": true,
+  "room": false,
+  "notes": "Gary co-hosts (queue said gary?): episode text says Angelica 'joins Jay Hicks and Gary DeFranco', Jay greets Gary at 1:29 and Gary talks about producing TV around 64:00; gets the in-memoriam card. Jay and Gary share the studio track, Angelica on her own, so not room mode. Links are the two from the show notes. Health and diet claims in the episode left out of the copy.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 119,
+ "title": "Angelica's Journey",
+ "subtitle": "Embracing Life's Struggles with Grace and Courage",
+ "guest": "Angelica Lara",
+ "guestShort": "Angelica",
+ "speakers": [
+  "Jay",
+  "Angelica Lara"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Angelica Lara spent years painting eyeshadow on her scalp to hide her hair loss, then shaved it all off with her son beside her. Jay and Gary talk growing through things, forgiving our parents, and being yourself at the expense of what anybody thinks.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Wellness coach",
+  "bio": "Angelica Lara is a Colombian-born wellness coach and mother. She shares her experiences with health challenges, hair loss, identity, and self-acceptance.",
+  "links": [
+   [
+    "Instagram",
+    "https://instagram.com/angelica.la.colombiana"
+   ],
+   [
+    "Facebook",
+    "https://www.facebook.com/jellybelly1985"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Angelica Lara on Instagram",
+    "Follow Angelica",
+    "https://instagram.com/angelica.la.colombiana"
+   ],
+   [
+    "Angelica Lara on Facebook",
+    "Connect with Angelica",
+    "https://www.facebook.com/jellybelly1985"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "IMMIGRANT STORIES",
+   "title": "An Immigrant's Journey: From Basketball Star in Colombia to Street Baller in NYC",
+   "url": "https://www.thetragedyacademy.com/an-immigrants-journey-from-basketball-star-in-colombia-to-street-baller-in-nyc/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "SELF-ACCEPTANCE",
+   "title": "Kerri McKinney: Perfectly Imperfect",
+   "url": "https://www.thetragedyacademy.com/kerri-mckinney-perfectly-imperfect/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "BODY IMAGE",
+   "title": "Olivia Blair - Body Dysmorphia",
+   "url": "https://www.thetragedyacademy.com/olivia-blair-body-dysmorphia/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "IDENTITY",
+   "title": "Marina Hernandez: Chicana Pride",
+   "url": "https://www.thetragedyacademy.com/marina-hernandez-chicana-pride/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
