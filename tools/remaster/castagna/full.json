@@ -1,0 +1,63 @@
+{
+ "kit": {
+  "queue": 5,
+  "episode": "EP028",
+  "archiveId": "304c1299-e9e9-45c8-8b83-1324f4407d5b",
+  "oldPage": "https://www.thetragedyacademy.com/special-guest-mirko-castagna-just-keep-trying/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Mirko. Gary decided no: show notes say Mirko 'joins Jay' (footer 'Hosted by Jay Hicks.'), and Gary is never mentioned or heard in the words. Archive speaker turns were hand-marked and many of Jay's lines sit on the guest track; three lessons are Jay's lines (bargaining, inherited holes, empathy). No usable guest links: the notes have only a bit.ly link (excluded) and an Instagram handle with no URL (@Mr_Mirko_London), so guest card and resources are empty.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 28,
+ "title": "Just Keep Trying",
+ "subtitle": "Mirko Castagna on Quitting Smoking",
+ "guest": "Mirko Castagna",
+ "guestShort": "Mirko",
+ "speakers": [
+  "Jay",
+  "Mirko Castagna"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Mirko Castagna had tied cigarettes to everything, from studying to telling a friend about his day. The bargaining, the setbacks, the moment the vape stopped making sense, and why a hard attempt doesn't have to be the last one.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Quit smoking after nearly two decades",
+  "bio": "Mirko Castagna is originally from Italy and was living in London at the time of this conversation. He shares his experience of stopping smoking after nearly two decades.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "ADDICTION",
+   "title": "Breaking the Chains: Addiction, Perspective & The Power of Self-Redefinition",
+   "url": "https://www.thetragedyacademy.com/breaking-the-chains-addiction-perspective-the-power-of-self-redefinition/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "RECOVERY",
+   "title": "Recovered On Purpose: From Addiction to a Life of Purpose with Adam Gunton",
+   "url": "https://www.thetragedyacademy.com/recovered-on-purpose-from-addiction-to-a-life-of-purpose-with-adam-gunton/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "SOBRIETY",
+   "title": "Overcoming Adversity: Ryan McCarthy's Inspirational Story",
+   "url": "https://www.thetragedyacademy.com/overcoming-adversity-ryan-mccarthys-inspirational-story/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
