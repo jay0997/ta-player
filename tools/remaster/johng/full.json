@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 90, "episode": "EP150", "archiveId": "8326488d-818a-4864-982c-47ebb390ebc8",
+  "oldPage": "https://www.thetragedyacademy.com/unlocking-the-mind-a-conversation-with-memory-champion-john-graham/",
+  "gary": false, "room": false,
+  "notes": "Jay and John only (Riverside separate tracks). Gary: show notes say John 'joins Jay', and no Gary in the words. No guest links: the only link in the show notes is the TA guest page, which is excluded; his RELEASE program is mentioned in the words but has no link.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 150,
+ "title": "Unlocking the Mind",
+ "subtitle": "A Memory Champion on Pressure, Panic & Letting Go",
+ "guest": "John Graham",
+ "guestShort": "John",
+ "speakers": ["Jay", "John Graham"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "John Graham can memorize a shuffled deck of cards in about 21 seconds. The hard part was the pressure that came with it. Memory tricks, panic, untying the knots in your rope, and raising kids by example.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Memory competitor & coach",
+  "bio": "John Graham is a memory competitor and coach, a three-time USA Memory Champion and Grandmaster of Memory.",
+  "links": []
+ },
+ "resources": {"links": []},
+ "more": [
+  {"tag": "PRESSURE", "title": "Matt Dawson on Authenticity, Fear, and Life Beyond World Records", "url": "https://www.thetragedyacademy.com/matt-dawson-on-authenticity-fear-and-life-beyond-world-records/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "CALM", "title": "Finding Calm Amidst Chaos with Ann Swanson", "url": "https://www.thetragedyacademy.com/finding-calm-amidst-chaos-with-ann-swanson/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "INNER CRITIC", "title": "Matthew Scheall \"The Battle of the Inner Critic\"", "url": "https://www.thetragedyacademy.com/matthew-scheall-the-battle-of-the-inner-critic/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "FAMILY", "title": "The Ripped Grandpa: Shaun Hadsall on Fitness, Family, and Finding Purpose", "url": "https://www.thetragedyacademy.com/the-ripped-grandpa-shaun-hadsall-on-fitness-family-and-finding-purpose/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
