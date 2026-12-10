@@ -1,0 +1,30 @@
+{
+ "kit": {
+  "queue": 2, "episode": "EP178", "archiveId": "af59370e-018d-4a39-9a57-9476090b56fb",
+  "oldPage": "https://www.thetragedyacademy.com/the-lens-you-didnt-know-you-needed/",
+  "gary": false, "room": false,
+  "notes": "Solo Jay. Links are the two from the current show notes.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 178,
+ "title": "The Lens You Didn't Know You Needed",
+ "subtitle": "Experience, AI & Starting Again",
+ "guest": "Julie Matzen",
+ "guestShort": "Julie",
+ "speakers": ["Jay", "Julie Matzen"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Julie Matzen spent decades building brands, then watched the industry decide faster and cheaper were enough. AI can automate, but can it validate? Failure, Gen X lenses, and why a trusted advisor is priceless.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Founder, MayDay Agency · Co-founder, Boarderline",
+  "bio": "Julie Matzen is the founder of the MayDay Agency and co-founder of Boarderline. Her background spans branding, advertising and digital strategy, connecting businesses with experienced creative and strategic advisors.",
+  "links": [["Boarderline", "https://theboarderline.co/"], ["LinkedIn", "https://www.linkedin.com/in/julie-matzen-1696aa52"]]
+ },
+ "resources": {"links": [["Boarderline", "Build your own board of advisors", "https://theboarderline.co/"], ["Julie Matzen on LinkedIn", "Connect with Julie", "https://www.linkedin.com/in/julie-matzen-1696aa52"]]},
+ "more": [
+  {"tag": "ENTREPRENEURSHIP", "title": "Scott Edwards: Comedy Club Pioneer & Entrepreneur", "url": "https://www.thetragedyacademy.com/scott-edwards-comedy-club-pioneer-entrepreneur/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "CREATIVITY", "title": "Creativity, Consciousness & the Breath Between: A Conversation with Leo Marrs", "url": "https://www.thetragedyacademy.com/creativity-consciousness-the-breath-between-a-conversation-with-leo-marrs/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "VOICE & CREATIVITY", "title": "More Than Words: Jason Heffler on Stuttering and Self-Expression", "url": "https://www.thetragedyacademy.com/more-than-words-jason-heffler-on-stuttering-and-self-expression-1/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}

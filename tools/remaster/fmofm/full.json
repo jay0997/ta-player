@@ -1,0 +1,30 @@
+{
+ "kit": {
+  "queue": 1, "episode": "EP128", "archiveId": "3a9ce95a-a36d-47b4-b11d-7b39ea34d420",
+  "oldPage": "https://www.thetragedyacademy.com/tickle-me-florida-unearthing-the-hilarity-of-human-nature-with-fmofm/",
+  "gary": true, "room": true,
+  "notes": "Gary co-hosts (show notes + transcript), though the queue file didn't flag it: gets the in-memoriam card. One mixed track, so words run in 'the room' mode. No guest links in the old show notes, so the guest card has none until the publish copy adds verified ones.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 128,
+ "title": "Tickle Me Florida",
+ "subtitle": "Unearthing the Hilarity of Human Nature",
+ "guest": "Wayne McCarty & Josh Mills",
+ "guestShort": "FMOFM",
+ "speakers": ["The room", "The room"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Wayne McCarty and Josh Mills of Florida Man on Florida Man pull up to the studio with Jay and Gary. Tickle rules, bathroom keys on cinder blocks, Captain D's, and why there's always a person behind the headline.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Hosts · Florida Man on Florida Man",
+  "bio": "Wayne McCarty and Josh Mills host Florida Man on Florida Man, a comedy podcast about Florida's wildest headlines and the people behind them.",
+  "links": []
+ },
+ "resources": {"links": []},
+ "more": [
+  {"tag": "FMOFM", "title": "Pirate Broadcast: Tragedy Academy Hijacks Florida Men on Florida Man", "url": "https://www.thetragedyacademy.com/pirate-broadcast-tragedy-academy-hijacks-florida-men-on-florida-man/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "FLORIDA", "title": "The Florida Bushman's Journey: Finding Joy in Every Scare", "url": "https://www.thetragedyacademy.com/the-florida-bushmans-journey-finding-joy-in-every-scare/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "DETENTION", "title": "Would You Smoke Willie Nelson's Braid?", "url": "https://www.thetragedyacademy.com/detention-episode-would-you-smoke-willie-nelsons-braid/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}

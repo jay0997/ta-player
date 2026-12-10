@@ -10,8 +10,9 @@ les = []
 for t0, quote, sub in ns['LESSONS']:
     toks = [norm(x) for x in quote.split() if norm(x)][:4]; best = None
     for j in range(len(wn) - len(toks)):
-        if abs(T[j] - t0) < 40 and wn[j:j + len(toks)] == toks and (best is None or abs(T[j] - t0) < abs(T[best] - t0)): best = j
+        if wn[j:j + len(toks)] == toks and (best is None or abs(T[j] - t0) < abs(T[best] - t0)): best = j
     assert best is not None, quote
+    if abs(T[best] - t0) > 40: print(f'note: lesson moved {T[best] - t0:+.0f}s (kit times are on the old audio):', quote)
     les.append([round(T[best], 2), A['words']['s'][best], quote, sub])
 out = {'v': 1, 'ep': F['number'], 'title': F['guest'], 'guest': F['guest'], 'host': 'Jay', 'speakers': F['speakers'], 'duration': A['duration'],
        'audio': F['audio'], 'video': F['video'], 'videoPoster': 'poster.jpg', 'youtube': F['youtube'], 'eq': {'file': 'eq.bin', 'fps': 15, 'bands': 20},
