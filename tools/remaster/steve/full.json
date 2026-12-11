@@ -1,0 +1,69 @@
+{
+ "kit": {
+  "queue": 173,
+  "episode": "EP158",
+  "archiveId": "2657d119-0ef0-4764-a810-3f5c971bd200",
+  "oldPage": "https://www.thetragedyacademy.com/navigating-creative-chaos-from-letterman-to-unlikely-discoveries-with-steve-young/",
+  "gary": false,
+  "room": false,
+  "notes": "Solo Jay. No Gary: show notes say Steve joins Jay Hicks only, and Gary is not heard in the words. No guest links in the show notes (only the site's own guest page); Steve says steveyoungworld.com at 69:36, but it isn't in the notes, so it's left out.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 158,
+ "title": "Navigating Creative Chaos",
+ "subtitle": "From Letterman to Unlikely Discoveries",
+ "guest": "Steve Young",
+ "guestShort": "Steve",
+ "speakers": [
+  "Jay",
+  "Steve Young"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Steve Young went hunting for weird records for Letterman and found a secret world of corporate musicals. Bathtubs Over Broadway, writing songs at 50-something, imposter syndrome, and why you keep making art anyway.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Comedy writer · Songwriter · Author",
+  "bio": "Steve Young is a comedy writer, songwriter and author whose television career includes many years writing for David Letterman. His interest in industrial musicals is the subject of the documentary Bathtubs Over Broadway, and his music includes the six-song release Broken Heart Insurance.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "COMEDY",
+   "title": "Scott Edwards - Comedy Club Pioneer & Entrepreneur",
+   "url": "https://www.thetragedyacademy.com/scott-edwards-comedy-club-pioneer-entrepreneur/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MUSIC",
+   "title": "Resilience and Creativity: A Conversation with Dani Meza of The Crushed Velvets",
+   "url": "https://www.thetragedyacademy.com/resilience-and-creativity-a-conversation-with-dani-meza-of-the-crushed-velvets/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "CREATIVITY",
+   "title": "Navigating Creativity and Adversity with Stephen V. Stone",
+   "url": "https://www.thetragedyacademy.com/navigating-creativity-and-adversity-with-stephen-v-stone/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "ART",
+   "title": "Unveiling Synesthesia: Heather Eck's Artistic Journey",
+   "url": "https://www.thetragedyacademy.com/unveiling-synesthesia-heather-ecks-artistic-journey/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
