@@ -1,0 +1,69 @@
+{
+ "kit": {
+  "queue": 167,
+  "episode": "EP018",
+  "archiveId": "0ab44b9c-ad66-4d1b-ad44-d5cfcd49c9e0",
+  "oldPage": "https://www.thetragedyacademy.com/special-guest-jennifer-menendez-the-yellow-rose/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Jennifer only: show notes say 'joins longtime friend Jay Hicks' and Gary is never named or heard in the words. Show notes give only the handle @jennifer.menendez.522 (Instagram and TikTok), no URL, so links are empty. Suicide and medical details kept out of the copy and lessons.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 18,
+ "title": "The Yellow Rose",
+ "subtitle": "Jennifer Menendez on Her Mother, Grief & Surviving Abuse",
+ "guest": "Jennifer Menendez",
+ "guestShort": "Jennifer",
+ "speakers": [
+  "Jay",
+  "Jennifer Menendez"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Near the end of her mother's life, Jennifer Menendez kept hearing about a yellow rose. Grief, a box of her mom's writing, surviving abuse, and why you can't care for anyone until you care for yourself.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Writer · Life coach",
+  "bio": "Jennifer Menendez is a daughter, mother and survivor of abuse, and a certified life coach. She is working to finish her mother's writing as a book.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "GRIEF",
+   "title": "Navigating the Grief of Losing Both Parents with Aliza Sherman",
+   "url": "https://www.thetragedyacademy.com/navigating-the-grief-of-losing-both-parents-with-aliza-sherman/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "BREAST CANCER",
+   "title": "Jessica Baladad: How Self-Advocacy & AI are Revolutionizing Breast Cancer Awareness",
+   "url": "https://www.thetragedyacademy.com/jessica-baladad-how-self-advocacy-ai-are-revolutionizing-breast-cancer-awareness/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "FORGIVENESS",
+   "title": "The Art of Forgiveness with Dara McKinley",
+   "url": "https://www.thetragedyacademy.com/the-art-of-forgiveness-with-dara-mckinley/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "HEALING",
+   "title": "Special Guest: Christine Twyman - We're All Traumatized Children",
+   "url": "https://www.thetragedyacademy.com/special-guest-christine-twyman-were-all-traumatized-children/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
