@@ -1,0 +1,69 @@
+{
+ "kit": {
+  "queue": 147,
+  "episode": "BONUS 2023-07-03",
+  "archiveId": "c6c3e74f-5bbb-4aae-a759-2552079be01e",
+  "oldPage": "https://www.thetragedyacademy.com/from-bonham-to-buddha-and-back-the-slow-enlightenment-of-the-hard-rock-drummer-by-clementine-moss/",
+  "gary": true,
+  "room": false,
+  "notes": "Gary is on: the episode text says 'Clem joins Jay and Gary', and in the words Jay mentions Gary googling a word (9:05), Clem compliments Gary's light show (38:26) and Jay asks Gary to tell her about his apartment; he had connection and power trouble. Gets the in-memoriam card. Two tracks with speaker data. Bonus with no episode number. No links in the show notes; Clem says a website out loud at 71:56, but it isn't in the notes, so it's left out until verified.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": null,
+ "title": "From Bonham to Buddha and Back",
+ "subtitle": "The Slow Enlightenment of the Hard Rock Drummer",
+ "guest": "Clementine Moss",
+ "guestShort": "Clem",
+ "speakers": [
+  "Jay",
+  "Clementine Moss"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Clementine Moss took her first drum lesson and sat her first silent retreat just before her father died suddenly. Jay and Gary talk with her about Zepparella, the masks we wear and the wounds behind them, breath as faith, and keeping the spark when your art becomes your job.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Drummer, Zepparella · Author",
+  "bio": "Clementine Moss is the drummer in Zepparella, an all-women Led Zeppelin tribute band, and the author of From Bonham to Buddha and Back: The Slow Enlightenment of the Hard Rock Drummer. She also writes the Bliss and Drumming blog.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "MUSIC",
+   "title": "Unraveling the Healing Power of Music with Emma G",
+   "url": "https://www.thetragedyacademy.com/unraveling-the-healing-power-of-music-with-emma-g/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MUSIC",
+   "title": "Harmonizing Through Hard Times: Alissa Musto Shares Her Story",
+   "url": "https://www.thetragedyacademy.com/harmonizing-through-hard-times-alissa-musto-shares-her-story/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "SOUND",
+   "title": "Sound as a Path to Healing with Jeralyn Glass",
+   "url": "https://www.thetragedyacademy.com/sound-as-a-path-to-healing-with-jeralyn-glass/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "SPIRITUALITY",
+   "title": "Bridging Spirituality and Science with Crystal Cassidy",
+   "url": "https://www.thetragedyacademy.com/bridging-spirituality-and-science-with-crystal-cassidy/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
