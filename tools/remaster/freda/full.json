@@ -1,0 +1,80 @@
+{
+ "kit": {
+  "queue": 166,
+  "episode": "EP019",
+  "archiveId": "ba55f27f-c131-484b-9d7f-f11df672c827",
+  "oldPage": "https://www.thetragedyacademy.com/special-guest-freda-jing-tenacity/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Freda only: show notes say 'joins Jay' and Gary is never named or heard in the words. Instagram link is from the show notes. Suicide, hospital and medication details kept out of the copy and lessons.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 19,
+ "title": "Tenacity",
+ "subtitle": "Freda Jing on Depression, Rejection & Self-Acceptance",
+ "guest": "Freda Jing",
+ "guestShort": "Freda",
+ "speakers": [
+  "Jay",
+  "Freda Jing"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Freda Jing tied her worth to an acceptance letter, and the rejections kept coming. Depression, family expectations, body image, and how a self-described hexagon threat stopped letting other people grade her.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Actor · Painter · Multilingual creative",
+  "bio": "Freda Jing is a multilingual creative with interests in acting, painting, piano and dance, and a background in engineering.",
+  "links": [
+   [
+    "Instagram",
+    "https://www.instagram.com/freda_dearling/"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Freda Jing on Instagram",
+    "Follow Freda's work",
+    "https://www.instagram.com/freda_dearling/"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "BODY IMAGE",
+   "title": "Olivia Blair - Body Dysmorphia",
+   "url": "https://www.thetragedyacademy.com/olivia-blair-body-dysmorphia/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MENTAL HEALTH",
+   "title": "Daniel Maigler on Mental Health, Emotional Support Animals, and Authenticity",
+   "url": "https://www.thetragedyacademy.com/daniel-maigler-on-mental-health-emotional-support-animals-and-authenticity/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "TENACITY",
+   "title": "Special Guest: Amy Lerie - No plan B's and no giving up",
+   "url": "https://www.thetragedyacademy.com/special-guest-amy-lerie-no-plan-bs-and-no-giving-up/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "ART",
+   "title": "Cultivating Creativity & Compassion: Niloo's Artistic Journey",
+   "url": "https://www.thetragedyacademy.com/cultivating-creativity-compassion-niloos-artistic-journey/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
