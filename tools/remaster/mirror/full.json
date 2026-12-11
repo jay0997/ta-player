@@ -1,0 +1,63 @@
+{
+ "kit": {
+  "queue": 176,
+  "episode": "EP177",
+  "archiveId": "9c01bd0a-6e46-4498-8292-66b5c54f6724",
+  "oldPage": "https://www.thetragedyacademy.com/the-mirror-has-an-echo-reflections-shaped-in-the-presence-of-others/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay alone: reflections gathered from past conversations, no new guest interview. No Gary (not in notes or words). Guest card is Jay; speakers set to Jay/Jay since the archive has one voice. The page shows no episode number; number 177 comes from the queue row. No links in the show notes.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 177,
+ "title": "The Mirror Has an Echo",
+ "subtitle": "Reflections Shaped in the Presence of Others",
+ "guest": "Jay Hicks",
+ "guestShort": "Jay",
+ "speakers": [
+  "Jay",
+  "Jay"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "No guest this time, just Jay and what the guests left behind. Childhood bullying, the masks we build, stained glass, knotted rope, and why authenticity is a curb, not a cliff.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Creator & host, The Tragedy Academy",
+  "bio": "Jay Hicks is the creator and host of The Tragedy Academy. He started the show after leaving a career as a solution architect manager at large consulting firms.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "JAY'S STORY",
+   "title": "Jay - The Origin Story",
+   "url": "https://www.thetragedyacademy.com/jay-the-origin-story/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MASKS",
+   "title": "Unveiling the Masks: An Exploration of Personal Authenticity with Jisun Sunny Fisher, Ph.D.",
+   "url": "https://www.thetragedyacademy.com/unveiling-the-masks-an-exploration-of-personal-authenticity-with-jisun-sunny-fisher-phd/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "HEALING",
+   "title": "Roots of Healing: Breaking Free from Trauma with Hannah Spanke",
+   "url": "https://www.thetragedyacademy.com/roots-of-healing-breaking-free-from-trauma-with-hannah-spanke/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
