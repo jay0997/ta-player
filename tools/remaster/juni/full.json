@@ -1,0 +1,101 @@
+{
+ "kit": {
+  "queue": 155,
+  "episode": "EP065",
+  "archiveId": "054c4e6a-5001-425d-b6ac-7f957a4e15eb",
+  "oldPage": "https://www.thetragedyacademy.com/juni-bucher-tata-cancer/",
+  "gary": true,
+  "room": false,
+  "notes": "Jay, Gary and Juni. Gary on: show notes say 'joins Jay Hicks and Gary DeFranco', and Jay opens with 'Gary's in studio today' (2:53). Links are the four from the show notes, including Juni's own podcast Tata, Cancer! on Apple Podcasts. Recurrence, genetics and immunity talk kept out of the lessons (health claims).",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 65,
+ "title": "Tata Cancer",
+ "subtitle": "Life During & After Breast Cancer",
+ "guest": "Juni Bucher",
+ "guestShort": "Juni",
+ "speakers": [
+  "Jay",
+  "Juni Bucher"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Juni Bucher beat breast cancer, then learned the bell at the end of treatment doesn't ring the fear away. Meditation, mastectomy, dating after cancer, and what to do when someone you love is diagnosed: show up, and know you don't have to fix it.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Nutritional Therapy Practitioner · Host, Tata, Cancer!",
+  "bio": "Juni Bucher is a nutritional therapy practitioner, meditation teacher, breast cancer survivor, and host of Tata, Cancer! After her breast cancer in 2019, she studied nutritional therapy and completed meditation teacher training.",
+  "links": [
+   [
+    "Instagram",
+    "https://www.instagram.com/junibwell/"
+   ],
+   [
+    "Facebook",
+    "https://www.facebook.com/junibwell/"
+   ],
+   [
+    "LinkedIn",
+    "https://www.linkedin.com/in/juni-bucher-ntp-86379a239/"
+   ],
+   [
+    "Tata, Cancer!",
+    "https://podcasts.apple.com/us/podcast/tata-cancer/id1599915422"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Tata, Cancer!",
+    "Juni's podcast on life after breast cancer",
+    "https://podcasts.apple.com/us/podcast/tata-cancer/id1599915422"
+   ],
+   [
+    "Juni Bucher on Instagram",
+    "Follow Juni",
+    "https://www.instagram.com/junibwell/"
+   ],
+   [
+    "Juni Bucher on Facebook",
+    "Juni's page",
+    "https://www.facebook.com/junibwell/"
+   ],
+   [
+    "Juni Bucher on LinkedIn",
+    "Connect with Juni",
+    "https://www.linkedin.com/in/juni-bucher-ntp-86379a239/"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "BREAST CANCER",
+   "title": "Jessica Baladad: How Self-Advocacy & AI are Revolutionizing Breast Cancer Awareness",
+   "url": "https://www.thetragedyacademy.com/jessica-baladad-how-self-advocacy-ai-are-revolutionizing-breast-cancer-awareness/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MEDICAL SURVIVAL",
+   "title": "From Medical Survival to Unhinged Comedy – The Reawakening of Rachel",
+   "url": "https://www.thetragedyacademy.com/from-medical-survival-to-unhinged-comedy-the-reawakening-of-rachel/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MEDITATION",
+   "title": "Finding Calm Amidst Chaos with Ann Swanson",
+   "url": "https://www.thetragedyacademy.com/finding-calm-amidst-chaos-with-ann-swanson/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
