@@ -1,0 +1,80 @@
+{
+ "kit": {
+  "queue": 134,
+  "episode": "EP033",
+  "archiveId": "d9b3e273-2964-41be-87ba-a66541e30e0a",
+  "oldPage": "https://www.thetragedyacademy.com/overcoming-adversity-through-butterfly-words-a-conversation-with-zelda-black/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Zelda only. Gary: episode text says Zelda joins Jay, and Gary is never named or heard in the words. One guest link (Beacons page) from the show notes. Zelda's later episode (EP163) is in 'more'. Copy uses Zelda's name, no pronouns.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 33,
+ "title": "Butterfly Words",
+ "subtitle": "Zelda Black on Poetry, Mental Health & Being Heard",
+ "guest": "Zelda Black",
+ "guestShort": "Zelda",
+ "speakers": [
+  "Jay",
+  "Zelda Black"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Poet, actor and voiceover artist Zelda Black brings Butterfly Words to class: years of poems about mental health, growing up LGBTQ in a small town, and finding a voice. Bullies, accountability, hope, and writing it out.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Poet, actor & voiceover artist",
+  "bio": "Zelda Black is a poet, actor and voiceover artist. Butterfly Words is a poetry collection about mental health, identity and personal experience.",
+  "links": [
+   [
+    "Books & creative work",
+    "https://beacons.page/zeldablack"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Zelda Black on Beacons",
+    "Butterfly Words and Zelda's creative work",
+    "https://beacons.page/zeldablack"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "VOICE ACTING",
+   "title": "Authenticity in Action: Zelda Khan Black on Overcoming Challenges in Voice Acting",
+   "url": "https://www.thetragedyacademy.com/authenticity-in-action-zelda-khan-black-on-overcoming-challenges-in-voice-acting/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "LGBTQ",
+   "title": "Just Be Kind - Living Unapologetically as a Queer Muslim with Amir Yass",
+   "url": "https://www.thetragedyacademy.com/just-be-kind-living-unapologetically-as-a-queer-muslim-with-amir-yass/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "WRITING",
+   "title": "Embracing Authenticity in Writing with Meg Calvin",
+   "url": "https://www.thetragedyacademy.com/embracing-authenticity-in-writing-with-meg-calvin/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "BE YOURSELF",
+   "title": "From Sheltered Child to Queer Host: The Inspiring Story of Jaymes The Face Anthony",
+   "url": "https://www.thetragedyacademy.com/from-sheltered-child-to-queer-host-the-inspiring-story-of-jaymes-the-face-anthony/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
