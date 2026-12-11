@@ -1,0 +1,80 @@
+{
+ "kit": {
+  "queue": 163,
+  "episode": "EP029",
+  "archiveId": "ee0e3ec4-8e35-40f2-9e71-64424ed10da6",
+  "oldPage": "https://www.thetragedyacademy.com/special-guest-kirk-nurmi-greatness-unchained/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Kirk only: show notes say 'joins Jay' and Gary is never named or heard in the words. One website link in the show notes.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 29,
+ "title": "Greatness Unchained",
+ "subtitle": "Kirk Nurmi on Leaving the Law, Cancer & Following Happiness",
+ "guest": "Kirk Nurmi",
+ "guestShort": "Kirk",
+ "speakers": [
+  "Jay",
+  "Kirk Nurmi"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Kirk Nurmi was an attorney through the Jodi Arias trial, then beat lymphoma and walked away from the law to write and act. Happiness as the engine, a gratitude buddy, and why you quit arguing for your limitations.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Former attorney · Author & actor",
+  "bio": "Kirk Nurmi is a former attorney, author and actor. His books include Defend Your Greatness.",
+  "links": [
+   [
+    "Website",
+    "https://kirknurmi.com/"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Kirk Nurmi",
+    "Kirk's website and books",
+    "https://kirknurmi.com/"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "HAPPINESS",
+   "title": "Heart of a Fighter, Mind of a Creator: Joseph Grable's Pursuit of Happiness and Healing",
+   "url": "https://www.thetragedyacademy.com/heart-of-a-fighter-mind-of-a-creator-joseph-grables-pursuit-of-happiness-and-healing/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "NO PLAN B",
+   "title": "Special Guest: Amy Lerie - No plan B's and no giving up",
+   "url": "https://www.thetragedyacademy.com/special-guest-amy-lerie-no-plan-bs-and-no-giving-up/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "CANCER",
+   "title": "Juni Bucher \"Tata Cancer\"",
+   "url": "https://www.thetragedyacademy.com/juni-bucher-tata-cancer/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "LETTING GO",
+   "title": "The Art of Forgiveness with Dara McKinley",
+   "url": "https://www.thetragedyacademy.com/the-art-of-forgiveness-with-dara-mckinley/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
