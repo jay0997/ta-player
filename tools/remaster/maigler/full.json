@@ -1,0 +1,80 @@
+{
+ "kit": {
+  "queue": 146,
+  "episode": "EP105",
+  "archiveId": "e1775a8b-56d5-4383-86ce-7b032d924063",
+  "oldPage": "https://www.thetragedyacademy.com/daniel-maigler-on-mental-health-emotional-support-animals-and-authenticity/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Daniel only. Gary is off: the episode text says Daniel joins Jay, and Gary is never heard or mentioned in the words. Two tracks with speaker data. One link, Paws for Patrick, from the show notes (Daniel also says the site out loud at 58:12). Content note on the page: depression and suicide, the episode's own subject; quotes kept gentle.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 105,
+ "title": "Sometimes It Has Paws",
+ "subtitle": "Mental Health, Emotional Support Animals & Authenticity",
+ "guest": "Daniel Maigler",
+ "guestShort": "Daniel",
+ "speakers": [
+  "Jay",
+  "Daniel Maigler"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Daniel Maigler got bullied in middle school, found people who made him feel cared for, and built a life of service from it. School social work, losing a student, Paws for Patrick, and why a dog can be there at three in the morning when a therapist can't.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Therapist & school social worker · Paws for Patrick",
+  "bio": "Daniel Maigler is a therapist and school social worker involved with Paws for Patrick, which connects young people with emotional support animals. He also hosts the podcast Not Allowed to Die.",
+  "links": [
+   [
+    "Paws for Patrick",
+    "https://pawsforpatrick.org/"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Paws for Patrick",
+    "Connecting young people with emotional support animals",
+    "https://pawsforpatrick.org/"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "WELL-BEING",
+   "title": "Harnessing Positive Psychology: A Discussion on Take Two Minutes with Marc S. Fussell",
+   "url": "https://www.thetragedyacademy.com/harnessing-positive-psychology-a-discussion-on-take-two-minutes-with-marc-s-fussell/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "ADHD",
+   "title": "Navigating ADHD: Marc Paisant's Journey of Triumph and Transformation",
+   "url": "https://www.thetragedyacademy.com/navigating-adhd-marc-paisants-journey-of-triumph-and-transformation/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "TRAUMA",
+   "title": "Roots of Healing: Breaking Free from Trauma with Hannah Spanke",
+   "url": "https://www.thetragedyacademy.com/roots-of-healing-breaking-free-from-trauma-with-hannah-spanke/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "VULNERABILITY",
+   "title": "Embracing Vulnerability and Authenticity with Dr. Samantha Harte",
+   "url": "https://www.thetragedyacademy.com/embracing-vulnerability-and-authenticity-with-dr-samantha-harte/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
