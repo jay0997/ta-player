@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 131, "episode": "EP048", "archiveId": "827c41a0-d89d-4b79-9c42-bd3c0b0bf8c2",
+  "oldPage": "https://www.thetragedyacademy.com/an-immigrants-journey-from-basketball-star-in-colombia-to-street-baller-in-nyc/",
+  "gary": true, "room": false,
+  "notes": "Jay and Gary with Gabe, Jay's father-in-law (per the show notes). Gary decided yes: show notes say Gabe 'joins Jay and Gary', and in the words Jay says 'I am joined today by my co-host, Gary' and Gary asks the opening basketball questions. Speaker split is hand-marked and bleeds (host lines often on the G track). No links in the show notes, so guest links and resources are empty.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 48,
+ "title": "An Immigrant's Journey",
+ "subtitle": "From Basketball Star in Colombia to Street Baller in NYC",
+ "guest": "Gabriel Torres",
+ "guestShort": "Gabe",
+ "speakers": ["Jay", "Gabriel Torres"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Gabe Torres, Jay's father-in-law, landed in New York after high school with half the language and a letter from his mom. School ball in Colombia, asphalt courts in the 70s, proposing with no money and no act, and why the quiet guy on the court sees the whole floor.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Jay's father-in-law · Former streetballer",
+  "bio": "Gabriel Torres grew up in Colombia, came to the United States after high school and built a life in New York. He is Jay's father-in-law.",
+  "links": []
+ },
+ "resources": {"links": []},
+ "more": [
+  {"tag": "IMMIGRATION", "title": "Navigating the Immigrant Experience: A Conversation with Krishnni Khanna", "url": "https://www.thetragedyacademy.com/navigating-the-immigrant-experience-a-conversation-with-krishnni-khanna/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "SPORTS", "title": "Brandon Puffer - Extra Innings", "url": "https://www.thetragedyacademy.com/brandon-puffer-extra-innings/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "HERITAGE", "title": "Marina Hernandez - Chicana Pride", "url": "https://www.thetragedyacademy.com/marina-hernandez-chicana-pride/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "FAMILY", "title": "The Power of Love and Wrestling: A Conversation with Ellie Neidhart", "url": "https://www.thetragedyacademy.com/the-power-of-love-and-wrestling-a-conversation-with-ellie-neidhart/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
