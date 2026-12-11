@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 170, "episode": "EP008", "archiveId": "851a5f69-a845-4d0f-b10e-74bdaa38c456",
+  "oldPage": "https://www.thetragedyacademy.com/special-guest-demi-ramos-from-0-to-100-with-the-right-attitude/",
+  "gary": false, "room": false,
+  "notes": "Solo Jay with Demi. Gary not on: show notes say Demi joins Jay, and Gary is not named or heard in the words. Speaker turns were hand-marked in the words pass and some Jay lines sit on Demi's track. Links are the two from the current show notes. The hotel/near-trafficking story from her modeling years is left out of the copy and lessons (not in the show notes).",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 8,
+ "title": "From 0 to 100",
+ "subtitle": "Music, Modeling & the Right Attitude",
+ "guest": "Demi Ramos",
+ "guestShort": "Demi",
+ "speakers": ["Jay", "Demi Ramos"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Demi Ramos has been in bands since she was 12, and when a label told her to lose the band and sing songs she didn't write, she chose to grow on her own terms. Cringey demos, modeling, New York stories, and treating everybody like they matter.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Musician, model & podcast host",
+  "bio": "Demi Ramos is a musician, model and podcast host based in New York. She cohosts It's Real with Jordan & Demi.",
+  "links": [["Instagram", "https://www.instagram.com/demi_ramos/"], ["It's Real with Jordan & Demi", "https://www.iheart.com/podcast/269-popdust-podcast-62569134/"]]
+ },
+ "resources": {"links": [["Demi Ramos on Instagram", "Follow Demi's music and modeling", "https://www.instagram.com/demi_ramos/"], ["It's Real with Jordan & Demi", "Demi's podcast", "https://www.iheart.com/podcast/269-popdust-podcast-62569134/"]]},
+ "more": [
+  {"tag": "AWKWARD PHASE", "title": "Sara Donna: Everyone Needs an Awkward Phase", "url": "https://www.thetragedyacademy.com/sara-donna-everyone-needs-an-awkward-phase/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "MUSIC", "title": "Unraveling the Healing Power of Music with Emma G", "url": "https://www.thetragedyacademy.com/unraveling-the-healing-power-of-music-with-emma-g/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "SONGWRITING", "title": "The Power of Vulnerability: Zain of Aftersound Gets Real About Making Music", "url": "https://www.thetragedyacademy.com/the-power-of-vulnerability-zain-of-aftersound-gets-real-about-making-music/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "MUSIC", "title": "Harmonizing Through Hard Times: Alissa Musto Shares Her Story", "url": "https://www.thetragedyacademy.com/harmonizing-through-hard-times-alissa-musto-shares-her-story/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
