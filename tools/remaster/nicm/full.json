@@ -1,0 +1,69 @@
+{
+ "kit": {
+  "queue": 145,
+  "episode": "EP110",
+  "archiveId": "a1a80524-6074-450b-a569-7ea2880c077a",
+  "oldPage": "https://www.thetragedyacademy.com/the-harmonics-of-health-and-humanity-a-conversation-with-dr-nic-martinez/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Nic, with Caroline sitting in. Gary is off: Jay says 'Gary's not here today' (35:33) and Nic says Gary will love meeting him next time (60:51). Two tracks with speaker data. No links in the show notes (Nic names his Facebook and Instagram handles out loud, but no URLs), so the guest card has none.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 110,
+ "title": "The Harmonics of Health and Humanity",
+ "subtitle": "A Conversation with Dr. Nic Martinez",
+ "guest": "Dr. Nic Martinez",
+ "guestShort": "Nic",
+ "speakers": [
+  "Jay",
+  "Dr. Nic Martinez"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Nic Martinez watched his father live more than 30 years past a brain tumor diagnosis, and it pointed him toward exercise science. With Caroline sitting in: music as time travel, reinventing yourself, training tennis players like boxers, and what weight cutting really costs a fighter.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Exercise scientist, Ph.D.",
+  "bio": "Nic Martinez, Ph.D., works in exercise science and has taught at the University of South Florida. His background spans research, education and work with athletes.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "FIGHTERS",
+   "title": "The Transformative Journey of Fighter Jordan Delagrange",
+   "url": "https://www.thetragedyacademy.com/the-transformative-journey-of-fighter-jordan-delagrange/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MUSIC",
+   "title": "Unraveling the Healing Power of Music with Emma G",
+   "url": "https://www.thetragedyacademy.com/unraveling-the-healing-power-of-music-with-emma-g/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "COACHING",
+   "title": "Belts, Bali, & Business: Nico Verresen's Path from Champion to Coach",
+   "url": "https://www.thetragedyacademy.com/belts-bali-business-nico-verresens-path-from-champion-to-coach/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "DETENTION",
+   "title": "Detention Episode! Exploring New Live Formats and Fun Conversations",
+   "url": "https://www.thetragedyacademy.com/detention-episode-exploring-new-live-formats-and-fun-conversations/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
