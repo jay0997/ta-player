@@ -1,0 +1,83 @@
+{
+ "kit": {
+  "queue": 154,
+  "episode": "EP071",
+  "archiveId": "f97395d3-5c38-4233-b0f8-e3e6daeabc63",
+  "oldPage": "https://www.thetragedyacademy.com/brandon-puffer-extra-innings/",
+  "gary": true,
+  "room": false,
+  "notes": "Jay, Gary and Brandon. Gary on: show notes say 'joins Jay and Gary', Jay greets Gary at 1:22 and Gary drops off around 33:56. Links are the two from the show notes; GPS Legends is spoken at 51:07 but not in the notes, so left out. Offense details and the prison suicide story kept out of the copy and lessons.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 71,
+ "title": "Extra Innings",
+ "subtitle": "Baseball, Prison & Starting Over",
+ "guest": "Brandon Puffer",
+ "guestShort": "Brandon",
+ "speakers": [
+  "Jay",
+  "Brandon Puffer"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Brandon Puffer made it to the big leagues, then watched alcohol and one bad night take it all, prison included. He came out coaching kids and telling the whole story, consequences and all. Second chances, accountability, and staying humble before life does it for you.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Former Pro Pitcher · Coach & Speaker",
+  "bio": "Brandon Puffer is a former professional baseball pitcher, coach, and speaker. He shares his experiences with career loss, incarceration, sobriety, and rebuilding his life.",
+  "links": [
+   [
+    "Website",
+    "https://coachpuffpositive.com/"
+   ],
+   [
+    "Instagram",
+    "https://www.instagram.com/coachpuffpositive/"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Coach Puff Positive",
+    "Brandon's website",
+    "https://coachpuffpositive.com/"
+   ],
+   [
+    "Coach Puff Positive on Instagram",
+    "Follow Brandon",
+    "https://www.instagram.com/coachpuffpositive/"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "RECOVERY",
+   "title": "Recovered On Purpose: From Addiction to a Life of Purpose with Adam Gunton",
+   "url": "https://www.thetragedyacademy.com/recovered-on-purpose-from-addiction-to-a-life-of-purpose-with-adam-gunton/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "ADDICTION & RECOVERY",
+   "title": "How to Breathe While Suffocating: Addiction, Recovery & Radical Self-Love with Bruce W. Brackett",
+   "url": "https://www.thetragedyacademy.com/how-to-breathe-while-suffocating-addiction-recovery-radical-self-love-with-bruce-w-brackett/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "PRISON",
+   "title": "Breaking Down the Walls: A Candid Conversation About the Prison System and Medical Negligence",
+   "url": "https://www.thetragedyacademy.com/breaking-down-the-walls-a-candid-conversation-about-the-prison-system-and-medical-negligence/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
