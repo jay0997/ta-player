@@ -1,0 +1,69 @@
+{
+ "kit": {
+  "queue": 144,
+  "episode": "EP113",
+  "archiveId": "876e5cc9-b941-480e-b756-f63859c8e8a8",
+  "oldPage": "https://www.thetragedyacademy.com/detention-episode-exploring-new-live-formats-and-fun-conversations/",
+  "gary": false,
+  "room": true,
+  "notes": "Detention with Jay and Caroline. Gary is off: the show notes name only Jay and Caroline, and in the words they say the lives will be 'me and Jay and maybe Gary', so he isn't in the room. One mixed track, so 'the room' mode. Comedy first, five light lessons. No links in the show notes.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 113,
+ "title": "Exploring New Live Formats",
+ "subtitle": "Detention with Caroline",
+ "guest": "Caroline",
+ "guestShort": "Caroline",
+ "speakers": [
+  "The room",
+  "The room"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Caroline and Jay take the Detention chair for a loose one. Confidence at the gym, dog voices, the dirt star, armpit hair and the human condition, Army Humvees with no doors, and a mayonnaise debate nobody asked for.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Detention guest",
+  "bio": "Caroline sits in with Jay for this Detention episode, an informal conversation about everyday life and the show's early live format.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "DETENTION",
+   "title": "Bonus! Detention: Indie Films & Unscripted Laughs",
+   "url": "https://www.thetragedyacademy.com/bonus-detention-indie-films-unscripted-laughs/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "DETENTION",
+   "title": "Bonus Detention: Generational Gaps and Unconventional Wisdom",
+   "url": "https://www.thetragedyacademy.com/bonus-detention-generational-gaps-and-unconventional-wisdom/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "DETENTION",
+   "title": "Detention Episode: Tyler Council of \"The Reel Idiots\"",
+   "url": "https://www.thetragedyacademy.com/detention-episode-tyler-council-of-the-reel-idiots/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "CAROLINE SITS IN",
+   "title": "The Harmonics of Health and Humanity: A Conversation with Dr. Nic Martinez",
+   "url": "https://www.thetragedyacademy.com/the-harmonics-of-health-and-humanity-a-conversation-with-dr-nic-martinez/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
