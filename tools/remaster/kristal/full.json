@@ -1,0 +1,69 @@
+{
+ "kit": {
+  "queue": 150,
+  "episode": "EP096",
+  "archiveId": "68986bbb-7257-4c48-adad-636087943cb0",
+  "oldPage": "https://www.thetragedyacademy.com/from-tragedy-to-empowerment-unveiling-the-rock-paper-scissors-foundation-with-kristal-klear/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Kristal only. Gary decided no (queue flag gary?): the episode text says Kristal 'joins Jay Hicks' and Gary's name never comes up in the words. The show notes name the Rock Paper Scissors Foundation and @rockpaperscissorsfoundation without any link, so the guest card and resources have none. The 2025 Throwback page is a rerun of this episode and is left out of the more list.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 96,
+ "title": "From Tragedy to Empowerment",
+ "subtitle": "Kristal Klear and the Rock Paper Scissors Foundation",
+ "guest": "Kristal Klear",
+ "guestShort": "Kristal",
+ "speakers": [
+  "Jay",
+  "Kristal Klear"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Kristal Klear walks straight through things, not around them. The founder of the Rock Paper Scissors Foundation talks with Jay about standing with survivors long after the crisis, listening across race and gender, and being a lighthouse.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Founder, Rock Paper Scissors Foundation",
+  "bio": "Kristal Klear is an entrepreneur, author, trauma coach, licensed pastor, and founder of the Rock Paper Scissors Foundation. The foundation supports survivors of physical, mental, sexual, and emotional abuse and human trafficking.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "HEALING",
+   "title": "Breaking the Cycle: Cindy Benezra's Journey of Healing and Empowerment",
+   "url": "https://www.thetragedyacademy.com/breaking-the-cycle-cindy-benezras-journey-of-healing-and-empowerment-1/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "TRAUMA",
+   "title": "Roots of Healing: Breaking Free from Trauma with Hannah Spanke",
+   "url": "https://www.thetragedyacademy.com/roots-of-healing-breaking-free-from-trauma-with-hannah-spanke/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "ADVOCACY",
+   "title": "Better Off Bald: Andrea Wilson Woods on Advocacy, Grief & Healing Through Action",
+   "url": "https://www.thetragedyacademy.com/better-off-bald-andrea-wilson-woods-on-advocacy-grief-healing-through-action/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "FAITH",
+   "title": "Embracing Spirituality: Kimberly Braun's Journey",
+   "url": "https://www.thetragedyacademy.com/embracing-spirituality-kimberly-brauns-journey/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
