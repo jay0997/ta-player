@@ -1,0 +1,89 @@
+{
+ "kit": {
+  "queue": 126,
+  "episode": "EP079",
+  "archiveId": "6880c6f4-70a7-42a9-92cd-dd81bd7af017",
+  "oldPage": "https://www.thetragedyacademy.com/the-path-to-overcoming-tragedy-lessons-from-joe-legolvan/",
+  "gary": true,
+  "room": false,
+  "notes": "Gary co-hosts: show notes say Joe joins Jay Hicks and Gary DeFranco; Gary is addressed at 9:05 and Jay asks 'Gary, you have any questions' at 53:20; gets the in-memoriam card. Two speaker tracks (Jay, Joe). Two guest links from the show notes: Instagram and The Storyteller on Amazon. Episode covers the loss of Joe's sister (content note on the page); lessons stay off that.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 79,
+ "title": "The Path to Overcoming Tragedy",
+ "subtitle": "Lessons from Joe Legolvan",
+ "guest": "Joe Legolvan",
+ "guestShort": "Joe",
+ "speakers": [
+  "Jay",
+  "Joe Legolvan"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "After losing his sister, Joe Legolvan started paying attention to what actually kept a mind healthy. He talks with Jay and Gary about acting your way into positivity, years of counseling in the Denver jail, and the example he wants his son to see.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Mindset Coach · Co-author, The Storyteller",
+  "bio": "Joe Legolvan is a real estate investor, entrepreneur, father and mindset coach. He co-authored The Storyteller and spent years as a spiritual counselor in the Denver jail.",
+  "links": [
+   [
+    "Instagram",
+    "https://instagram.com/mentalhealth_fitnessdad"
+   ],
+   [
+    "The Storyteller",
+    "https://www.amazon.com/Story-Teller-orphans-enlightenment-freedom/dp/1790119715/"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "The Storyteller",
+    "The book Joe co-authored",
+    "https://www.amazon.com/Story-Teller-orphans-enlightenment-freedom/dp/1790119715/"
+   ],
+   [
+    "Mental Health Fitness Dad",
+    "Joe on Instagram",
+    "https://instagram.com/mentalhealth_fitnessdad"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "FITNESS",
+   "title": "The Ripped Grandpa: Shaun Hadsall on Fitness, Family, and Finding Purpose",
+   "url": "https://www.thetragedyacademy.com/the-ripped-grandpa-shaun-hadsall-on-fitness-family-and-finding-purpose/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "PRISON",
+   "title": "Breaking Down the Walls: A Candid Conversation About the Prison System and Medical Negligence",
+   "url": "https://www.thetragedyacademy.com/breaking-down-the-walls-a-candid-conversation-about-the-prison-system-and-medical-negligence/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "GRIEF",
+   "title": "Navigating the Grief of Losing Both Parents with Aliza Sherman",
+   "url": "https://www.thetragedyacademy.com/navigating-the-grief-of-losing-both-parents-with-aliza-sherman/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "FATHERHOOD",
+   "title": "Overcoming Obstacles and Self-Discovery as a Single Father: A Conversation with Kent Lawlor",
+   "url": "https://www.thetragedyacademy.com/overcoming-obstacles-and-self-discovery-as-a-single-father-a-conversation-with-kent-lawlor/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
