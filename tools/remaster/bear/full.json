@@ -1,0 +1,69 @@
+{
+ "kit": {
+  "queue": 152,
+  "episode": "EP074",
+  "archiveId": "b3361fa0-88fa-4200-8ae5-29e9b03b7041",
+  "oldPage": "https://www.thetragedyacademy.com/detention-what-does-a-bear-do-in-a-locker-room-for-five-days/",
+  "gary": true,
+  "room": true,
+  "notes": "Detention with Jay and Gary only (queue flag GARY; episode text: 'Jay and Gary settle into another Detention episode', and Gary tells the bear pitch story). One mixed track with no speaker split, so 'the room' mode. Comedy first; five light lessons. No links in the show notes. Episode number 74 from the page. Politics and president jokes kept out of the lessons.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 74,
+ "title": "What Does a Bear Do in a Locker Room for Five Days?",
+ "subtitle": "Detention with Jay & Gary",
+ "guest": "Jay & Gary",
+ "guestShort": "Jay & Gary",
+ "speakers": [
+  "The room",
+  "The room"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Gary was supposed to interview Jay. Then the bear came up. A Johnny Knoxville prank pitch, filming Power Slap at a hundred frames a second, what hospital bills do to families, and why most people want the same things.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Hosts · The Tragedy Academy",
+  "bio": "Jay Hicks created and hosts The Tragedy Academy. Gary DeFranco, his co-host, worked as an executive producer in reality TV, mostly on sporting events.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "POWER SLAP",
+   "title": "The Unringable Bell: Power Slap Heavyweight Champ Damien Dibbell",
+   "url": "https://www.thetragedyacademy.com/detention-episode-the-unringable-bell-power-slap-heavyweight-champ-damien-dibbell/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "FIGHTERS",
+   "title": "Professional Fighter Pearl Gonzalez - The Slappening",
+   "url": "https://www.thetragedyacademy.com/detention-episode-professional-fighter-pearl-gonzalez-the-slappening/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "DETENTION",
+   "title": "Would You Smoke Willie Nelson's Braid?",
+   "url": "https://www.thetragedyacademy.com/detention-episode-would-you-smoke-willie-nelsons-braid/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "JAY & GARY",
+   "title": "Jay - The Origin Story",
+   "url": "https://www.thetragedyacademy.com/jay-the-origin-story/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
