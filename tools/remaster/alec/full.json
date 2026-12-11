@@ -1,0 +1,30 @@
+{
+ "kit": {
+  "queue": 172, "episode": "EP166", "archiveId": "acd61bd9-37e3-44a8-82a3-1e58eeb5626d",
+  "oldPage": "https://www.thetragedyacademy.com/finding-authenticity-through-connection-with-alec-cantrell/",
+  "gary": false, "room": false,
+  "notes": "Solo Jay with Alec. Gary not on: show notes say Alec joins Jay; Jay only mentions Gary in passing at 1:43 as the part-time co-host/producer who once thought he was bald. Speakers from the Riverside separate-track transcript. Show notes give the show name and @onemoreminutepodcast handle but no URLs, so no links (left empty, nothing invented). Number 166 from the queue; the old page has no number.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 166,
+ "title": "Finding Authenticity Through Connection",
+ "subtitle": "Podcasting, Self-Image & the Story Next to You",
+ "guest": "Alec Cantrell",
+ "guestShort": "Alec",
+ "speakers": ["Jay", "Alec Cantrell"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Alec Cantrell, host of The One More Minute Podcast, sits down with Jay to talk beards, hats, and the filters people see us through. Then it's two podcasters on why they keep putting microphones in front of people, and why the person next to you in line has a story worth hearing.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Host, The One More Minute Podcast",
+  "bio": "Alec Cantrell is the host of The One More Minute Podcast. Based in Central Florida, he brings guests and friends together around personal stories, curiosity and humor.",
+  "links": []
+ },
+ "resources": {"links": []},
+ "more": [
+  {"tag": "FATHERHOOD", "title": "Overcoming Obstacles and Self-Discovery as a Single Father: A Conversation with Kent Lawlor", "url": "https://www.thetragedyacademy.com/overcoming-obstacles-and-self-discovery-as-a-single-father-a-conversation-with-kent-lawlor/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "AUTHENTICITY", "title": "Authenticity in Action: Zelda Khan Black on Overcoming Challenges in Voice Acting", "url": "https://www.thetragedyacademy.com/authenticity-in-action-zelda-khan-black-on-overcoming-challenges-in-voice-acting/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "EVERYBODY HAS A STORY", "title": "An Immigrant's Journey: From Basketball Star in Colombia to Street Baller in NYC", "url": "https://www.thetragedyacademy.com/an-immigrants-journey-from-basketball-star-in-colombia-to-street-baller-in-nyc/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
