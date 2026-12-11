@@ -1,0 +1,92 @@
+{
+ "kit": {
+  "queue": 174,
+  "episode": "EP077",
+  "archiveId": "8e134315-fe87-4da1-a8b3-ecd5f218c9a3",
+  "oldPage": "https://www.thetragedyacademy.com/anthony-hyland-clout/",
+  "gary": false,
+  "room": false,
+  "notes": "Solo Jay. No Gary: Jay mentions Gary in the open (the slap from the Pearl Gonzalez Detention and Gary producing it), but Gary isn't on this episode and the notes say Anthony joins Jay. Sensitive subject (allegations he denies, sexual assault, trauma; the notes carry a content line): copy kept neutral and factual, lessons stay on social media, therapy and perspective. Three guest links from the notes (YouTube, Instagram, TikTok).",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 77,
+ "title": "Clout",
+ "subtitle": "Telling Your Story While Strangers Decide What It Means",
+ "guest": "Anthony Hyland",
+ "guestShort": "Anthony",
+ "speakers": [
+  "Jay",
+  "Anthony Hyland"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Anthony Hyland, a Navy sailor with a big social-media following, talks about Clout, a documentary series about allegations he denies. Social media's appetite for a story, going back to therapy, and who gets to season your soup.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Speaker · Author · Spoken-word artist",
+  "bio": "Anthony Hyland is a speaker, author, spoken-word artist and social-media creator. At the time of this interview, he was serving in the U.S. Navy.",
+  "links": [
+   [
+    "YouTube",
+    "https://www.youtube.com/@AnthonyHyland"
+   ],
+   [
+    "Instagram",
+    "https://www.instagram.com/ispeak1906/"
+   ],
+   [
+    "TikTok",
+    "https://www.tiktok.com/@ispeak1906"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Anthony Hyland on YouTube",
+    "Anthony's channel",
+    "https://www.youtube.com/@AnthonyHyland"
+   ],
+   [
+    "Anthony on Instagram",
+    "@ispeak1906",
+    "https://www.instagram.com/ispeak1906/"
+   ],
+   [
+    "Anthony on TikTok",
+    "@ispeak1906",
+    "https://www.tiktok.com/@ispeak1906"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "TRAUMA",
+   "title": "Justin Long on Overcoming Trauma, Toxic Masculinity, and Finding Self-Worth",
+   "url": "https://www.thetragedyacademy.com/justin-long-on-overcoming-trauma-toxic-masculinity-and-finding-self-worth/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MENTAL HEALTH",
+   "title": "Daniel Maigler on Mental Health, Emotional Support Animals, and Authenticity",
+   "url": "https://www.thetragedyacademy.com/daniel-maigler-on-mental-health-emotional-support-animals-and-authenticity/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "SURVIVAL",
+   "title": "The Art of Survival: Iden Crockett on PTSD, Trans Rights, and Living Authentically",
+   "url": "https://www.thetragedyacademy.com/the-art-of-survival-iden-crockett-on-ptsd-trans-rights-and-living-authentically/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
