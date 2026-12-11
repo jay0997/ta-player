@@ -1,0 +1,69 @@
+{
+ "kit": {
+  "queue": 164,
+  "episode": "EP026",
+  "archiveId": "42e0dd07-bf2b-4edb-8f24-e141336da1c7",
+  "oldPage": "https://www.thetragedyacademy.com/fk-it-why-not-me-a-journey-of-perseverance-with-ryan-cooper/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Ryan only: show notes say 'joins Jay Hicks' and Gary is never named or heard in the words. No links in the show notes, so links are empty. Book title left out of public copy because of the swear word in it.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 26,
+ "title": "Why Not Me?",
+ "subtitle": "Ryan Cooper on Bipolar, Family & Perseverance",
+ "guest": "Ryan Cooper",
+ "guestShort": "Ryan",
+ "speakers": [
+  "Jay",
+  "Ryan Cooper"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Ryan Cooper grew up with his mother's bipolar disorder, then got the same diagnosis himself. At 23 he's coaching high school football, writing his story and refusing to give power to can't.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Author · Entrepreneur · Football coach",
+  "bio": "Ryan Cooper is an entrepreneur, coach and author. He writes about growing up with his mother's bipolar disorder and his own diagnosis.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "MENTAL HEALTH",
+   "title": "Daniel Maigler on Mental Health, Emotional Support Animals, and Authenticity",
+   "url": "https://www.thetragedyacademy.com/daniel-maigler-on-mental-health-emotional-support-animals-and-authenticity/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "PERSEVERANCE",
+   "title": "Special Guest: Mirko Castagna - Just Keep Trying",
+   "url": "https://www.thetragedyacademy.com/special-guest-mirko-castagna-just-keep-trying/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "FAMILY",
+   "title": "Special Guest: Christine Twyman - We're All Traumatized Children",
+   "url": "https://www.thetragedyacademy.com/special-guest-christine-twyman-were-all-traumatized-children/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MINDSET",
+   "title": "Special Guest - Demi Ramos - From 0 to 100 with the right attitude",
+   "url": "https://www.thetragedyacademy.com/special-guest-demi-ramos-from-0-to-100-with-the-right-attitude/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
