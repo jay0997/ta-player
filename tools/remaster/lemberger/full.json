@@ -1,0 +1,74 @@
+{
+ "kit": {
+  "queue": 133,
+  "episode": "EP035",
+  "archiveId": "eea360f8-93b2-49da-a1cc-acc2184255b1",
+  "oldPage": "https://www.thetragedyacademy.com/special-guest-max-lemberger-the-greek-chorus/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Max only. Gary: episode text says Max joins Jay, and Gary is never named or heard in the words. One guest link (Instagram) from the show notes. Archive speaker turns are rough (some Jay lines sit on the guest track).",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 35,
+ "title": "The Greek Chorus",
+ "subtitle": "Max Lemberger on Starting to Act and Model in His Late Sixties",
+ "guest": "Max Lemberger",
+ "guestShort": "Max",
+ "speakers": [
+  "Jay",
+  "Max Lemberger"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Max Lemberger saw Steve Reeves in Hercules as a kid and finally went after acting and modeling in his late sixties. Ageism in fashion, breaking family cycles, and how to stop listening to the Greek chorus in your head.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Actor & model",
+  "bio": "Max Eric Lemberger is an actor and model who began working in entertainment and fashion in his late sixties.",
+  "links": [
+   [
+    "Instagram",
+    "https://www.instagram.com/max.eric.lemberger/"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Max Eric Lemberger on Instagram",
+    "Max's modeling and acting work",
+    "https://www.instagram.com/max.eric.lemberger/"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "AGING STRONG",
+   "title": "The Ripped Grandpa: Shaun Hadsall on Fitness, Family, and Finding Purpose",
+   "url": "https://www.thetragedyacademy.com/the-ripped-grandpa-shaun-hadsall-on-fitness-family-and-finding-purpose/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "BODY & FASHION",
+   "title": "Janet Conroy-Quirk: National Plus Guide",
+   "url": "https://www.thetragedyacademy.com/janet-conroy-quirk-national-plus-guide/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "ACTING",
+   "title": "Amplifying Authenticity with Chuck Duran: Voice Acting, Rock Sugar, and Living Your Best Life",
+   "url": "https://www.thetragedyacademy.com/amplifying-authenticity-with-chuck-duran-voice-acting-rock-sugar-and-living-your-best-life/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
