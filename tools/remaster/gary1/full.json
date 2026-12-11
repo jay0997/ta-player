@@ -1,0 +1,69 @@
+{
+ "kit": {
+  "queue": 136,
+  "episode": "EP020",
+  "archiveId": "2985b523-013e-43d0-93cf-5a26a9b056de",
+  "oldPage": "https://www.thetragedyacademy.com/special-guest-gary-defranco-diversity-part-1/",
+  "gary": true,
+  "room": false,
+  "notes": "Gary is the guest (show notes + Jay introduces 'special guest Gary DeFranco' at 1:08), before he became co-host: gets the in-memoriam card. No guest links in the show notes, so links are empty. Part 2 is in 'more'.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 20,
+ "title": "Diversity, Part 1",
+ "subtitle": "Gary DeFranco on Culture, Creativity & Coming Up With Little",
+ "guest": "Gary DeFranco",
+ "guestShort": "Gary",
+ "speakers": [
+  "Jay",
+  "Gary DeFranco"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Before he was Jay's co-host, Gary DeFranco came to class as a guest. The Ultimate Fighter in a pandemic, Cleveland, Vegas, graffiti, Not Uranus, and why the best things get made when our differences get mashed together.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Executive producer · The Ultimate Fighter",
+  "bio": "Gary DeFranco's television work includes executive producing The Ultimate Fighter. He grew up in Cleveland and talks here about creative projects shaped by culture, humor and collaboration.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "PART 2",
+   "title": "Special Guest: Gary DeFranco - Diversity - Part 2",
+   "url": "https://www.thetragedyacademy.com/special-guest-gary-defranco-diversity-part-2/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "THE ULTIMATE FIGHTER",
+   "title": "Ultimate Fighter Kelvin Gastelum",
+   "url": "https://www.thetragedyacademy.com/ultimate-fighter-kelvin-gastelum/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "ART",
+   "title": "Ink and Integrity: Sam 'High Noon' Suarez on Tattooing Tales and Artistic Truths",
+   "url": "https://www.thetragedyacademy.com/ink-and-integrity-sam-high-noon-suarez-on-tattooing-tales-and-artistic-truths/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "FIGHTERS",
+   "title": "Artem Lobov - The Russian Hammer",
+   "url": "https://www.thetragedyacademy.com/artem-lobov-the-russian-hammer/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
