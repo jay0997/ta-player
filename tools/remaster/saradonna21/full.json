@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 171, "episode": "EP004", "archiveId": "4e3d6cba-242f-45f5-979c-8d8b7e1e9b5f",
+  "oldPage": "https://www.thetragedyacademy.com/sara-donna-everyone-needs-an-awkward-phase/",
+  "gary": false, "room": false,
+  "notes": "Solo Jay with Sara. Gary not on: show notes say Sara joins Jay Hicks, and Gary is not named or heard in the words. Speaker turns were hand-marked in the words pass and many Jay lines sit on Sara's track. No guest links in the current show notes, so the guest card and resources are empty. Her later return (EP068) leads the more list.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 4,
+ "title": "Everyone Needs an Awkward Phase",
+ "subtitle": "Pageants, Trapeze & Getting Comfortable With Your Weird",
+ "guest": "Sara Donna",
+ "guestShort": "Sara",
+ "speakers": ["Jay", "Sara Donna"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Sara Donna went from a small Michigan town to pageant stages, ring work and the trapeze, and she's glad she didn't peak in high school. Humility, funeral plans, and why being yourself is less work than keeping track of masks.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Pageants · ring work · trapeze",
+  "bio": "Sara Donna's work spans pageants, professional ring appearances and trapeze performance. She grew up in a small town in Michigan before finding her footing in Los Angeles.",
+  "links": []
+ },
+ "resources": {"links": []},
+ "more": [
+  {"tag": "SARA RETURNS", "title": "Sarah Donna - Like a cold Mcdonald's Sprite", "url": "https://www.thetragedyacademy.com/sarah-donna-like-a-cold-mcdonalds-sprite/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "AWKWARD YEARS", "title": "Special Guest - Demi Ramos - From 0 to 100 with the right attitude", "url": "https://www.thetragedyacademy.com/special-guest-demi-ramos-from-0-to-100-with-the-right-attitude/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "IN THE RING", "title": "The Power of Love and Wrestling: A Conversation with Ellie Neidhart", "url": "https://www.thetragedyacademy.com/the-power-of-love-and-wrestling-a-conversation-with-ellie-neidhart/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "BEING REAL", "title": "Kerri McKinney \"Perfectly Imperfect\"", "url": "https://www.thetragedyacademy.com/kerri-mckinney-perfectly-imperfect/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
