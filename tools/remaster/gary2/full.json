@@ -1,0 +1,69 @@
+{
+ "kit": {
+  "queue": 165,
+  "episode": "EP021",
+  "archiveId": "ab114f3e-bbe6-429c-af62-f6933651c14a",
+  "oldPage": "https://www.thetragedyacademy.com/special-guest-gary-defranco-diversity-part-2/",
+  "gary": true,
+  "room": false,
+  "notes": "Gary is the guest (show notes: 'Part 2 of his early guest conversation with Jay'; his is the guest track), before he became co-host: gets the in-memoriam card. Copy kept warm, no memorial wording. No guest links in the show notes, so links are empty. Part 1 is in 'more'.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 21,
+ "title": "Diversity, Part 2",
+ "subtitle": "Gary DeFranco on Growing Up Scrappy, Fighters & Making Your Own Art",
+ "guest": "Gary DeFranco",
+ "guestShort": "Gary",
+ "speakers": [
+  "Jay",
+  "Gary DeFranco"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Part 2 of Gary DeFranco's first visit to class, back when he came as a guest. No-label mystery cans, record labels that fought the internet, Max Glow MMA, and why a story about diversity can't be made by one guy alone.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Executive producer · Founder, Max Glow MMA",
+  "bio": "Gary DeFranco's television work includes executive producing The Ultimate Fighter. He started Max Glow MMA during the pandemic to help fighters with marketing and their public profile.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "PART 1",
+   "title": "Special Guest: Gary DeFranco - Diversity - Part 1",
+   "url": "https://www.thetragedyacademy.com/special-guest-gary-defranco-diversity-part-1/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "THE ULTIMATE FIGHTER",
+   "title": "Ultimate Fighter Kelvin Gastelum",
+   "url": "https://www.thetragedyacademy.com/ultimate-fighter-kelvin-gastelum/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "FIGHTERS",
+   "title": "Artem Lobov - The Russian Hammer",
+   "url": "https://www.thetragedyacademy.com/artem-lobov-the-russian-hammer/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "CREATIVITY",
+   "title": "Navigating Creativity and Adversity with Stephen V. Stone",
+   "url": "https://www.thetragedyacademy.com/navigating-creativity-and-adversity-with-stephen-v-stone/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
