@@ -1,0 +1,75 @@
+{
+ "kit": {
+  "queue": 142,
+  "episode": "EP157",
+  "archiveId": "84df9c64-7c1e-4a11-ac8e-a04bb13ff34f",
+  "oldPage": "https://www.thetragedyacademy.com/the-healing-potential-of-stem-cells-a-journey-into-regenerative-medicine-and-neurodiversity/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Dr. Weiss only. Gary no: the episode text says Dr. Weiss joins Jay, and at 13:36 Jay mentions 'my other co-host... Gary' who lives in Vegas and is on sometimes, so he's not on this one. Separate Riverside tracks, so two speakers. No guest links in the show notes (the clinic site he says aloud is not on the page, so left out); the one resource is the FDA patient-information link the show notes carry as medical context. Lessons and copy avoid treatment or cure claims.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 157,
+ "title": "The Healing Potential of Stem Cells",
+ "subtitle": "Regenerative Medicine, Neurodiversity & a Father's Search",
+ "guest": "Dr. Eric Weiss",
+ "guestShort": "Eric",
+ "speakers": [
+  "Jay",
+  "Dr. Eric Weiss"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Dr. Eric Weiss went from surgeon to regenerative medicine because of one person: his son Marston. A father's search, a family that wrote down what worked and what didn't, and Jay's questions about neurodiversity and where AI fits in.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Physician · Founder, North Florida Stem Cell Clinic",
+  "bio": "Dr. Eric Weiss is a physician, founder of North Florida Stem Cell Clinic, and co-author of Educating Marston.",
+  "links": []
+ },
+ "resources": {
+  "links": [
+   [
+    "FDA patient information",
+    "What to know about regenerative medicine therapies",
+    "https://www.fda.gov/vaccines-blood-biologics/consumers-biologics/important-patient-and-consumer-information-about-regenerative-medicine-therapies"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "AUTISM",
+   "title": "Sasha Rogers on Self-Discovery, Authenticity, and Parenting a Child with Autism",
+   "url": "https://www.thetragedyacademy.com/sasha-rogers-on-self-discovery-authenticity-and-parenting-a-child-with-autism/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "NEURODIVERSITY",
+   "title": "Embracing ADHD: A Journey of Authenticity and Self-Discovery",
+   "url": "https://www.thetragedyacademy.com/embracing-adhd-a-journey-of-authenticity-and-self-discovery/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "BRAIN INJURY",
+   "title": "UFC Fighter Vince Murdock | Fighting through a traumatic brain disorder",
+   "url": "https://www.thetragedyacademy.com/ufc-fighter-vince-murdock-fighting-through-a-traumatic-brain-disorder/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "ADVOCACY & AI",
+   "title": "Jessica Baladad: How Self-Advocacy & AI are Revolutionizing Breast Cancer Awareness",
+   "url": "https://www.thetragedyacademy.com/jessica-baladad-how-self-advocacy-ai-are-revolutionizing-breast-cancer-awareness/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
