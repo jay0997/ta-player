@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 128, "episode": "EP063", "archiveId": "7e9af5d0-c22a-4192-aec7-257d5479ecfd",
+  "oldPage": "https://www.thetragedyacademy.com/ultimate-fighter-kelvin-gastelum/",
+  "gary": true, "room": false,
+  "notes": "Jay and Gary with Kelvin. Gary decided yes: show notes say Kelvin 'joins Jay and Gary' and Gary's history with him, and in the words Jay hands Gary the intro ('Gary, you want to introduce your guest today?') and Kelvin says 'like Gary said'. Speaker split is hand-marked and bleeds a little (some host lines sit on the G track). Two guest links from the show notes: website and Instagram.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 63,
+ "title": "Comfortable in the Fire",
+ "subtitle": "Ultimate Fighter Kelvin Gastelum on Preparation, Losses & Bouncing Back",
+ "guest": "Kelvin Gastelum",
+ "guestShort": "Kelvin",
+ "speakers": ["Jay", "Kelvin Gastelum"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Kelvin Gastelum won The Ultimate Fighter as the youngest guy in the house, and Gary's known him ever since. Getting comfortable in the fire, confidence that comes from preparation, the mom behind it all, and digging deep to come back after a loss.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "UFC fighter · Winner, The Ultimate Fighter 17",
+  "bio": "Kelvin Gastelum is a professional mixed martial artist and the winner of The Ultimate Fighter Season 17.",
+  "links": [["Website", "https://kelvingastelum.com/"], ["Instagram", "https://www.instagram.com/kgastelum/"]]
+ },
+ "resources": {"links": [["Kelvin Gastelum", "Kelvin's official site", "https://kelvingastelum.com/"], ["Kelvin Gastelum on Instagram", "Follow Kelvin", "https://www.instagram.com/kgastelum/"]]},
+ "more": [
+  {"tag": "FIGHTING", "title": "Artem Lobov - The Russian Hammer", "url": "https://www.thetragedyacademy.com/artem-lobov-the-russian-hammer/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "THE ULTIMATE FIGHTER", "title": "Fighter's Philosophy: How Bobby Maximus Knocks Out Fear with Kindness", "url": "https://www.thetragedyacademy.com/fighters-philosophy-how-bobby-maximus-knocks-out-fear-with-kindness/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "COMEBACKS", "title": "UFC Fighter Vince Murdock | Fighting through a traumatic brain disorder", "url": "https://www.thetragedyacademy.com/ufc-fighter-vince-murdock-fighting-through-a-traumatic-brain-disorder/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "MMA", "title": "Dan Lambert - American Top Team & AEW", "url": "https://www.thetragedyacademy.com/dan-lambert-american-top-team-aew/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
