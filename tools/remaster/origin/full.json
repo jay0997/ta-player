@@ -1,0 +1,63 @@
+{
+ "kit": {
+  "queue": 151,
+  "episode": "EP075",
+  "archiveId": "2beb6371-b718-4e39-8e59-f21527076fbe",
+  "oldPage": "https://www.thetragedyacademy.com/jay-the-origin-story/",
+  "gary": true,
+  "room": false,
+  "notes": "Gary hosts and Jay is the guest: the episode text says Gary takes the interviewer's chair, and Jay opens with 'Gary is in the chair today'. Gets the in-memoriam card. Speaker turns were hand-marked with Gary on the host track, so speakers are Gary / Jay Hicks (flipped from the usual Jay / guest, matching the archive data). No links in the show notes. Ends on a Podpage ad read, left alone.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 75,
+ "title": "The Origin Story",
+ "subtitle": "Gary Turns the Questions on Jay",
+ "guest": "Jay Hicks",
+ "guestShort": "Jay",
+ "speakers": [
+  "Gary",
+  "Jay Hicks"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Gary takes the chair and turns the questions on Jay. Golden handcuffs, panic attacks in a corporate suit, how The Tragedy Academy started, and why the real story is rarely the one people know you for.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Creator & host, The Tragedy Academy",
+  "bio": "Jay Hicks is the creator and host of The Tragedy Academy. He left a corporate career to build the show, and Gary DeFranco joined him as co-host.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "GARY",
+   "title": "Special Guest: Gary DeFranco - Diversity - Part 1",
+   "url": "https://www.thetragedyacademy.com/special-guest-gary-defranco-diversity-part-1/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "WHERE IT STARTED",
+   "title": "The Tragedy Academy - Embracing Life's Lessons Through Tragedy and Triumph",
+   "url": "https://www.thetragedyacademy.com/the-tragedy-academy-embracing-lifes-lessons-through-tragedy-and-triumph/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "DETENTION",
+   "title": "Detention - What does a bear do in a locker room for five days?",
+   "url": "https://www.thetragedyacademy.com/detention-what-does-a-bear-do-in-a-locker-room-for-five-days/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
