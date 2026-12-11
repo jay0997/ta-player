@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 130, "episode": "EP051", "archiveId": "473d42a1-5b12-4abf-8638-fd823123c64f",
+  "oldPage": "https://www.thetragedyacademy.com/ink-and-integrity-sam-high-noon-suarez-on-tattooing-tales-and-artistic-truths/",
+  "gary": true, "room": false,
+  "notes": "Jay and Gary with Sam. Gary decided yes: show notes say Sam 'joins Jay and Gary', and in the words Jay opens with 'today I am joined by my co-host Gary', live from an Airbnb in the California desert. Speaker split is hand-marked and bleeds (many host lines sit on the G track). No links in the show notes, so guest links and resources are empty.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 51,
+ "title": "Ink and Integrity",
+ "subtitle": "Sam 'High Noon' Suarez on Tattooing Tales & Artistic Truths",
+ "guest": "Sam Suarez",
+ "guestShort": "Sam",
+ "speakers": ["Jay", "Sam Suarez"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Sam 'High Noon' Suarez has tattooed everybody from a kid fresh out of jail to an eighteen-year-old on her birthday. Why skin is the most personal canvas there is, the sack of masks we all carry, a lost bet involving half a pizza, and the comic books that taught him to read.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Tattoo artist · Actor · Musician",
+  "bio": "Sam Suarez, also known as High Noon, is a tattoo artist, actor and musician. He appeared on Tattoo Nightmares Miami and brings his visual-art background into his work on screen and in music.",
+  "links": []
+ },
+ "resources": {"links": []},
+ "more": [
+  {"tag": "ART & SUPERHEROES", "title": "Finding Self-Discovery Through Art and Superheroes with Christian Valera", "url": "https://www.thetragedyacademy.com/finding-self-discovery-through-art-and-superheroes-with-christian-valera/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "ART", "title": "Unveiling Synesthesia: Heather Eck's Artistic Journey", "url": "https://www.thetragedyacademy.com/unveiling-synesthesia-heather-ecks-artistic-journey/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "MASKS", "title": "Unveiling the Masks: An Exploration of Personal Authenticity with Jisun Sunny Fisher, Ph.D.", "url": "https://www.thetragedyacademy.com/unveiling-the-masks-an-exploration-of-personal-authenticity-with-jisun-sunny-fisher-phd/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "DETENTION", "title": "Detention Diaries: Rule-Breaking, Rental Wrecks, and Retro Beats", "url": "https://www.thetragedyacademy.com/detention-diaries-rule-breaking-rental-wrecks-and-retro-beats/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
