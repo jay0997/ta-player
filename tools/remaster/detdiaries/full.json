@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 129, "episode": "EP052", "archiveId": "db484e1f-bdf5-4621-b0b9-0415805c058a",
+  "oldPage": "https://www.thetragedyacademy.com/detention-diaries-rule-breaking-rental-wrecks-and-retro-beats/",
+  "gary": true, "room": true,
+  "notes": "First Detention: Jay and Gary only, no guest. Gary decided yes (queue flag GARY): the episode text says it 'features Jay Hicks and Gary DeFranco', and in the words Gary is named on air (Street Outlaws executive producer, 'don't listen to Gary'). One mixed track, so words run in 'the room' mode. Comedy first; four light lessons. No guest links in the show notes (guest-free format), so links and resources are empty.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 52,
+ "title": "Detention Diaries",
+ "subtitle": "Rule-Breaking, Rental Wrecks & Retro Beats",
+ "guest": "Jay Hicks & Gary DeFranco",
+ "guestShort": "Jay & Gary",
+ "speakers": ["The room", "The room"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "The very first Detention: just Jay and Gary and an open mic. FM radio and lunch-money mixtapes, a Teddy Ruxpin with the wrong soundtrack, a finger, a needle and one very confident ER nurse, and a rental car that came back with stories.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Detention · Jay & Gary",
+  "bio": "Detention is The Tragedy Academy's loose, guest-free conversation format. This installment features Jay Hicks and Gary DeFranco.",
+  "links": []
+ },
+ "resources": {"links": []},
+ "more": [
+  {"tag": "DETENTION", "title": "Detention Episode! Exploring New Live Formats and Fun Conversations", "url": "https://www.thetragedyacademy.com/detention-episode-exploring-new-live-formats-and-fun-conversations/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "DETENTION", "title": "Detention Episode: Would you smoke Willie Nelson's Braid?", "url": "https://www.thetragedyacademy.com/detention-episode-would-you-smoke-willie-nelsons-braid/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "FLORIDA", "title": "Pirate Broadcast: Tragedy Academy Hijacks Florida Men on Florida Man", "url": "https://www.thetragedyacademy.com/pirate-broadcast-tragedy-academy-hijacks-florida-men-on-florida-man/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "ART", "title": "Ink and Integrity: Sam 'High Noon' Suarez on Tattooing Tales and Artistic Truths", "url": "https://www.thetragedyacademy.com/ink-and-integrity-sam-high-noon-suarez-on-tattooing-tales-and-artistic-truths/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
