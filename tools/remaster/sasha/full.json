@@ -1,0 +1,69 @@
+{
+ "kit": {
+  "queue": 124,
+  "episode": "EP085",
+  "archiveId": "bdb52b13-62cf-4810-a2f3-6793711b129b",
+  "oldPage": "https://www.thetragedyacademy.com/sasha-rogers-on-self-discovery-authenticity-and-parenting-a-child-with-autism/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Sasha only: show notes say Sasha joins Jay, Gary is never addressed or heard, and the archive meta lists Jay as the only host. No guest links: the show notes give only her Instagram handle (@Sasha_FitCounselor) and Facebook name as text, no URLs, so links stay empty until verified ones are added.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 85,
+ "title": "Sasha Rogers",
+ "subtitle": "Self-Discovery, Authenticity & Parenting a Child with Autism",
+ "guest": "Sasha Rogers",
+ "guestShort": "Sasha",
+ "speakers": [
+  "Jay",
+  "Sasha Rogers"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Sasha Rogers walked away from a high-pressure corporate job, went all in on herself, and started talking openly about her son's autism. Emotions you rent instead of own, screwing up as a parent, and creating your own normal.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Coach · Former Mental Health & Substance-Use Counselor",
+  "bio": "Sasha Rogers is a coach with a background in mental health and substance-use counseling. Her work brings together fitness, wellness and the beliefs and pressures that shape daily life.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "PARENTING",
+   "title": "Enhancing Parental Guidance: Building Strong Identities in Children with M. Aurelias Higgs",
+   "url": "https://www.thetragedyacademy.com/enhancing-parental-guidance-building-strong-identities-in-children-with-m-aurelias-higgs/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MOTHERHOOD",
+   "title": "Heather Jess - Momma Squad",
+   "url": "https://www.thetragedyacademy.com/heather-jess-momma-squad/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "EMOTIONS",
+   "title": "Finding Calm Amidst Chaos with Ann Swanson",
+   "url": "https://www.thetragedyacademy.com/finding-calm-amidst-chaos-with-ann-swanson/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "NEURODIVERSITY",
+   "title": "Embracing ADHD: A Journey of Authenticity and Self-Discovery",
+   "url": "https://www.thetragedyacademy.com/embracing-adhd-a-journey-of-authenticity-and-self-discovery/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
