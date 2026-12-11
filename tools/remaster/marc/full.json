@@ -1,0 +1,80 @@
+{
+ "kit": {
+  "queue": 143,
+  "episode": "EP146",
+  "archiveId": "dc163e81-c825-4836-9baa-a49ad69aa5b3",
+  "oldPage": "https://www.thetragedyacademy.com/harnessing-positive-psychology-a-discussion-on-take-two-minutes-with-marc-s-fussell/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Marc only. Gary is off: the episode text says Marc joins Jay, and Gary is never heard or mentioned in the words. Two tracks with speaker data. One link, Take Two Minutes, from the show notes (Marc also says the site out loud at 53:21).",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 146,
+ "title": "Take Two Minutes",
+ "subtitle": "Harnessing Positive Psychology",
+ "guest": "Marc S. Fussell",
+ "guestShort": "Marc",
+ "speakers": [
+  "Jay",
+  "Marc S. Fussell"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Marc S. Fussell started texting one person something positive every day at noon, until a stranger in a juice store told him he got the messages too. Take Two Minutes, gratitude, breath, sleep, and why the demon you keep facing might be one you're whistling for.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Founder, Take Two Minutes",
+  "bio": "Marc S. Fussell is the founder of Take Two Minutes, a nonprofit offering activities focused on gratitude, reflection and mental well-being. He brings an information-technology background to the project.",
+  "links": [
+   [
+    "Take Two Minutes",
+    "https://www.taketwominutes.org"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Take Two Minutes",
+    "Gratitude, reflection and well-being, two minutes at a time",
+    "https://www.taketwominutes.org"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "MINDFULNESS",
+   "title": "Finding Calm Amidst Chaos with Ann Swanson",
+   "url": "https://www.thetragedyacademy.com/finding-calm-amidst-chaos-with-ann-swanson/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "SELF-AWARENESS",
+   "title": "The Power of Self-Awareness: Being Present and Non-Judgmental with AmiLynne Carroll",
+   "url": "https://www.thetragedyacademy.com/the-power-of-self-awareness-being-present-and-non-judgmental-with-amilynne-carroll/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "HEALING",
+   "title": "Sound as a Path to Healing with Jeralyn Glass",
+   "url": "https://www.thetragedyacademy.com/sound-as-a-path-to-healing-with-jeralyn-glass/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MENTAL HEALTH",
+   "title": "Daniel Maigler on Mental Health, Emotional Support Animals, and Authenticity",
+   "url": "https://www.thetragedyacademy.com/daniel-maigler-on-mental-health-emotional-support-animals-and-authenticity/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
