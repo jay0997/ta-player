@@ -1,0 +1,83 @@
+{
+ "kit": {
+  "queue": 149,
+  "episode": "EP097",
+  "archiveId": "357d1b2d-eb24-4f07-9c5f-d8a5af3bb87d",
+  "oldPage": "https://www.thetragedyacademy.com/embracing-authenticity-and-finding-strength-in-adversity-with-jon-katz/",
+  "gary": true,
+  "room": false,
+  "notes": "Gary co-hosts: the episode text says Jon 'joins Jay and Gary', and in the words Jay says 'I wanna give Gary a chance to talk' (28:34) and Jon answers Gary by name; gets the in-memoriam card. Speaker turns were hand-marked, so not room mode. Links are Jon's Instagram and YouTube from the show notes. Jon's suicide framing and the substance talk are kept out of the lessons; the page notes carry a substance use and suicidal thoughts note.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 97,
+ "title": "Embracing Authenticity",
+ "subtitle": "Jon Katz on Finding Strength in Adversity",
+ "guest": "Jon Katz",
+ "guestShort": "Jon",
+ "speakers": [
+  "Jay",
+  "Jon Katz"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Jon Katz lost his apartment to a fire and called it a gift. He sits down with Jay and Gary to talk about twenty years of dodging his own pain, the habits that got him out, and rescuing food in New York City.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Coach · NYC Foodways",
+  "bio": "Jon Katz is a New York City coach and the creator behind NYC Foodways. He helped start a food-rescue project and coaches people on habits and their relationship with food.",
+  "links": [
+   [
+    "Instagram",
+    "https://www.instagram.com/nycfoodways/"
+   ],
+   [
+    "YouTube",
+    "https://www.youtube.com/nycfoodways"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "NYC Foodways on Instagram",
+    "Follow Jon's work",
+    "https://www.instagram.com/nycfoodways/"
+   ],
+   [
+    "NYC Foodways on YouTube",
+    "Jon's videos",
+    "https://www.youtube.com/nycfoodways"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "RECOVERY",
+   "title": "Recovered On Purpose: From Addiction to a Life of Purpose with Adam Gunton",
+   "url": "https://www.thetragedyacademy.com/recovered-on-purpose-from-addiction-to-a-life-of-purpose-with-adam-gunton/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "ALCOHOL",
+   "title": "From Wine Culture to Wake-Up Call: Jenn's Realignment",
+   "url": "https://www.thetragedyacademy.com/from-wine-culture-to-wake-up-call-jenns-realignment/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "FITNESS",
+   "title": "The Ripped Grandpa: Shaun Hadsall on Fitness, Family, and Finding Purpose",
+   "url": "https://www.thetragedyacademy.com/the-ripped-grandpa-shaun-hadsall-on-fitness-family-and-finding-purpose/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
