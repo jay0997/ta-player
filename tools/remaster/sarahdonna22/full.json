@@ -1,0 +1,89 @@
+{
+ "kit": {
+  "queue": 127,
+  "episode": "EP068",
+  "archiveId": "f8083a6e-b75e-4d13-8f4c-6c5ae0504eeb",
+  "oldPage": "https://www.thetragedyacademy.com/sarah-donna-like-a-cold-mcdonalds-sprite/",
+  "gary": true,
+  "room": false,
+  "notes": "Gary co-hosts: show notes say Sarah joins Jay and Gary, Gary is addressed at 2:46 and 31:22; gets the in-memoriam card. Comedy hangout, so lessons are light. Archive turns are coarse auto-turns and the guest side carries Gary (and some host lines) as well as Sarah; room left false because the archive has two speaker tracks, but consider room mode at release. Two guest links from the show notes: website and Instagram.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 68,
+ "title": "Like a Cold McDonald's Sprite",
+ "subtitle": "Sarah Donna Returns",
+ "guest": "Sarah Donna",
+ "guestShort": "Sarah",
+ "speakers": [
+  "Jay",
+  "Sarah Donna"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Returning guest Sarah Donna hangs out with Jay and Gary over a Bloody Mary with grilled cheese in it. Cold showers, the case for the bidet, forgotten subscriptions, rescue cats and Spirit Airlines. No filter, just friends.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Performer · Model, Actor & Trapeze Artist",
+  "bio": "Sarah Donna is a performer and returning Tragedy Academy guest whose work includes modeling, acting and trapeze performance.",
+  "links": [
+   [
+    "Website",
+    "https://www.sarahdonna.net/"
+   ],
+   [
+    "Instagram",
+    "https://www.instagram.com/sarahdonna._/"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Sarah Donna",
+    "Sarah's website",
+    "https://www.sarahdonna.net/"
+   ],
+   [
+    "Sarah on Instagram",
+    "Follow Sarah",
+    "https://www.instagram.com/sarahdonna._/"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "RETURNING GUEST",
+   "title": "Sara Donna: Everyone Needs an Awkward Phase",
+   "url": "https://www.thetragedyacademy.com/sara-donna-everyone-needs-an-awkward-phase/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "DETENTION",
+   "title": "Detention Episode: Would you smoke Willie Nelson's Braid?",
+   "url": "https://www.thetragedyacademy.com/detention-episode-would-you-smoke-willie-nelsons-braid/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "FIGHTERS",
+   "title": "Detention Episode: Professional Fighter Pearl Gonzalez - The Slappening",
+   "url": "https://www.thetragedyacademy.com/detention-episode-professional-fighter-pearl-gonzalez-the-slappening/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "HANGOUT",
+   "title": "Detention Diaries: Rule-Breaking, Rental Wrecks, and Retro Beats",
+   "url": "https://www.thetragedyacademy.com/detention-diaries-rule-breaking-rental-wrecks-and-retro-beats/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
