@@ -1,0 +1,74 @@
+{
+ "kit": {
+  "queue": 175,
+  "episode": "EP062",
+  "archiveId": "40c7d63f-139c-44ec-955d-8c4df3d1cad6",
+  "oldPage": "https://www.thetragedyacademy.com/mike-talerico-skydiving/",
+  "gary": false,
+  "room": false,
+  "notes": "Solo Jay. No Gary: Jay opens alone ('My name is Jay') and only mentions Gary in passing near the end (51:45, 'Gary actually said that he's thinking about skydiving'); archive meta lists Jay/Gary host labels but no Gary voice is heard. Speaker turns in the archive are coarse (some Jay lines sit on the guest track). No guest links; two resources (USPA, Skydive City) from the show notes, both also named in the words.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 62,
+ "title": "Skydiving",
+ "subtitle": "2,900 Jumps and the Sudden Stop at the End",
+ "guest": "Mike Talerico",
+ "guestShort": "Mike",
+ "speakers": [
+  "Jay",
+  "Mike Talerico"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Mike Talerico has more than 2,900 jumps and one round-parachute ride that ended in power lines. Competition skydiving, checking your gear, sixty seconds of freefall, and why you shouldn't overthink your first jump.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Competitive skydiver",
+  "bio": "Mike Talerico is a competitive skydiver who had completed more than 2,900 jumps at the time of this conversation.",
+  "links": []
+ },
+ "resources": {
+  "links": [
+   [
+    "United States Parachute Association",
+    "Find a drop zone and learn about licensing",
+    "https://uspa.org/"
+   ],
+   [
+    "Skydive City, Zephyrhills",
+    "Mike's home drop zone",
+    "https://www.skydivecity.com/"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "FEAR",
+   "title": "Birgitta Visser - The Fear Response",
+   "url": "https://www.thetragedyacademy.com/birgitta-visser-the-fear-response/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "ADVENTURE",
+   "title": "The Florida Bushman's Journey: Finding Joy in Every Scare",
+   "url": "https://www.thetragedyacademy.com/the-florida-bushmans-journey-finding-joy-in-every-scare/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "LIMITS",
+   "title": "Matt Dawson on Authenticity, Fear, and Life Beyond World Records",
+   "url": "https://www.thetragedyacademy.com/matt-dawson-on-authenticity-fear-and-life-beyond-world-records/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
