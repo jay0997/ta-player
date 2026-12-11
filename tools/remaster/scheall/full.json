@@ -1,0 +1,69 @@
+{
+ "kit": {
+  "queue": 158,
+  "episode": "EP047",
+  "archiveId": "980746c3-f7d5-4826-90c7-c024307c4c4f",
+  "oldPage": "https://www.thetragedyacademy.com/matthew-scheall-the-battle-of-the-inner-critic/",
+  "gary": true,
+  "room": false,
+  "notes": "Gary is on (queue flag gary?; episode text says Matthew 'joins Jay and Gary in the studio', and Matthew says 'Gary and I share' near 81:10): gets the in-memoriam card. Two tracks (Jay / guest side), so normal speakers; Gary's voice may sit on either track. No links in the show notes, so guest card and resources are empty. Song lyrics (63:30-65:15) and profanity kept out of the lessons.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 47,
+ "title": "The Battle of the Inner Critic",
+ "subtitle": "Hip-Hop, Faith & Letting People Hear the Work",
+ "guest": "Matthew Scheall",
+ "guestShort": "Matthew",
+ "speakers": [
+  "Jay",
+  "Matthew Scheall"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Matthew Scheall wrote verses for years before he let anybody hear them. He sits down with Jay and Gary to talk about the voice that says it's not good enough, the friends who pushed him anyway, and why you have to love the digging, not just the gold.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Rapper & hip-hop artist",
+  "bio": "Matthew Scheall is a Florida rapper and hip-hop artist whose music draws on his faith and personal experience.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "MUSIC",
+   "title": "The Power of Vulnerability: Zain of Aftersound Gets Real About Making Music",
+   "url": "https://www.thetragedyacademy.com/the-power-of-vulnerability-zain-of-aftersound-gets-real-about-making-music/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "CREATIVITY",
+   "title": "Dallas Fueston: Creativity, Inspiration, and Relationships — Part 1",
+   "url": "https://www.thetragedyacademy.com/dallas-fueston-creativity-inspiration-and-relationships-part-1/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MUSIC & HEALING",
+   "title": "Unraveling the Healing Power of Music with Emma G",
+   "url": "https://www.thetragedyacademy.com/unraveling-the-healing-power-of-music-with-emma-g/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "SELF-WORTH",
+   "title": "Kerri McKinney: Perfectly Imperfect",
+   "url": "https://www.thetragedyacademy.com/kerri-mckinney-perfectly-imperfect/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
