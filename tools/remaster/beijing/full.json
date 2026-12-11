@@ -1,0 +1,89 @@
+{
+ "kit": {
+  "queue": 123,
+  "episode": "EP086",
+  "archiveId": "fdf82019-61ad-44c5-8df4-edad3ea0a07b",
+  "oldPage": "https://www.thetragedyacademy.com/from-detainment-to-domination-the-incredible-story-of-surviving-14-days-in-beijing-prison/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Chancellor only. Show notes say Chancellor joins Jay, and at 44:13 Jay says Gary read the book but isn't available, so he's not on (archive meta lists Gary as a host label by default). Two guest links from the show notes: website and Instagram.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 86,
+ "title": "From Detainment to Domination",
+ "subtitle": "Surviving 14 Days in a Beijing Prison",
+ "guest": "Chancellor K. Jackson",
+ "guestShort": "Chancellor",
+ "speakers": [
+  "Jay",
+  "Chancellor K. Jackson"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Chancellor K. Jackson went to Beijing to teach English and came home with 14 days in detention and a book to write. Taking the L, turning it into your own story, and why the onus is on us to keep handing out keys.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Author · Educator · Football Coach",
+  "bio": "Chancellor K. Jackson is an author, educator, football coach and entrepreneur. His book 14 Days in Beijing recounts his detention in China, and he helps aspiring authors through the writing and publishing process.",
+  "links": [
+   [
+    "Website",
+    "https://www.chancellorkjackson.com/"
+   ],
+   [
+    "Instagram",
+    "https://www.instagram.com/korlehj/"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Chancellor K. Jackson",
+    "Books, interviews and author coaching",
+    "https://www.chancellorkjackson.com/"
+   ],
+   [
+    "Chancellor on Instagram",
+    "Follow Chancellor",
+    "https://www.instagram.com/korlehj/"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "PRISON",
+   "title": "Breaking Down the Walls: A Candid Conversation About the Prison System and Medical Negligence",
+   "url": "https://www.thetragedyacademy.com/breaking-down-the-walls-a-candid-conversation-about-the-prison-system-and-medical-negligence/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "WRITING",
+   "title": "Embracing Authenticity in Writing with Meg Calvin",
+   "url": "https://www.thetragedyacademy.com/embracing-authenticity-in-writing-with-meg-calvin/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "SPORTS & STARTING OVER",
+   "title": "An Immigrant's Journey: From Basketball Star in Colombia to Street Baller in NYC",
+   "url": "https://www.thetragedyacademy.com/an-immigrants-journey-from-basketball-star-in-colombia-to-street-baller-in-nyc/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "TEACHING",
+   "title": "Transforming Teenage Lives: A Conversation with Austin Davis",
+   "url": "https://www.thetragedyacademy.com/transforming-teenage-lives-a-conversation-with-austin-davis/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
