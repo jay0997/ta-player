@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 132, "episode": "EP037", "archiveId": "26e809d2-073f-44ee-b85f-941e78886b1e",
+  "oldPage": "https://www.thetragedyacademy.com/special-guest-dee-mcb-compassion-fatigue/",
+  "gary": false, "room": false,
+  "notes": "Solo Jay with Dee. Gary decided no: show notes say Dee 'joins Jay' and this page's footer reads 'Hosted by Jay Hicks' only; Jay's intro is 'today I am joined by Dee McBee' and Gary is never named or heard. Speaker split is hand-marked and bleeds (many of Jay's lines sit on the G track). No links: the show notes give only Instagram and TikTok handles (@thedeemcb, @deemcb) with no URLs, so guest links and resources are empty. Show notes carry a note on animal death and euthanasia.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 37,
+ "title": "Compassion Fatigue",
+ "subtitle": "Dee McB on Animal Care, ADHD & Being Everybody's Caretaker",
+ "guest": "Dee McB",
+ "guestShort": "Dee",
+ "speakers": ["Jay", "Dee McB"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Former zookeeper Dee McB spent years bonding with animals and then saying goodbye to them. Compassion fatigue, ADHD hiding behind good grades, boba drive-bys for friends who need it, great apes with screwdrivers, and one vampire bat Jay will never forgive.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Former zookeeper · Animal-care worker",
+  "bio": "Dee McB is a former zookeeper and animal-care worker. She shares her experience with animals, ADHD and the emotional demands of caring for others.",
+  "links": []
+ },
+ "resources": {"links": []},
+ "more": [
+  {"tag": "CAREGIVERS", "title": "Harnessing Intuition in Nursing with Jennifer Johnson", "url": "https://www.thetragedyacademy.com/harnessing-intuition-in-nursing-with-jennifer-johnson/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "ANIMALS", "title": "Daniel Maigler on Mental Health, Emotional Support Animals, and Authenticity", "url": "https://www.thetragedyacademy.com/daniel-maigler-on-mental-health-emotional-support-animals-and-authenticity/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "ADHD", "title": "Embracing ADHD: A Journey of Authenticity and Self-Discovery", "url": "https://www.thetragedyacademy.com/embracing-adhd-a-journey-of-authenticity-and-self-discovery/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "GRIEF", "title": "Navigating the Grief of Losing Both Parents with Aliza Sherman", "url": "https://www.thetragedyacademy.com/navigating-the-grief-of-losing-both-parents-with-aliza-sherman/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
