@@ -1,0 +1,92 @@
+{
+ "kit": {
+  "queue": 157,
+  "episode": "EP056",
+  "archiveId": "c8d560d3-f770-46ec-84e4-81dc6358d78d",
+  "oldPage": "https://www.thetragedyacademy.com/sip-the-motivational-kid-deandre-smith/",
+  "gary": true,
+  "room": false,
+  "notes": "Jay, Gary and Deandre in studio. Gary on: show notes say 'joins Jay and Gary', and Jay opens with 'Got Gary in studio' (1:07). Links are the three from the show notes. Graphic details of the killings, names in the case, and the whiskey/coffee tangents kept out of the copy and lessons.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 56,
+ "title": "Sip the Motivational Kid",
+ "subtitle": "Grief, Family & Choosing What Comes Next",
+ "guest": "Deandre Smith",
+ "guestShort": "Deandre",
+ "speakers": [
+  "Jay",
+  "Deandre Smith"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "In 2018 Deandre “Sip the Kid” Smith lost his brother, his mother and his grandmother within months. He chose his kids over revenge, and turned that pain into a message about how you spend your time and who you're making room to become.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Actor & Motivational Speaker",
+  "bio": "Deandre Smith, also known as Sip the Kid, is an actor and motivational speaker who shares lessons from his life, family, and experience with loss.",
+  "links": [
+   [
+    "Instagram",
+    "https://www.instagram.com/sipthekid/"
+   ],
+   [
+    "TikTok",
+    "https://www.tiktok.com/@sipthemotivationalkid"
+   ],
+   [
+    "YouTube",
+    "https://youtube.com/c/SipTheMotivationalKid"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Sip the Kid on Instagram",
+    "Follow Deandre",
+    "https://www.instagram.com/sipthekid/"
+   ],
+   [
+    "Sip the Motivational Kid on TikTok",
+    "Deandre's short videos",
+    "https://www.tiktok.com/@sipthemotivationalkid"
+   ],
+   [
+    "Sip the Motivational Kid on YouTube",
+    "Deandre's channel",
+    "https://youtube.com/c/SipTheMotivationalKid"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "GRIEF",
+   "title": "Navigating the Grief of Losing Both Parents with Aliza Sherman",
+   "url": "https://www.thetragedyacademy.com/navigating-the-grief-of-losing-both-parents-with-aliza-sherman/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "FATHERHOOD",
+   "title": "Overcoming Obstacles and Self-Discovery as a Single Father: A Conversation with Kent Lawlor",
+   "url": "https://www.thetragedyacademy.com/overcoming-obstacles-and-self-discovery-as-a-single-father-a-conversation-with-kent-lawlor/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "OVERCOMING TRAGEDY",
+   "title": "The Path to Overcoming Tragedy: Lessons from Joe Legolvan",
+   "url": "https://www.thetragedyacademy.com/the-path-to-overcoming-tragedy-lessons-from-joe-legolvan/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
