@@ -1,0 +1,31 @@
+{
+ "kit": {
+  "queue": 169, "episode": "EP015", "archiveId": "48285f56-5c3a-4e7f-a245-de3b38446492",
+  "oldPage": "https://www.thetragedyacademy.com/special-guest-lucas-hill-the-spirit-molecule/",
+  "gary": false, "room": false,
+  "notes": "Solo Jay with Lucas. Gary not on: show notes say Lucas joins Jay Hicks, and Gary is not named or heard in the words. Speaker turns were hand-marked in the words pass and a few lines sit on the wrong track. Link is the Instagram from the current show notes. Lessons stay on slowing down and self-worth, not the drug itself.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 15,
+ "title": "The Spirit Molecule",
+ "subtitle": "Slowing Down, Letting Go & Owning Your Worth",
+ "guest": "Lucas Hill",
+ "guestShort": "Lucas",
+ "speakers": ["Jay", "Lucas Hill"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "The pandemic pause showed Lucas Hill the loop he'd been running in, and a 5-MeO-DMT ceremony turned it inside out. What he brought back is simple: stop handing your worth to everybody else.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Personal trainer",
+  "bio": "Lucas Hill is a personal trainer with an interest in consciousness and self-exploration. He shares his own experiences and the questions they raised about identity, intuition and self-worth.",
+  "links": [["Instagram", "https://www.instagram.com/sirlucskywalker/"]]
+ },
+ "resources": {"links": [["Lucas Hill on Instagram", "Connect with Lucas", "https://www.instagram.com/sirlucskywalker/"]]},
+ "more": [
+  {"tag": "PSYCHEDELICS", "title": "Transformations Through Psychedelics: Adam Butler's Journey", "url": "https://www.thetragedyacademy.com/transformations-through-psychedelics-adam-butlers-journey/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "MENTAL WELLNESS", "title": "Exploring Psychedelics and Mental Wellness with Matt Zemon", "url": "https://www.thetragedyacademy.com/exploring-psychedelics-and-mental-wellness-with-matt-zemon/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "PLANT MEDICINE", "title": "Inside the Magic Mushroom with Special Guest Rev. Gabriel Castillo", "url": "https://www.thetragedyacademy.com/inside-the-magic-mushroom-with-special-guest-rev-gabriel-castillo/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "CONSCIOUSNESS", "title": "Creativity, Consciousness & the Breath Between: A Conversation with Leo Marrs", "url": "https://www.thetragedyacademy.com/creativity-consciousness-the-breath-between-a-conversation-with-leo-marrs/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
