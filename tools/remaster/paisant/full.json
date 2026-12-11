@@ -1,0 +1,80 @@
+{
+ "kit": {
+  "queue": 148,
+  "episode": "EP098",
+  "archiveId": "6994cb56-652f-4652-8c82-f53cb5879c87",
+  "oldPage": "https://www.thetragedyacademy.com/navigating-adhd-marc-paisants-journey-of-triumph-and-transformation/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Marc only. Gary decided no (queue flag gary?): the episode text says Marc 'joins Jay', Gary's name never comes up in the words, and the archive speakers come from the two-track Riverside transcript. One guest link (Paisant Fitness) from the show notes; Relatively Normal and 6AMRun.com are named there without a link, so left out. Adderall and diet talk kept out of the lessons.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 98,
+ "title": "Navigating ADHD",
+ "subtitle": "Marc Paisant's Journey of Triumph and Transformation",
+ "guest": "Marc Paisant",
+ "guestShort": "Marc",
+ "speakers": [
+  "Jay",
+  "Marc Paisant"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Marc Paisant looks like he has it handled while ADHD and anxiety run a dozen tabs in his head. Four a.m. workouts, laundry as therapy, honest talks with his daughter, and why you run toward a problem instead of away from it.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Certified personal trainer · Podcast host",
+  "bio": "Marc Paisant is a certified personal trainer and the creator of Relatively Normal. He also hosts the 6AMRun.com podcast and talks openly about living with ADHD, anxiety and depression.",
+  "links": [
+   [
+    "Paisant Fitness",
+    "https://paisantfitness.issacertifiedtrainer.com/"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Paisant Fitness",
+    "Train with Marc",
+    "https://paisantfitness.issacertifiedtrainer.com/"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "ADHD",
+   "title": "Embracing ADHD: A Journey of Authenticity and Self-Discovery",
+   "url": "https://www.thetragedyacademy.com/embracing-adhd-a-journey-of-authenticity-and-self-discovery/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "FITNESS & FAMILY",
+   "title": "The Ripped Grandpa: Shaun Hadsall on Fitness, Family, and Finding Purpose",
+   "url": "https://www.thetragedyacademy.com/the-ripped-grandpa-shaun-hadsall-on-fitness-family-and-finding-purpose/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "PARENTING",
+   "title": "Enhancing Parental Guidance: Building Strong Identities in Children with M. Aurelias Higgs",
+   "url": "https://www.thetragedyacademy.com/enhancing-parental-guidance-building-strong-identities-in-children-with-m-aurelias-higgs/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "ANXIETY",
+   "title": "Finding Calm Amidst Chaos with Ann Swanson",
+   "url": "https://www.thetragedyacademy.com/finding-calm-amidst-chaos-with-ann-swanson/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
