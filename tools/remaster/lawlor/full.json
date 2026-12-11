@@ -1,0 +1,89 @@
+{
+ "kit": {
+  "queue": 135,
+  "episode": "EP024",
+  "archiveId": "fa85f6b1-5ff9-4d1a-9d67-b78787a42249",
+  "oldPage": "https://www.thetragedyacademy.com/overcoming-obstacles-and-self-discovery-as-a-single-father-a-conversation-with-kent-lawlor/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Kent only. Gary: episode text says Kent joins Jay, and Gary is never named or heard in the words. Two book links (Amazon) from the show notes; no personal site or social link there.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 24,
+ "title": "Perfectly Imperfect",
+ "subtitle": "Kent Lawlor on Single Fatherhood, Tone & Choosing Discomfort",
+ "guest": "Kent Lawlor",
+ "guestShort": "Kent",
+ "speakers": [
+  "Jay",
+  "Kent Lawlor"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Teacher, author and single dad of three Kent Lawlor on the myth of the perfect family, why tone matters more than words with kids, and how obstacle races, CrossFit and Kilimanjaro taught him to choose discomfort.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Teacher, author & single father",
+  "bio": "Kent Lawlor is a schoolteacher, father and author of Perfectly Imperfect and Forever Forward: What Obstacle Racing and CrossFit Taught Me About Life.",
+  "links": [
+   [
+    "Perfectly Imperfect",
+    "https://www.amazon.com/Perfectly-Imperfect-Kent-Lawlor/dp/1798411016"
+   ],
+   [
+    "Forever Forward",
+    "https://www.amazon.com/Forever-Forward-Obstacle-Racing-CrossFit/dp/B088BJD2TN/"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Perfectly Imperfect",
+    "Kent's honest book on parenting",
+    "https://www.amazon.com/Perfectly-Imperfect-Kent-Lawlor/dp/1798411016"
+   ],
+   [
+    "Forever Forward",
+    "What obstacle racing and CrossFit taught Kent about life",
+    "https://www.amazon.com/Forever-Forward-Obstacle-Racing-CrossFit/dp/B088BJD2TN/"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "PARENTING",
+   "title": "Kerri McKinney: Perfectly Imperfect",
+   "url": "https://www.thetragedyacademy.com/kerri-mckinney-perfectly-imperfect/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "PARENTING",
+   "title": "Enhancing Parental Guidance: Building Strong Identities in Children with M. Aurelias Higgs",
+   "url": "https://www.thetragedyacademy.com/enhancing-parental-guidance-building-strong-identities-in-children-with-m-aurelias-higgs/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "FITNESS & FAMILY",
+   "title": "The Ripped Grandpa: Shaun Hadsall on Fitness, Family, and Finding Purpose",
+   "url": "https://www.thetragedyacademy.com/the-ripped-grandpa-shaun-hadsall-on-fitness-family-and-finding-purpose/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "PUSHING LIMITS",
+   "title": "Matt Dawson on Authenticity, Fear, and Life Beyond World Records",
+   "url": "https://www.thetragedyacademy.com/matt-dawson-on-authenticity-fear-and-life-beyond-world-records/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
