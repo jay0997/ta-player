@@ -1,0 +1,80 @@
+{
+ "kit": {
+  "queue": 125,
+  "episode": "EP081",
+  "archiveId": "e5ba9c1b-e6f4-4b25-86ef-d341acb027b1",
+  "oldPage": "https://www.thetragedyacademy.com/from-raves-to-riches-how-jon-grauman-went-from-promoting-raves-to-selling-luxury-real-estate/",
+  "gary": true,
+  "room": false,
+  "notes": "Gary co-hosts: show notes say Jon joins Jay and Gary, and Jay greets Gary at 0:40; gets the in-memoriam card. Two speaker tracks (Jay, Jon); Gary's few lines appear to sit on the guest side, so lessons only use lines that are clearly Jon's. One guest link from the show notes: Instagram.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 81,
+ "title": "From Raves to Riches",
+ "subtitle": "How Jon Grauman Went from Promoting Raves to Selling Luxury Real Estate",
+ "guest": "Jon Grauman",
+ "guestShort": "Jon",
+ "speakers": [
+  "Jay",
+  "Jon Grauman"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Before the Beverly Hills listings, Jon Grauman was throwing raves in an abandoned bowling alley with his dad working the door. He sits down with Jay and Gary on burning the ships, a year without a sale, and why every moment is an interview.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Real Estate Agent · Buying Beverly Hills",
+  "bio": "Jon Grauman is a real estate professional featured on Buying Beverly Hills. Before real estate he promoted raves, worked in the electronic music business and spent time in mortgages.",
+  "links": [
+   [
+    "Instagram",
+    "https://www.instagram.com/jongrauman/"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Jon Grauman on Instagram",
+    "Follow Jon",
+    "https://www.instagram.com/jongrauman/"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "ENTREPRENEURSHIP",
+   "title": "Scott Edwards - Comedy Club Pioneer & Entrepreneur",
+   "url": "https://www.thetragedyacademy.com/scott-edwards-comedy-club-pioneer-entrepreneur/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MUSIC",
+   "title": "Harmonizing Through Hard Times: Alissa Musto Shares Her Story",
+   "url": "https://www.thetragedyacademy.com/harmonizing-through-hard-times-alissa-musto-shares-her-story/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "REINVENTION",
+   "title": "Resilience & Reinvention – Edison Jakupi's Story",
+   "url": "https://www.thetragedyacademy.com/resilience-reinvention-edison-jakupis-story/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "CAREER CHANGE",
+   "title": "Belts, Bali, & Business: Nico Verresen's Path from Champion to Coach",
+   "url": "https://www.thetragedyacademy.com/belts-bali-business-nico-verresens-path-from-champion-to-coach/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
