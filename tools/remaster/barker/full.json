@@ -1,0 +1,69 @@
+{
+ "kit": {
+  "queue": 137,
+  "episode": "EP005",
+  "archiveId": "eaaeeef0-133a-4948-9707-4461ca40ad5b",
+  "oldPage": "https://www.thetragedyacademy.com/unmasking-success-the-mike-barker-story/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Mike only. Gary: episode text says Mike joins Jay, and Gary is never named or heard in the words. No links in the show notes (Mike names his website, Instagram, book and the Carlos Raymer scholarship aloud, but no URLs), so links are empty.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 5,
+ "title": "Unmasking Success",
+ "subtitle": "The Mike Barker Story",
+ "guest": "Mike Barker",
+ "guestShort": "Mike",
+ "speakers": [
+  "Jay",
+  "Mike Barker"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Mike Barker set out to be a guidance counselor and ended up working the Grammys, Janet Jackson and Usher. Personal branding, racism on campus, gratitude for the hard parts, and why your reputation is how you treat people.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Entertainment, events & media · Author",
+  "bio": "Mike Barker works in entertainment, events, sales and media, and writes and speaks about personal branding.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "AUTHENTICITY",
+   "title": "Empowering Your Authentic Self with Manny Bains",
+   "url": "https://www.thetragedyacademy.com/empowering-your-authentic-self-with-manny-bains/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MASKS",
+   "title": "Unveiling the Masks: An Exploration of Personal Authenticity with Jisun Sunny Fisher, Ph.D.",
+   "url": "https://www.thetragedyacademy.com/unveiling-the-masks-an-exploration-of-personal-authenticity-with-jisun-sunny-fisher-phd/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "ENTERTAINMENT",
+   "title": "Scott Edwards - Comedy Club Pioneer & Entrepreneur",
+   "url": "https://www.thetragedyacademy.com/scott-edwards-comedy-club-pioneer-entrepreneur/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "HUSTLE",
+   "title": "From Raves to Riches: How Jon Grauman Went from Promoting Raves to Selling Luxury Real Estate",
+   "url": "https://www.thetragedyacademy.com/from-raves-to-riches-how-jon-grauman-went-from-promoting-raves-to-selling-luxury-real-estate/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
