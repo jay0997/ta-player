@@ -1,0 +1,92 @@
+{
+ "kit": {
+  "queue": 140,
+  "episode": "EP163",
+  "archiveId": "6a184a35-9692-46c7-8743-f006a0fff271",
+  "oldPage": "https://www.thetragedyacademy.com/amplifying-authenticity-with-chuck-duran-voice-acting-rock-sugar-and-living-your-best-life/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Chuck only. Gary no: the episode text says Chuck joins Jay Hicks and Gary is never named in the words. Separate Riverside tracks, so two speakers. Links are the three from the current show notes (Demos That Rock, VO Buzz Weekly, Rock Sugar).",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 163,
+ "title": "Amplifying Authenticity",
+ "subtitle": "Voice Acting, Rock Sugar & Living Your Best Life",
+ "guest": "Chuck Duran",
+ "guestShort": "Chuck",
+ "speakers": [
+  "Jay",
+  "Chuck Duran"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Chuck Duran directed Jay's commercial demo and told him to stop trying to be \"the voice actor guy.\" A shy kid who learned to say hello first, why guidance beats encouragement alone, and how Metallica and Journey ended up in the same song.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Founder, Demos That Rock · Rock Sugar",
+  "bio": "Chuck Duran is a voiceover demo producer and the founder of Demos That Rock. He co-hosts VO Buzz Weekly and performs with Rock Sugar, whose live mashups bring rock, metal and pop songs together.",
+  "links": [
+   [
+    "Demos That Rock",
+    "https://demosthatrock.com/"
+   ],
+   [
+    "VO Buzz Weekly",
+    "https://www.youtube.com/vobuzzweekly"
+   ],
+   [
+    "Rock Sugar",
+    "https://www.youtube.com/c/rocksugarband"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Demos That Rock",
+    "Voiceover demos produced and directed by Chuck",
+    "https://demosthatrock.com/"
+   ],
+   [
+    "VO Buzz Weekly",
+    "Chuck's free voiceover show on YouTube",
+    "https://www.youtube.com/vobuzzweekly"
+   ],
+   [
+    "Rock Sugar",
+    "Live rock, metal and pop mashups",
+    "https://www.youtube.com/c/rocksugarband"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "VOICE ACTING",
+   "title": "Authenticity in Action: Zelda Khan Black on Overcoming Challenges in Voice Acting",
+   "url": "https://www.thetragedyacademy.com/authenticity-in-action-zelda-khan-black-on-overcoming-challenges-in-voice-acting/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "VOICE & CREATIVITY",
+   "title": "More Than Words: Jason Heffler on Stuttering and Self-Expression",
+   "url": "https://www.thetragedyacademy.com/more-than-words-jason-heffler-on-stuttering-and-self-expression-1/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MUSIC",
+   "title": "Unraveling the Healing Power of Music with Emma G",
+   "url": "https://www.thetragedyacademy.com/unraveling-the-healing-power-of-music-with-emma-g/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
