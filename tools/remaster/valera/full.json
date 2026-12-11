@@ -1,0 +1,69 @@
+{
+ "kit": {
+  "queue": 162,
+  "episode": "EP038",
+  "archiveId": "3b750139-a864-4bad-97a2-1d9af1f28eb4",
+  "oldPage": "https://www.thetragedyacademy.com/finding-self-discovery-through-art-and-superheroes-with-christian-valera/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Christian only (episode text 'joins Jay', footer-only Gary line; no Gary in the words). The only link in the show notes is a bit.ly YouTube shortener, which the brief excludes, so guest card and resources are empty until a direct channel link is verified. Profanity-heavy lines and the gold/pimp bit kept out of the lessons.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 38,
+ "title": "Art and Superheroes",
+ "subtitle": "Childhood Loss, Masks & Finding Yourself Through Film",
+ "guest": "Christian Valera",
+ "guestShort": "Christian",
+ "speakers": [
+  "Jay",
+  "Christian Valera"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Christian Valera lost his mom at five and grew up between households, with movies as the window out. A teacher with two bucks, Spider-Man on his birthday, the masks we wear to fit in, and why nobody's keeping score when you take care of yourself.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Creator · Marvel & DC on YouTube",
+  "bio": "Christian Valera is a creator with a love of film, art, and superhero storytelling. His YouTube work explores Marvel and DC characters and the stories surrounding them.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "GRIEF",
+   "title": "Navigating the Grief of Losing Both Parents with Aliza Sherman",
+   "url": "https://www.thetragedyacademy.com/navigating-the-grief-of-losing-both-parents-with-aliza-sherman/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "ART & IDENTITY",
+   "title": "The Power of Art and Personal Identity: A Conversation with Iden",
+   "url": "https://www.thetragedyacademy.com/the-power-of-art-and-personal-identity-a-conversation-with-iden/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MASKS",
+   "title": "Unveiling the Masks: An Exploration of Personal Authenticity with Jisun Sunny Fisher, Ph.D.",
+   "url": "https://www.thetragedyacademy.com/unveiling-the-masks-an-exploration-of-personal-authenticity-with-jisun-sunny-fisher-phd/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "CREATIVITY",
+   "title": "Cultivating Creativity & Compassion: Niloo's Artistic Journey",
+   "url": "https://www.thetragedyacademy.com/cultivating-creativity-compassion-niloos-artistic-journey/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
