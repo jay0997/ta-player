@@ -1,0 +1,63 @@
+{
+ "kit": {
+  "queue": 139,
+  "episode": "DET 2025-03-25",
+  "archiveId": "116ff6c6-cdff-458c-a497-886bf14f9331",
+  "oldPage": "https://www.thetragedyacademy.com/detention-episode-would-you-smoke-willie-nelsons-braid/",
+  "gary": false,
+  "room": false,
+  "notes": "Detention special, no episode number. Jay and Dan only. Gary no: the episode text is Jay catching up with Dan, Gary is never named in the words, and Jay talks to producer Tom at the breaks. Separate Riverside tracks, so two speakers. No links in the old show notes. Explicit episode; comedy first, 5 light lessons, public copy kept clean.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": null,
+ "title": "Would You Smoke Willie Nelson's Braid?",
+ "subtitle": "Detention with Dan",
+ "guest": "Dan",
+ "guestShort": "Dan",
+ "speakers": [
+  "Jay",
+  "Dan"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Jay finally gets his longtime buddy Dan on the show. Formula 1, sim racing rigs, a no-elbow dance challenge, tattoo roulette, food combos that deserve a hearing, and the question in the title. Two friends, no guardrails.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Longtime friend of Jay's",
+  "bio": "Dan is a longtime friend of Jay's who moved from Florida back to upstate New York. He's a Formula 1 fan who got into sim racing.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "DETENTION",
+   "title": "Detention Episode: Tyler Council of The Reel Idiots",
+   "url": "https://www.thetragedyacademy.com/detention-episode-tyler-council-of-the-reel-idiots/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "DETENTION",
+   "title": "Detention - What does a bear do in a locker room for five days?",
+   "url": "https://www.thetragedyacademy.com/detention-what-does-a-bear-do-in-a-locker-room-for-five-days/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "DETENTION",
+   "title": "Detention Diaries: Rule-Breaking, Rental Wrecks, and Retro Beats",
+   "url": "https://www.thetragedyacademy.com/detention-diaries-rule-breaking-rental-wrecks-and-retro-beats/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
