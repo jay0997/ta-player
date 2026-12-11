@@ -1,0 +1,83 @@
+{
+ "kit": {
+  "queue": 153,
+  "episode": "EP073",
+  "archiveId": "f6a01416-76e3-4085-96b4-d4da54261a4a",
+  "oldPage": "https://www.thetragedyacademy.com/amrit-singh-dont-be-an-hole/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Amrit only. Gary not on: show notes say 'Amrit Singh joins Jay' and Gary is never heard or named in the words. Links are the two from the show notes. Original title 'Don't be an @$hole' kept out of the public title to keep copy clean. Beard/energy and plant-medicine bits kept out of the lessons.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 73,
+ "title": "The Spiritual Ego",
+ "subtitle": "Yoga, Meditation & Just Being Kind",
+ "guest": "Amrit Singh",
+ "guestShort": "Amrit",
+ "speakers": [
+  "Jay",
+  "Amrit Singh"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Amrit Singh found yoga as a teenager, spent years in India, and came back with the simplest instruction there is: be kind. Spiritual ego, prosperity as a tool, the lenses we hand our kids, and why authentic people are so hard to judge.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Spiritual & Life Coach",
+  "bio": "Amrit Singh is a spiritual and life coach. His work draws on his experiences with yoga, meditation, and life across different cultures.",
+  "links": [
+   [
+    "Website",
+    "https://www.coachingnow.info/"
+   ],
+   [
+    "Instagram",
+    "https://www.instagram.com/amrit_singh_reinsch/"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Coaching Now",
+    "Amrit's coaching website",
+    "https://www.coachingnow.info/"
+   ],
+   [
+    "Amrit Singh on Instagram",
+    "Follow Amrit",
+    "https://www.instagram.com/amrit_singh_reinsch/"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "SPIRITUALITY",
+   "title": "Embracing Spirituality: Kimberly Braun's Journey",
+   "url": "https://www.thetragedyacademy.com/embracing-spirituality-kimberly-brauns-journey/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MEDITATION",
+   "title": "Finding Calm Amidst Chaos with Ann Swanson",
+   "url": "https://www.thetragedyacademy.com/finding-calm-amidst-chaos-with-ann-swanson/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "JUDGMENT",
+   "title": "The Power of Self-Awareness: Being Present and Non-Judgmental with AmiLynne Carroll",
+   "url": "https://www.thetragedyacademy.com/the-power-of-self-awareness-being-present-and-non-judgmental-with-amilynne-carroll/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
