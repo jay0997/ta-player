@@ -1,0 +1,30 @@
+{
+ "kit": {
+  "queue": 168, "episode": "EP016", "archiveId": "62ccf5ee-6613-44b2-94bd-4e4b6f113d49",
+  "oldPage": "https://www.thetragedyacademy.com/special-guests-andre-niki-linear-dont-forget-unity/",
+  "gary": false, "room": true,
+  "notes": "Andre & Niki Linear with Jay. Gary not on: show notes say they join Jay, and he is not heard or named in the words. One mixed track, so words run in 'the room' mode. Links are Niki's two from the current show notes. Copy kept plain and neutral; no other Andre & Niki episode in the more list.",
+  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+ },
+ "folder": null,
+ "number": 16,
+ "title": "Don't Forget Unity",
+ "subtitle": "Marriage, Partnership & Learning to See Past the Story",
+ "guest": "Andre & Niki Linear",
+ "guestShort": "Andre & Niki",
+ "speakers": ["The room", "The room"],
+ "youtube": null, "audio": null, "video": null, "page": null,
+ "blurb": "Andre and Niki Linear join Jay to talk about marriage, The Marriage Club, hair and expectations at school and work, and the habits we pick up as kids. Andre adds one word to the list of what makes a partnership work: unity.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Married couple · Niki: makeup artist, M'Dior",
+  "bio": "Andre and Niki Linear are friends of Jay's who bring their experience as a married couple to this conversation. Niki is a makeup artist whose work appears under M'Dior.",
+  "links": [["Niki on Instagram", "https://www.instagram.com/mdior_makeupartistry/"], ["M'Dior on Facebook", "https://www.facebook.com/MDiorbeauty/"]]
+ },
+ "resources": {"links": [["M'Dior Makeup Artistry", "Niki's makeup work on Instagram", "https://www.instagram.com/mdior_makeupartistry/"], ["M'Dior Beauty", "Niki's business page on Facebook", "https://www.facebook.com/MDiorbeauty/"]]},
+ "more": [
+  {"tag": "DIVERSITY", "title": "Special Guest: Gary DeFranco - Diversity - Part 1", "url": "https://www.thetragedyacademy.com/special-guest-gary-defranco-diversity-part-1/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "IDENTITY", "title": "Marina Hernandez - Chicana Pride", "url": "https://www.thetragedyacademy.com/marina-hernandez-chicana-pride/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
+  {"tag": "FAMILY", "title": "Heather Jess - Momma Squad", "url": "https://www.thetragedyacademy.com/heather-jess-momma-squad/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+ ]
+}
