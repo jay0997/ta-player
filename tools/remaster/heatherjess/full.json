@@ -1,0 +1,83 @@
+{
+ "kit": {
+  "queue": 156,
+  "episode": "EP060",
+  "archiveId": "dbb3ef23-b5ce-401d-9fd5-7a1b8b84997c",
+  "oldPage": "https://www.thetragedyacademy.com/heather-jess-momma-squad/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Heather in studio. Gary not on: show notes say 'joins Jay in the studio' and Jay says 'Gary's not here today' at 27:07. Links are the two from the show notes. Office-boss and food tangents left out of the lessons.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 60,
+ "title": "Momma Squad",
+ "subtitle": "Motherhood, Military Life & Breaking the Cycle",
+ "guest": "Heather Jess",
+ "guestShort": "Heather",
+ "speakers": [
+  "Jay",
+  "Heather Jess"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Heather Jess had her first baby at 19, fought postpartum depression on her own while her husband was away at basic training, and built MommaSquad so the next parent wouldn't have to. Empathy, living with your scars openly, and talking to kids in a way that never makes them feel small.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Creator, MommaSquad",
+  "bio": "Heather Jess is the creator of MommaSquad, a platform about motherhood, military family life, and building community among parents.",
+  "links": [
+   [
+    "MommaSquad",
+    "https://www.mommasquad.com/"
+   ],
+   [
+    "Instagram",
+    "https://www.instagram.com/mommasquad/"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "MommaSquad",
+    "Community and support for parents",
+    "https://www.mommasquad.com/"
+   ],
+   [
+    "MommaSquad on Instagram",
+    "Follow MommaSquad",
+    "https://www.instagram.com/mommasquad/"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "PARENTING",
+   "title": "Sasha Rogers on Self-Discovery, Authenticity, and Parenting a Child with Autism",
+   "url": "https://www.thetragedyacademy.com/sasha-rogers-on-self-discovery-authenticity-and-parenting-a-child-with-autism/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "PARENTING",
+   "title": "Enhancing Parental Guidance: Building Strong Identities in Children with M. Aurelias Higgs",
+   "url": "https://www.thetragedyacademy.com/enhancing-parental-guidance-building-strong-identities-in-children-with-m-aurelias-higgs/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "BREAKING THE CYCLE",
+   "title": "Breaking the Cycle: Cindy Benezra's Journey of Healing and Empowerment",
+   "url": "https://www.thetragedyacademy.com/breaking-the-cycle-cindy-benezras-journey-of-healing-and-empowerment-1/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
