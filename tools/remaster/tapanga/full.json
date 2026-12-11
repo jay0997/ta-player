@@ -1,0 +1,69 @@
+{
+ "kit": {
+  "queue": 138,
+  "episode": "EP002",
+  "archiveId": "0e01465b-bc00-477c-9362-40bf2683be6b",
+  "oldPage": "https://www.thetragedyacademy.com/breaking-the-mold-heavy-metal-and-beyond-with-tapanga-lee/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Tapanga only. Gary no: the episode text says Tapanga joins Jay, Gary is never named in the words, and Jay thanks early co-host Eric (not on the call); the archive meta's 'Gary' host label is just a default. Whisper spells her 'Topanga'. Speaker split in the old words is rough (many Jay lines tagged guest). No links in the old show notes, so guest card and resources are empty. Into the AM ad read at the end left out.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 2,
+ "title": "Breaking the Mold",
+ "subtitle": "Heavy Metal and Beyond",
+ "guest": "Tapanga Lee",
+ "guestShort": "Tapanga",
+ "speakers": [
+  "Jay",
+  "Tapanga Lee"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "One of the show's very first fans, Tapanga Lee grew up with Motown, R&B and Metallica under one roof, then got told at school she \"talked white.\" Hockey, Chicago, managing an Anthrax tribute band, and why nobody gets to tell you who you are.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Early Tragedy Academy supporter · Manager, Among the Living Chicago",
+  "bio": "Tapanga Lee is an early supporter of The Tragedy Academy and a music fan involved in Chicago's metal scene. She manages Among the Living Chicago, an Anthrax tribute band.",
+  "links": []
+ },
+ "resources": {
+  "links": []
+ },
+ "more": [
+  {
+   "tag": "MUSIC",
+   "title": "From Bonham to Buddha and Back: The Slow Enlightenment of the Hard Rock Drummer by Clementine Moss",
+   "url": "https://www.thetragedyacademy.com/from-bonham-to-buddha-and-back-the-slow-enlightenment-of-the-hard-rock-drummer-by-clementine-moss/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "PUNK ROCK",
+   "title": "Special Guest: Andrew Nethery - BURY US! A Punk Rock Uprising",
+   "url": "https://www.thetragedyacademy.com/special-guest-andrew-nethery-bury-us-a-punk-rock-uprising/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "MUSIC",
+   "title": "Unraveling the Healing Power of Music with Emma G",
+   "url": "https://www.thetragedyacademy.com/unraveling-the-healing-power-of-music-with-emma-g/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "WHERE IT STARTED",
+   "title": "The Tragedy Academy - Embracing Life's Lessons Through Tragedy and Triumph",
+   "url": "https://www.thetragedyacademy.com/the-tragedy-academy-embracing-lifes-lessons-through-tragedy-and-triumph/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
