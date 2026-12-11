@@ -1,0 +1,80 @@
+{
+ "kit": {
+  "queue": 141,
+  "episode": "EP162",
+  "archiveId": "21913b5c-c401-45d6-b1f0-1f4d3cfea749",
+  "oldPage": "https://www.thetragedyacademy.com/hakeem-javaid-viewing-time-through-the-lens-of-extuity/",
+  "gary": false,
+  "room": false,
+  "notes": "Jay and Hakeem only. Gary no: the episode text says Hakeem joins Jay and Gary is never named in the words. Separate Riverside tracks, so two speakers. One link, Extuity, from the current show notes. Recorded on US election day; Jay keeps politics out.",
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ]
+ },
+ "folder": null,
+ "number": 162,
+ "title": "The Lens of Extuity",
+ "subtitle": "Hakeem Javaid on Time, Code & Self-Belief",
+ "guest": "Hakeem Javaid",
+ "guestShort": "Hakeem",
+ "speakers": [
+  "Jay",
+  "Hakeem Javaid"
+ ],
+ "youtube": null,
+ "audio": null,
+ "video": null,
+ "page": null,
+ "blurb": "Hakeem Javaid taught himself to code as a kid and was building websites for local businesses at 14. Then a snowboarding crash took away everything he identified with, and he started questioning time itself. Lenses, limits, and what happens when you break the first one.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Technologist, entrepreneur · Author of Extuity",
+  "bio": "Hakeem Javaid is a technologist, entrepreneur and the author of Extuity. He explores time, perception and identity through his own experiences and questions.",
+  "links": [
+   [
+    "Extuity",
+    "https://www.Extuity.com"
+   ]
+  ]
+ },
+ "resources": {
+  "links": [
+   [
+    "Extuity",
+    "Hakeem's theory of time, perception and identity",
+    "https://www.Extuity.com"
+   ]
+  ]
+ },
+ "more": [
+  {
+   "tag": "LENSES",
+   "title": "The Lens You Didn't Know You Needed",
+   "url": "https://www.thetragedyacademy.com/the-lens-you-didnt-know-you-needed/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "CODING",
+   "title": "Crafting Young Visionaries: Inspiring Futures with Nico Gutierrez and Code Ninjas",
+   "url": "https://www.thetragedyacademy.com/crafting-young-visionaries-inspiring-futures-with-nico-gutierrez-and-code-ninjas/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "CONSCIOUSNESS",
+   "title": "Creativity, Consciousness & the Breath Between: A Conversation with Leo Marrs",
+   "url": "https://www.thetragedyacademy.com/creativity-consciousness-the-breath-between-a-conversation-with-leo-marrs/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  },
+  {
+   "tag": "SPIRITUALITY & SCIENCE",
+   "title": "Bridging Spirituality and Science with Crystal Cassidy",
+   "url": "https://www.thetragedyacademy.com/bridging-spirituality-and-science-with-crystal-cassidy/",
+   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+  }
+ ]
+}
