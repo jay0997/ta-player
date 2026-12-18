@@ -17,7 +17,7 @@ for t0, quote, sub in ns['LESSONS']:
 out = {'v': 1, 'ep': F['number'], 'title': F['guest'], 'guest': F['guest'], 'host': 'Jay', 'speakers': F['speakers'], 'duration': A['duration'],
        'audio': F['audio'], 'video': F['video'], 'videoPoster': 'poster.jpg', 'youtube': F['youtube'], 'eq': {'file': 'eq.bin', 'fps': 15, 'bands': 20},
        'lessons': les, 'phrases': A['phrases'], 'words': A['words'],
-       'meta': {'number': F['number'], 'title': F['title'], 'subtitle': F['subtitle'], 'guest': F['guest'], 'guestShort': F['guestShort'], 'badge': 'REMASTERED',
+       'meta': {'number': F['number'], 'title': F['title'], 'subtitle': F['subtitle'], 'guest': F['guest'], 'guestShort': F['guestShort'], 'badge': F.get('badge', 'REMASTERED'),
                 'cover': 'cover.jpg', 'links': [], 'guestCard': F['guestCard'], 'resources': F['resources'], 'blurb': F['blurb'], 'more': F['more']},
        'source': A.get('source', '')}
 R = '/home/user/ta-player/' + F['folder'] + '/'; os.makedirs(R, exist_ok=True)

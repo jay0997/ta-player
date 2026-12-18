@@ -1,0 +1,82 @@
+{
+ "folder": "ep179",
+ "number": 179,
+ "title": "Caring vs. Carrying",
+ "subtitle": "Boundaries & Dependent Loved Ones",
+ "guest": "Dr. Tamir Aldad",
+ "guestShort": "Dr. Aldad",
+ "speakers": [
+  "Jay",
+  "Dr. Tamir Aldad"
+ ],
+ "youtube": "iXIQW1Qf7Ek",
+ "audio": "https://hosting-media.riverside.com/media/clips/6b248f14ad74a4437963b302/the-tragedy-academy-podcast-2026-12-18__1-40-36.mp3",
+ "video": "https://hosting-media.riverside.com/media/clips/6b248f14ad74a4437963b302/the-tragedy-academy-podcast-2026-12-18__1-40-36.mp4",
+ "page": "https://www.thetragedyacademy.com/caring-vs-carrying-boundaries-dependent-loved-ones-with-dr-tamir-aldad/",
+ "blurb": "How do you love somebody without carrying them? Addiction psychiatrist Dr. Tamir Aldad sits down with Jay to talk boundaries, the four R's, and why even the expert finds it hard.",
+ "guestCard": {
+  "photo": "guest.jpg",
+  "role": "Addiction psychiatrist · Founder, Mindful Care · Author",
+  "bio": "Dr. Tamir Aldad is an addiction psychiatrist and the founder of Mindful Care, the first mental health urgent care, now in six states. He wrote Too Close for Comfort: Coping with a Dependent Loved One and hosts the podcast Candid Minds with Dr. T.",
+  "book": [
+   "Too Close for Comfort: Coping with a Dependent Loved One",
+   "https://www.amazon.com/s?k=Too+Close+for+Comfort+Coping+with+a+Dependent+Loved+One+Aldad"
+  ],
+  "links": [
+   [
+    "Mindful Care",
+    "https://www.mindful.care"
+   ]
+  ],
+  "profile": "https://www.thetragedyacademy.com/guests/dr-tamir-aldad/"
+ },
+ "resources": {
+  "links": [
+   [
+    "Too Close for Comfort",
+    "Dr. Aldad's book · Amazon",
+    "https://www.amazon.com/s?k=Too+Close+for+Comfort+Coping+with+a+Dependent+Loved+One+Aldad"
+   ],
+   [
+    "Mindful Care",
+    "Dr. Aldad's mental health urgent care · mindful.care",
+    "https://www.mindful.care"
+   ]
+  ],
+  "help": {
+   "name": "988 Suicide & Crisis Lifeline",
+   "number": "Call or text 988",
+   "tel": "988",
+   "notes": "Free, confidential, 24/7 in the US. For anyone in crisis, or worried about someone they love.",
+   "url": "https://988lifeline.org/",
+   "urlLabel": "988lifeline.org"
+  }
+ },
+ "more": [
+  {
+   "tag": "REMASTERED · HEALING",
+   "title": "Breaking the Cycle: Cindy Benezra's Journey of Healing and Empowerment",
+   "url": "https://www.thetragedyacademy.com/breaking-the-cycle-cindy-benezras-journey-of-healing-and-empowerment-1/",
+   "img": "https://jay0997.github.io/ta-player/ep170/cover.jpg"
+  },
+  {
+   "tag": "ADDICTION & RECOVERY",
+   "title": "How to Breathe While Suffocating: Addiction, Recovery & Radical Self-Love with Bruce W. Brackett",
+   "url": "https://www.thetragedyacademy.com/how-to-breathe-while-suffocating-addiction-recovery-radical-self-love-with-bruce-w-brackett/",
+   "img": "https://jay0997.github.io/ta-player/ep135/cover.jpg"
+  },
+  {
+   "tag": "ADDICTION & RECOVERY",
+   "title": "Breaking Free: Overcoming Porn Addiction & Reclaiming Intimacy with J.K. Emezi",
+   "url": "https://www.thetragedyacademy.com/breaking-free-overcoming-porn-addiction-reclaiming-intimacy-with-jk-emezi/",
+   "img": "https://jay0997.github.io/ta-player/ep100/cover.jpg"
+  },
+  {
+   "tag": "VOICE & CREATIVITY",
+   "title": "More Than Words: Jason Heffler on Stuttering & Self-Expression",
+   "url": "https://www.thetragedyacademy.com/more-than-words-jason-heffler-on-stuttering-and-self-expression-1/",
+   "img": "https://jay0997.github.io/ta-player/ep173/cover.jpg"
+  }
+ ],
+ "badge": "NEW EPISODE"
+}
