@@ -55,7 +55,7 @@
       // archive episode with no remaster data yet: build a stand-in from the page itself
       this.lite = true; this.dir = BASE;
       var L = root._lite, probe = new Audio(); probe.preload = 'metadata';
-      var go = function () { if (self.d) return; var ld = liteData(L, probe.duration); self.init(ld, new Uint8Array(Math.ceil(ld.duration * 15 + 2) * 21)); };
+      var go = function () { if (self.d) return; var ld = liteData(L, probe.duration); ld.openAt = OPEN_AT[eid] || 0; self.init(ld, new Uint8Array(Math.ceil(ld.duration * 15 + 2) * 21)); };
       probe.addEventListener('loadedmetadata', go);
       probe.addEventListener('error', function () { root.innerHTML = '<div class="ta-loading">The player could not load this episode.</div>'; });
       var standIn = function () { probe.src = L.audio; };
@@ -67,7 +67,7 @@
           return fetch(adir + 'eq.bin', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw 0; return r.arrayBuffer(); }).then(function (b) {
             if (self.d) return;
             var ld = liteData(L, ad.duration); ld.words = ad.words; ld.phrases = ad.phrases || []; ld.speakers = ad.speakers; ld.host = ad.speakers[0]; ld.eq = ad.eq;
-            ld.meta.guestShort = ad.guestShort || 'Guest'; ld.room = !!ad.room; if (typeof ad.detention === 'boolean') ld.detention = ad.detention; self.liteWords = true; self.init(ld, new Uint8Array(b));
+            ld.openAt = OPEN_AT[eid] || ad.openAt || 0; ld.meta.guestShort = ad.guestShort || 'Guest'; ld.room = !!ad.room; if (typeof ad.detention === 'boolean') ld.detention = ad.detention; self.liteWords = true; self.init(ld, new Uint8Array(b));
           });
         }).catch(standIn);
       };
@@ -427,15 +427,18 @@
     if (jump) { this.kw.forEach(function (q) { q.el.remove(); }); this.kw = []; this.shots = []; }
     // ignition
     // ignition: the real intro light-up (TTA_Open_Template_v2, 15 fps, 105 frames), cut to the sign
+    var OA = (this.d && this.d.openAt) || 0;
+    if (OA && playing && t < OA - 0.1 && this.mode !== 'watch' && this.audio) { this.audio.currentTime = OA; t = OA; }
+    var to = t - OA;
     var T, NF = 105, END = 7.0;
     if (this.det) {
       // Detention: the real Detention open, cut to the sign (render_det4 on the WIP clock, 15 fps, 225 frames):
       // hangs dark, lights like the regular open, dies, tears off and slams to 23 deg, then hands over to the broken sign.
       var DNF = 225, DEND = 14.93, DF = 0.4, sync = !!this.d.detOpen;
       if (RM) T = 99;
-      else if (sync && t < DEND + DF) { T = t; if (t < 0.5) { this.lit = false; this.ignRan = false; } else if (playing && t > DEND - 1) this.ignRan = true; this.ignAt = null; }
+      else if (sync && to < DEND + DF) { T = to; if (to < 0.5) { this.lit = false; this.ignRan = false; } else if (playing && to > DEND - 1) this.ignRan = true; this.ignAt = null; }
       else if (this.lit) T = 99;
-      else if (sync && this.ignRan && !this.ignAt && t < DEND + DF + 3) { this.lit = true; T = 99; }
+      else if (sync && this.ignRan && !this.ignAt && to < DEND + DF + 3) { this.lit = true; T = 99; }
       else if (playing || this.ignAt) { if (!this.ignAt) this.ignAt = now; T = 1.2 + (now - this.ignAt) / 1000 * 4; if (T >= DEND + DF) { this.lit = true; this.ignAt = null; } }
       else T = 0;
       this.T = T;
@@ -451,9 +454,9 @@
       if (da > 0) this.spriteFrame(dfi);
     }
     if (!this.det) {
-    if (t < END + 0.75) { T = t; if (t >= END + 0.7) this.lit = true; else if (t < 0.5) { this.lit = false; this.ignRan = false; } else if (playing && t > END - 1) this.ignRan = true; this.ignAt = null; }
+    if (to < END + 0.75) { T = to; if (to >= END + 0.7) this.lit = true; else if (to < 0.5) { this.lit = false; this.ignRan = false; } else if (playing && to > END - 1) this.ignRan = true; this.ignAt = null; }
     else if (this.lit) T = 99;
-    else if (this.ignRan && !this.ignAt && t < END + 3) { this.lit = true; T = 99; }
+    else if (this.ignRan && !this.ignAt && to < END + 3) { this.lit = true; T = 99; }
     else if (playing || this.ignAt) { if (!this.ignAt) this.ignAt = now; T = 1.2 + (now - this.ignAt) / 1000 * 4; if (T >= END + 0.7) { this.lit = true; this.ignAt = null; } }
     else T = 0;
     this.T = T;
@@ -775,6 +778,18 @@
   var D_K720 = (1254 / 720) * 0.706, D_OFF = [94, 55], D_SP = 660, D_G = 9.81 * 1378 * 0.706 * 0.35, D_GAP2END = [2, 3, 4, 5, 0, 1, 6];
   var D_CUPS = [[415, 339, 1], [657, 341, -1]], D_THR = 1 - 0.07 * 0.35;   // Jay 2026-12-02: "a little more movement around the vessels" (was 0.12)
   var D_ROOM = [['#0a61f2', '#dbe7ff'], ['#f4053b', '#ffe0e6']];   // room Detention: blue left, red right, alternating run by run
+  // old episodes whose file starts with a stinger ("Be sure to share the podcast..." / "This is Pod Populi...") before the open:
+  // the open starts this many seconds in. The player skips the stinger and runs the sign's light-up from the open.
+  var OPEN_AT = {
+    'ecc6f61b-b930-44d7-beaf-c1e529524878': 4.08, // Hernando, Sniffies
+    '116ff6c6-cdff-458c-a497-886bf14f9331': 4.08, // Dan, Willie Nelson's Braid
+    '077bb0ab-5dc8-4fa4-ab01-950fc460d803': 7.40, // Andre & Niki Pt II
+    'b7960101-c530-476c-b887-eb3771560ec1': 7.40, // Andre & Niki Pt 1
+    'f523ec26-513a-4550-a52f-7ae0f1b646f1': 7.36, // Jonah, Generational Gaps
+    '3695afd8-e8b4-4c8f-8eaf-e8ab832833c8': 7.36, // Jonah, Indie Films
+    '876e5cc9-b941-480e-b756-f63859c8e8a8': 8.14, // Caroline
+    'f2c9a169-3a85-48a6-8b36-4fd4e1d15e50': 7.25  // Damien (stinger only; Jay's audio note follows, open at 51.4)
+  };
   function isDetention(d, title) {
     if (d && typeof d.detention === 'boolean') return d.detention;
     return /^\s*(bonus!?\s*)?detention\b/i.test(title || '');
