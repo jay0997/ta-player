@@ -788,7 +788,7 @@
     'f523ec26-513a-4550-a52f-7ae0f1b646f1': 7.36, // Jonah, Generational Gaps
     '3695afd8-e8b4-4c8f-8eaf-e8ab832833c8': 7.36, // Jonah, Indie Films
     '876e5cc9-b941-480e-b756-f63859c8e8a8': 8.14, // Caroline
-    'f2c9a169-3a85-48a6-8b36-4fd4e1d15e50': 7.25  // Damien (stinger only; Jay's audio note follows, open at 51.4)
+    'f2c9a169-3a85-48a6-8b36-4fd4e1d15e50': 51.35 // Damien (stinger + Jay's audio note skipped on the site, Jay OK'd 2026-12-20)
   };
   function isDetention(d, title) {
     if (d && typeof d.detention === 'boolean') return d.detention;
