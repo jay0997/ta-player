@@ -492,8 +492,8 @@
     var tot = [0, 0], i;
     for (i = 0; i < this.wD.length; i++) tot[this.wS[i]] += this.wD[i] / 100;
     var sum = tot[0] + tot[1] || 1, pj = Math.round(tot[0] / sum * 100);
-    q('.ta-mtop').innerHTML = '<b style="color:' + TXT[0] + '">' + esc(d.host.toUpperCase()) + '</b> ' + pj + '%';
-    q('.ta-mbot').innerHTML = d.room ? '' : '<b style="color:' + TXT[1] + '">' + esc(d.meta.guestShort.toUpperCase()) + '</b> ' + (100 - pj) + '%';
+    q('.ta-mtop').innerHTML = '<b style="color:' + TXT[0] + '">' + esc(d.host.toUpperCase()) + '</b>'; // no talk-time % (Jay 2026-12-21)
+    q('.ta-mbot').innerHTML = d.room ? '' : '<b style="color:' + TXT[1] + '">' + esc(d.meta.guestShort.toUpperCase()) + '</b>';
     // lesson pins
     this.pins = this.les.map(function (l, k) {
       var b = h('button', 'ta-pin' + (l[1] ? ' ta-pinb' : ''));
