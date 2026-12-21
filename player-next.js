@@ -1,4 +1,4 @@
-/* PREVIEW BUILD (player-next.js) \u2014 pilot copy of player.js plus the opt-in "Continue on YouTube" panel (data-ta-ytc). Live pages load player.js, not this.
+/* PREVIEW BUILD (player-next.js) \u2014 pilot copy of player.js plus the opt-in YouTube handoff (data-ta-ytc). Live pages load player.js, not this.
    The Tragedy Academy \u2014 custom episode player
    Embed:  <div data-ta-player="ep135"></div>
            <script src="https://jay0997.github.io/ta-player/player.js" defer></script>      */
@@ -248,80 +248,57 @@
     [this.el.l0, this.el.l1, this.el.l2].forEach(function (el) { el.addEventListener('click', function () { if (el.dataset.t) self.seek(parseFloat(el.dataset.t) - 0.3, true); }); });
   };
 
-  // ---- PILOT (EP179, opt-in via data-ta-ytc on the embed div): "Continue on YouTube" corner panel ----
-  // Riverside stays the engine. The panel only links out: it never loads a YouTube player, and hover never pauses or opens anything.
-  var YTC_CHANNEL = 'https://www.youtube.com/channel/UCEUXqlregig6vcrvuVNGlKg';
-  var YTC_CSS = '.ta-ytc{position:absolute;top:10px;right:10px;z-index:4;display:flex;flex-direction:column;align-items:stretch;gap:6px;padding:8px;border-radius:12px;background:rgba(6,7,11,.62);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:0 6px 20px rgba(0,0,0,.45);opacity:0;transform:translateY(-4px);pointer-events:none;transition:opacity .25s,transform .25s;font-family:Inter,system-ui,sans-serif;max-width:calc(100% - 20px)}' +
+  // ---- PILOT (EP179, opt-in via data-ta-ytc on the embed div) ----
+  // Riverside stays the engine. Nothing here loads a YouTube player; hover never pauses or opens anything.
+  // 1) The small "Watch on YouTube" link under the video quietly carries the current second (no time shown).
+  // 2) Exit intent only (cursor leaving the video or heading off the top): one "Continue on YouTube" bridge, a few seconds, never blocks.
+  var YTC_CSS = '.ta-ytc{position:absolute;top:10px;right:10px;z-index:4;padding:6px;border-radius:12px;background:rgba(6,7,11,.62);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:0 6px 20px rgba(0,0,0,.45);opacity:0;transform:translateY(-4px);pointer-events:none;transition:opacity .25s,transform .25s;font-family:Inter,system-ui,sans-serif}' +
     '.ta-ytc.on{opacity:1;transform:none;pointer-events:auto}' +
-    '.ta-root.ta-root .ta-ytc a{display:flex;align-items:center;gap:8px;padding:7px 11px;border-radius:8px;color:#fff;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.04em;white-space:nowrap;line-height:1.2}' +
-    '.ta-root.ta-root .ta-ytc a.ta-ytc1{background:#670019;border:1px solid #ff2d55;box-shadow:0 0 10px rgba(255,45,85,.3)}' +
-    '.ta-root.ta-root .ta-ytc a.ta-ytc1:hover,.ta-root.ta-root .ta-ytc a.ta-ytc1:focus-visible{box-shadow:0 0 16px rgba(255,45,85,.6)}' +
-    '.ta-root.ta-root .ta-ytc a.ta-ytc2{color:#c9ced8;font-weight:600;border:1px solid rgba(255,255,255,.14)}' +
-    '.ta-root.ta-root .ta-ytc a.ta-ytc2:hover,.ta-root.ta-root .ta-ytc a.ta-ytc2:focus-visible{color:#fff;border-color:rgba(255,255,255,.4)}' +
+    '.ta-root.ta-root .ta-ytc a{display:flex;align-items:center;gap:8px;padding:7px 11px;border-radius:8px;color:#fff;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.04em;white-space:nowrap;line-height:1.2;background:#670019;border:1px solid #ff2d55;box-shadow:0 0 10px rgba(255,45,85,.3)}' +
+    '.ta-root.ta-root .ta-ytc a:hover,.ta-root.ta-root .ta-ytc a:focus-visible{box-shadow:0 0 16px rgba(255,45,85,.6)}' +
     '.ta-ytc a:focus-visible{outline:2px solid #fff;outline-offset:2px}' +
     '.ta-ytc svg{width:16px;height:12px;flex:none}' +
-    '.ta-ytcbtn{display:none;position:absolute;top:10px;right:10px;z-index:4;align-items:center;gap:6px;height:32px;padding:0 11px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(6,7,11,.62);color:#fff;font:700 11px/1 Inter,system-ui,sans-serif;letter-spacing:.1em;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}' +
-    '.ta-ytcbtn svg{width:16px;height:12px}' +
-    '.ta-ytc-touch .ta-ytcbtn{display:inline-flex}' +
-    '.ta-ytc-touch .ta-ytc{top:50px}' +
-    '.ta-ytc-touch.ta-ytc-open .ta-ytcbtn{background:#670019;border-color:#ff2d55}';
+    '@media (hover:none){.ta-root.ta-root a.ta-ytlink{padding:12px 16px 12px 0;margin-top:-4px;margin-bottom:-12px}}';
   var YT_ICON = '<svg viewBox="0 0 16 12" aria-hidden="true"><rect width="16" height="12" rx="3" fill="#ff0033"/><path d="M6.4 3.4v5.2L10.8 6z" fill="#fff"/></svg>';
 
   Player.prototype.ytc = function () {
-    var self = this, d = this.d, r = this.root, box = r.querySelector('.ta-video'), v = r.querySelector('.ta-vid');
+    var self = this, d = this.d, r = this.root, box = r.querySelector('.ta-video'), v = r.querySelector('.ta-vid'), il = r.querySelector('a.ta-ytlink');
     if (!box || !v) return;
     if (!document.getElementById('ta-ytc-css')) { var st = document.createElement('style'); st.id = 'ta-ytc-css'; st.textContent = YTC_CSS; document.head.appendChild(st); }
-    var touch = window.matchMedia && window.matchMedia('(hover: none)').matches;
-    var base = 'https://youtu.be/' + encodeURIComponent(d.youtube);
-    var p = h('div', 'ta-ytc'); p.setAttribute('role', 'group'); p.setAttribute('aria-label', 'Watch on YouTube');
-    p.innerHTML = '<a class="ta-ytc1" href="' + base + '" target="_blank" rel="noopener">' + YT_ICON + '<span>Watch on YouTube \u2197</span></a>' +
-      '<a class="ta-ytc2" href="' + YTC_CHANNEL + '" target="_blank" rel="noopener"><span>Explore our YouTube channel \u2197</span></a>';
-    box.appendChild(p);
-    var a1 = p.querySelector('.ta-ytc1'), s1 = a1.querySelector('span'), a2 = p.querySelector('.ta-ytc2');
-    var started = false, ended = false, hovering = false, hideT = 0, lastExit = 0;
-    v.addEventListener('play', function () { started = true; ended = false; refresh(); });
-    v.addEventListener('ended', function () { ended = true; refresh(); });
-    v.addEventListener('seeked', function () { if (v.currentTime < d.duration - 2) ended = false; refresh(); });
-    // the link always carries the moment the visitor is at right now
-    var refresh = function () {
+    var base = 'https://youtu.be/' + encodeURIComponent(d.youtube), started = false, ended = false;
+    v.addEventListener('play', function () { started = true; ended = false; });
+    v.addEventListener('ended', function () { ended = true; });
+    v.addEventListener('seeked', function () { if (v.currentTime < d.duration - 2) ended = false; });
+    // where YouTube should open: the current second while playing or paused, the plain link before playback or at the end
+    var dest = function () {
       var t = Math.floor(v.currentTime || 0);
-      if (ended || (started && t >= Math.floor(d.duration) - 1)) { s1.textContent = 'Watch again on YouTube \u2197'; a1.href = base; }
-      else if (started || t > 0) { s1.textContent = 'Continue on YouTube at ' + fmt(t) + ' \u2197'; a1.href = base + '?t=' + t; }
-      else { s1.textContent = 'Watch on YouTube \u2197'; a1.href = base; }
+      if (ended || t >= Math.floor(d.duration) - 1 || (!started && t <= 0)) return base;
+      return base + '?t=' + t;
     };
-    this.ytcRefresh = refresh;
-    var tick = 0;
-    var show = function (ms) {
-      refresh(); p.classList.add('on'); r.classList.add('ta-ytc-open');
-      if (!tick) tick = setInterval(refresh, 500);
-      clearTimeout(hideT); if (ms) hideT = setTimeout(maybeHide, ms);
-    };
-    var hide = function () { clearTimeout(hideT); p.classList.remove('on'); r.classList.remove('ta-ytc-open'); clearInterval(tick); tick = 0; };
-    var maybeHide = function () { if (hovering || p.contains(document.activeElement)) { hideT = setTimeout(maybeHide, 1200); return; } hide(); };
-    // leaving for YouTube: pause here first so there's never double audio, then the real link opens in a new tab
-    var go = function () { refresh(); try { self.doPause(); } catch (e) {} };
-    [a1, a2].forEach(function (a) { a.addEventListener('pointerdown', refresh); a.addEventListener('click', go); a.addEventListener('focus', function () { show(0); }); a.addEventListener('blur', function () { hideT = setTimeout(maybeHide, 300); }); });
-    p.addEventListener('pointerenter', function () { hovering = true; });
-    p.addEventListener('pointerleave', function () { hovering = false; hideT = setTimeout(maybeHide, 1500); });
-    r.addEventListener('keydown', function (e) { if (e.key === 'Escape' && p.classList.contains('on')) { hide(); if (p.contains(document.activeElement)) document.activeElement.blur(); } });
-    if (touch) {
-      r.classList.add('ta-ytc-touch');
-      var b = h('button', 'ta-ytcbtn', YT_ICON + '<span>YOUTUBE</span>'); b.type = 'button'; b.setAttribute('aria-label', 'YouTube options'); b.setAttribute('aria-expanded', 'false');
-      box.appendChild(b);
-      b.addEventListener('click', function (e) { e.stopPropagation(); if (p.classList.contains('on')) hide(); else show(0); b.setAttribute('aria-expanded', p.classList.contains('on') ? 'true' : 'false'); });
-      document.addEventListener('click', function (e) { if (p.classList.contains('on') && !p.contains(e.target) && e.target !== b) { hide(); b.setAttribute('aria-expanded', 'false'); } });
-      return;
-    }
-    // pointer: show on intentional movement over the video (a few px), fade after 2.5s idle
-    var lx = -1, ly = -1;
-    box.addEventListener('pointermove', function (e) {
-      if (e.pointerType !== 'mouse' && e.pointerType !== 'pen') return;
-      if (lx >= 0 && Math.abs(e.clientX - lx) + Math.abs(e.clientY - ly) < 4) return;
-      lx = e.clientX; ly = e.clientY; show(2500);
+    var p = h('div', 'ta-ytc'); p.setAttribute('aria-hidden', 'true');
+    p.innerHTML = '<a href="' + base + '" target="_blank" rel="noopener" tabindex="-1">' + YT_ICON + '<span>Continue on YouTube \u2197</span></a>';
+    box.appendChild(p);
+    var pa = p.querySelector('a'), links = [pa].concat(il ? [il] : []);
+    var fresh = function () { var u = dest(); links.forEach(function (a) { a.href = u; }); };
+    // leaving for YouTube: pause here first so there's never double audio; the real link opens in a new tab
+    links.forEach(function (a) {
+      ['pointerdown', 'mouseenter', 'focus', 'touchstart'].forEach(function (ev) { a.addEventListener(ev, fresh, { passive: true }); });
+      a.addEventListener('click', function () { fresh(); try { self.doPause(); } catch (e) {} });
     });
-    // exit intent (Jay): when the cursor heads out of the player or off the page, put the bridge up for a few seconds. Never blocks, never more than every 20s.
-    var bridge = function () { if (self.mode !== 'watch' || !box.offsetWidth) return; var now = Date.now(); if (now - lastExit < 20000) return; lastExit = now; show(4000); };
-    box.addEventListener('pointerleave', function (e) { lx = -1; if (e.pointerType === 'mouse' && started) bridge(); });
+    if (window.matchMedia && window.matchMedia('(hover: none)').matches) return; // touch: the small link under the video is the whole thing
+    var hovering = false, hideT = 0, lastExit = 0;
+    var hide = function () { clearTimeout(hideT); p.classList.remove('on'); p.setAttribute('aria-hidden', 'true'); pa.tabIndex = -1; };
+    var maybeHide = function () { if (hovering) { hideT = setTimeout(maybeHide, 1200); return; } hide(); };
+    var bridge = function () {
+      if (self.mode !== 'watch' || !box.offsetWidth || !started || ended) return;
+      var now = Date.now(); if (now - lastExit < 20000) return; lastExit = now;
+      fresh(); p.classList.add('on'); p.removeAttribute('aria-hidden'); pa.tabIndex = 0;
+      clearTimeout(hideT); hideT = setTimeout(maybeHide, 4000);
+    };
+    p.addEventListener('pointerenter', function () { hovering = true; });
+    p.addEventListener('pointerleave', function () { hovering = false; clearTimeout(hideT); hideT = setTimeout(maybeHide, 1500); });
+    r.addEventListener('keydown', function (e) { if (e.key === 'Escape' && p.classList.contains('on')) hide(); });
+    box.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') bridge(); });
     document.addEventListener('mouseout', function (e) {
       if (e.relatedTarget || e.clientY > 8) return;
       var rc = box.getBoundingClientRect(); if (rc.bottom < 0 || rc.top > window.innerHeight) return;
