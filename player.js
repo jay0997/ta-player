@@ -790,9 +790,28 @@
     '876e5cc9-b941-480e-b756-f63859c8e8a8': 8.14, // Caroline
     'f2c9a169-3a85-48a6-8b36-4fd4e1d15e50': 51.35 // Damien (stinger + Jay's audio note skipped on the site, Jay OK'd 2026-12-20)
   };
+  // every past Detention by Riverside episode id, so a retitle can't lose the broken sign (Jay 2026-12-29: all Detention
+  // pages start clean, light, fall and end broken). Kelsy & Ayden are regular episodes (Jay 2026-12-20), so they're not here.
+  var DET_IDS = {
+    'db484e1f-bdf5-4621-b0b9-0415805c058a': 1, // Detention Diaries
+    'b3361fa0-88fa-4200-8ae5-29e9b03b7041': 1, // Bear in a locker room
+    'abab571a-4098-41f3-9c9a-4cd20c54b4c0': 1, // Pearl Gonzalez
+    'f2c9a169-3a85-48a6-8b36-4fd4e1d15e50': 1, // Damien Dibbell
+    '8e8f8ed4-d5f6-40b8-93b2-08b5694578a4': 1, // Tyler Council, The Reel Idiots
+    '876e5cc9-b941-480e-b756-f63859c8e8a8': 1, // Caroline
+    '3695afd8-e8b4-4c8f-8eaf-e8ab832833c8': 1, // Jonah, Indie Films
+    'f523ec26-513a-4550-a52f-7ae0f1b646f1': 1, // Jonah, Generational Gaps
+    'b7960101-c530-476c-b887-eb3771560ec1': 1, // Andre & Niki Pt 1
+    '077bb0ab-5dc8-4fa4-ab01-950fc460d803': 1, // Andre & Niki Pt II
+    '116ff6c6-cdff-458c-a497-886bf14f9331': 1, // Dan, Willie Nelson's Braid
+    'ecc6f61b-b930-44d7-beaf-c1e529524878': 1, // Hernando, Sniffies
+    '76b82632-85f6-4c12-9e7e-0e358a1393b9': 1  // Tyler Council, Hype Your Friends
+  };
   function isDetention(d, title) {
     if (d && typeof d.detention === 'boolean') return d.detention;
-    return /^\s*(bonus!?\s*)?detention\b/i.test(title || '');
+    if (d && DET_IDS[liteEpisodeId(d.audio)]) return true;
+    // "Detention ...", "\"Detention ...", "Bonus! Detention ...", "Bonus Live & Uncut! Detention Episode ..."
+    return /^\W*(bonus\b.*?\b)?detention\b/i.test(title || '');
   }
   function dLightning(c, x0, y0, x1, y1, seed, width) {
     c.beginPath(); c.moveTo(x0, y0);
