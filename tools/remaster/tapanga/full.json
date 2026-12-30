@@ -14,56 +14,56 @@
    "video",
    "page",
    "images: cover, guest, poster, share"
-  ]
+  ],
+  "released": true
  },
- "folder": null,
- "number": 2,
+ "folder": "ep001",
+ "number": 1,
  "title": "Breaking the Mold",
- "subtitle": "Heavy Metal and Beyond",
+ "subtitle": "Music, Identity & Being Yourself",
  "guest": "Tapanga Lee",
  "guestShort": "Tapanga",
  "speakers": [
   "Jay",
   "Tapanga Lee"
  ],
- "youtube": null,
- "audio": null,
- "video": null,
- "page": null,
+ "youtube": "nFBbCqIO7D0",
+ "audio": "https://hosting-media.riverside.com/media/clips/6b316cfb4d159818036ad796/the-tragedy-academy-podcast-2026-12-27__19-54-36.mp3",
+ "video": "https://hosting-media.riverside.com/media/clips/6b316cfb4d159818036ad796/the-tragedy-academy-podcast-2026-12-27__19-54-36.mp4",
+ "page": "https://www.thetragedyacademy.com/breaking-the-mold-heavy-metal-and-beyond-with-tapanga-lee-1/",
  "blurb": "One of the show's very first fans, Tapanga Lee grew up with Motown, R&B and Metallica under one roof, then got told at school she \"talked white.\" Hockey, Chicago, managing an Anthrax tribute band, and why nobody gets to tell you who you are.",
  "guestCard": {
   "photo": "guest.jpg",
   "role": "Early Tragedy Academy supporter · Manager, Among the Living Chicago",
   "bio": "Tapanga Lee is an early supporter of The Tragedy Academy and a music fan involved in Chicago's metal scene. She manages Among the Living Chicago, an Anthrax tribute band.",
-  "links": []
+  "links": [],
+  "profile": "https://www.thetragedyacademy.com/guests/tapanga-lee/"
  },
- "resources": {
-  "links": []
- },
+ "resources": null,
  "more": [
   {
    "tag": "MUSIC",
-   "title": "From Bonham to Buddha and Back: The Slow Enlightenment of the Hard Rock Drummer by Clementine Moss",
+   "title": "Loud Music, Quiet Practice: Drumming, Grief & Meditation with Clementine Moss",
    "url": "https://www.thetragedyacademy.com/from-bonham-to-buddha-and-back-the-slow-enlightenment-of-the-hard-rock-drummer-by-clementine-moss/",
-   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+   "img": "https://jay0997.github.io/ta-player/img/more/clementinemoss.jpg"
   },
   {
    "tag": "PUNK ROCK",
-   "title": "Special Guest: Andrew Nethery - BURY US! A Punk Rock Uprising",
+   "title": "A Punk Rock Uprising: Music, Identity & Resistance with Andrew Nethery",
    "url": "https://www.thetragedyacademy.com/special-guest-andrew-nethery-bury-us-a-punk-rock-uprising/",
-   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+   "img": "https://jay0997.github.io/ta-player/img/more/andrewnethery.jpg"
   },
   {
    "tag": "MUSIC",
-   "title": "Unraveling the Healing Power of Music with Emma G",
+   "title": "Finding Words Through Music: Songwriting, Youth & Self-Expression with Emma G",
    "url": "https://www.thetragedyacademy.com/unraveling-the-healing-power-of-music-with-emma-g/",
-   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+   "img": "https://jay0997.github.io/ta-player/img/more/withemmag.jpg"
   },
   {
-   "tag": "WHERE IT STARTED",
-   "title": "The Tragedy Academy - Embracing Life's Lessons Through Tragedy and Triumph",
-   "url": "https://www.thetragedyacademy.com/the-tragedy-academy-embracing-lifes-lessons-through-tragedy-and-triumph/",
-   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+   "tag": "REMASTERED · FAMILY",
+   "title": "More Than My Story: Family, Belonging & Being Seen with Jazmine Brown",
+   "url": "https://www.thetragedyacademy.com/journey-of-resilience-jazmine-browns-empowering-story-1/",
+   "img": "https://jay0997.github.io/ta-player/img/more/withjazminebrown.jpg"
   }
  ]
 }

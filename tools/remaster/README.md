@@ -21,3 +21,9 @@ Every episode in the remaster queue gets its **full** ta-player (Bruce / Tyler /
 4. Images into the work folder `img/<slug>_{cover,guest,poster,share}.jpg`: cover = new remaster cover, poster = 1920x1080 from the 4K thumbnail, share = 1200x630, guest = from the cover or Podpage guest photo.
 5. Copy the kit into the work folder, `python3 tools/archive/build_full.py <slug>`. Lessons are re-found by quote anywhere in the new words (nearest to the old time), so the remaster's new open/cuts don't break them.
 6. Push to main, wait for Pages, then Podpage `custom_embed_html` on the new episode page (Tyler's embed with the folder swapped). Update `latest.json` only if this is the newest release.
+
+## Dec 30 2026: release-day pipeline used for EP001 / EP002 (no browser needed)
+Scripts in `tools/remaster/pipeline/` (work folder paths are at the top of each):
+1. `tx.py <n>`: Whisper large-v3-turbo on the published full-quality audio. 2. `merge.py` + `gaps.py`: settled phrase list re-timed to the new words, stretches still quiet are listed for hand picks. 3. `words.py`: new words + punctuation from the older words file where they match. 4. `diar.py` + `spk.py`: who is talking, by voice. 5. `final.py`: spelling fixes (`fix2.txt`), extra phrases (`fix.json`), writes `data.json`. 6. `../../archive/tamir-release/eq.py`, then `archive/eq_speakers.py` (byte 0 = who is talking; without it the Conversation graph is empty). 7. `build_full.py`, then `arch.py` (floating words on the Episodes-page card).
+- Hook-up: add the new Riverside episode id to `FULL` in `player.js`. The new Podpage page then shows the full player by itself; nothing to paste in Podpage.
+- Poster/share/cover/guest images: from the full-size thumbnail PNG and 3000px cover only.
