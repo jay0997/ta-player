@@ -14,56 +14,56 @@
    "video",
    "page",
    "images: cover, guest, poster, share"
-  ]
+  ],
+  "released": true
  },
- "folder": null,
+ "folder": "ep012",
  "number": 12,
- "title": "We're All Traumatized Children",
- "subtitle": "Art, Empathy & the Patterns We Inherit",
+ "title": "What Art Lets Us Say",
+ "subtitle": "Emotion, Empathy & Inherited Patterns",
  "guest": "Christine Twyman",
  "guestShort": "Christine",
  "speakers": [
   "Jay",
   "Christine Twyman"
  ],
- "youtube": null,
- "audio": null,
- "video": null,
- "page": null,
+ "youtube": "K6v5oXYLOGQ",
+ "audio": "https://hosting-media.riverside.com/media/clips/6b332e6ba5d31ff947978cb9/the-tragedy-academy-podcast-2026-12-29__3-52-12.mp3",
+ "video": "https://hosting-media.riverside.com/media/clips/6b332e6ba5d31ff947978cb9/the-tragedy-academy-podcast-2026-12-29__3-52-12.mp4",
+ "page": "https://www.thetragedyacademy.com/special-guest-christine-twyman-were-all-traumatized-children-1/",
  "blurb": "Christine Twyman makes art to find words for things people carry without a name. Writing, acting, the gender roles nobody chose, and the emotional harm that gets handed down long before anyone calls it harm.",
  "guestCard": {
   "photo": "guest.jpg",
   "role": "Actor & Director",
   "bio": "Christine Twyman, also known as Chrissy, is an actor and director. Originally from Philadelphia, she works in Los Angeles.",
-  "links": []
+  "links": [],
+  "profile": "https://www.thetragedyacademy.com/guests/christine-twyman/"
  },
- "resources": {
-  "links": []
- },
+ "resources": null,
  "more": [
   {
-   "tag": "MASCULINITY",
-   "title": "Justin Long on Overcoming Trauma, Toxic Masculinity, and Finding Self-Worth",
+   "tag": "SELF-WORTH",
+   "title": "Finding Self-Worth: Trauma, Recovery & Being Yourself with Justin B. Long",
    "url": "https://www.thetragedyacademy.com/justin-long-on-overcoming-trauma-toxic-masculinity-and-finding-self-worth/",
-   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+   "img": "https://jay0997.github.io/ta-player/img/more/justinblong.jpg"
   },
   {
-   "tag": "FEMININITY",
-   "title": "Unmasking Femininity and Embracing the Present: A Conversation with Leslie Draffin",
+   "tag": "BEING SEEN",
+   "title": "Beyond the Public Image: Identity, Shame & Being Seen with Leslie Draffin",
    "url": "https://www.thetragedyacademy.com/unmasking-femininity-and-embracing-the-present-a-conversation-with-leslie-draffin/",
-   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+   "img": "https://jay0997.github.io/ta-player/img/more/lesliedraffin.jpg"
   },
   {
-   "tag": "INHERITED TRAUMA",
-   "title": "Roots of Healing: Breaking Free from Trauma with Hannah Spanke",
+   "tag": "INHERITED PATTERNS",
+   "title": "Roots of Healing: Shame, Patterns & Self-Forgiveness with Hannah Spanke",
    "url": "https://www.thetragedyacademy.com/roots-of-healing-breaking-free-from-trauma-with-hannah-spanke/",
-   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+   "img": "https://jay0997.github.io/ta-player/img/more/hannahspanke.jpg"
   },
   {
    "tag": "ACTING",
-   "title": "Special Guest: Theoni Bekiari - I am here.",
+   "title": "I Am Here: Art, Identity & Self-Acceptance with Theoni Bekiari",
    "url": "https://www.thetragedyacademy.com/special-guest-theoni-bekiari-i-am-here/",
-   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+   "img": "https://jay0997.github.io/ta-player/img/more/theonibekiari.jpg"
   }
  ]
 }

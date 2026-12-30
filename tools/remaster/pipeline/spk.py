@@ -4,7 +4,15 @@ from sklearn.linear_model import LogisticRegression
 k=sys.argv[1];D=json.load(open(k+'/words.json'));W=D['W'];S0=np.array(D['S']);E=np.load(k+'/emb.npy');H=.4
 t=np.array([(w[0]+w[1])/2 for w in W]);c=np.arange(len(E))*H
 tr=[];y=[]
-for i,x in enumerate(c):
+if len(sys.argv)>2:   # no usable old speaker labels: cluster the voices, and pick Jay by voice from an episode already done
+    from sklearn.cluster import KMeans
+    R=json.load(open('tapanga/words2.json'));Er=np.load('tapanga/emb.npy');j=[int((w[0]+w[1])/2/H) for w,q in zip(R['W'],R['S']) if q==0];jc=Er[j].mean(0);jc/=np.linalg.norm(jc)
+    talk=[i for i,x in enumerate(c) if ((t>x-.8)&(t<x+.8)).sum()>=4]
+    km=KMeans(2,n_init=10,random_state=0).fit(E[talk]);C2=km.cluster_centers_/np.linalg.norm(km.cluster_centers_,axis=1,keepdims=True);cj=C2@jc;J=int(cj.argmax());print('likeness to Jay',cj.round(2),'sizes',np.bincount(km.labels_))
+    m=E[talk]@C2.T;mg=m[:,J]-m[:,1-J];q=np.abs(mg)>np.quantile(np.abs(mg),.35)
+    tr=[talk[i] for i in range(len(talk)) if q[i]];y=[int(mg[i]<0) for i in range(len(talk)) if q[i]]
+else:
+  for i,x in enumerate(c):
     m=(t>x-2)&(t<x+2)
     if m.sum()>=8 and S0[m].min()==S0[m].max():tr.append(i);y.append(S0[m][0])
 tr=np.array(tr);y=np.array(y);X=E[tr]

@@ -8,6 +8,11 @@ for L in open(k+'/fix2.txt').read().splitlines():
             for j in range(len(A)):
                 p=re.search(r'[.,?!]*$',W[i+j][2]).group(0);forced=nz(A[j])==nz(B[j]) or re.search(r'[.,?!]$',B[j]);W[i+j][2]=B[j] if re.search(r'[.,?!]$',B[j]) or re.search(r'[.,?!]$',A[j]) else B[j]+p
     if not c:print('  no match:',a)
+i=0
+while i<len(W):
+    if W[i][2].startswith('~'):
+        W[i-1][1]=W[i][1];W[i-1][2]=W[i-1][2].rstrip('.,?!')+(re.search(r'[.,?!]*$',W[i][2]).group(0));del W[i];del S[i]
+    else:i+=1
 if k=='tapanga':
     for i,w in enumerate(W):
         if 32.5<w[0]<35.6 and nz(w[2]) in('i','am','great','how','are','you'):S[i]=1

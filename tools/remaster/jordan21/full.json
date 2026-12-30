@@ -14,36 +14,47 @@
    "video",
    "page",
    "images: cover, guest, poster, share"
-  ]
+  ],
+  "released": true
  },
- "folder": null,
+ "folder": "ep010",
  "number": 10,
- "title": "Martial Arts & Wellness",
- "subtitle": "Stunts, Tai Chi & Staying a Student",
+ "title": "Always a Student",
+ "subtitle": "Martial Arts, Movement & Growth",
  "guest": "Jordan Delagrange",
  "guestShort": "Jordan",
  "speakers": [
   "Jay",
   "Jordan Delagrange"
  ],
- "youtube": null,
- "audio": null,
- "video": null,
- "page": null,
+ "youtube": "S3bonMdlXH8",
+ "audio": "https://hosting-media.riverside.com/media/clips/6b33282886a92a37881002c4/the-tragedy-academy-podcast-2026-12-29__3-25-29.mp3",
+ "video": "https://hosting-media.riverside.com/media/clips/6b33282886a92a37881002c4/the-tragedy-academy-podcast-2026-12-29__3-25-29.mp4",
+ "page": "https://www.thetragedyacademy.com/special-guest-jordan-delagrange-martial-arts-wellness-1/",
  "blurb": "Jordan Delagrange went to a martial arts seminar and came out with an invitation to train with a Hollywood stuntman. Tai chi, Bruce Lee, Chinese medicine, and staying a student even while you teach.",
  "guestCard": {
   "photo": "guest.jpg",
   "role": "Martial artist · Founder, Sanctuary of Art and Healing",
-  "bio": "Jordan Delagrange is a martial artist, military veteran and founder of Sanctuary of Art and Healing. He trains in stunt work and studies acupuncture and Chinese medicine.",
+  "bio": "Jordan Delagrange is a martial artist, Marine veteran and founder of Sanctuary of Art and Healing. He has trained in stunt work and studies acupuncture and Chinese medicine.",
   "links": [
+   [
+    "Sanctuary of Art and Healing",
+    "https://www.sanctuaryofartandhealing.com"
+   ],
    [
     "Instagram",
     "https://www.instagram.com/martialartsandwellness/"
    ]
-  ]
+  ],
+  "profile": "https://www.thetragedyacademy.com/guests/jordan-delagrange/"
  },
  "resources": {
   "links": [
+   [
+    "Sanctuary of Art and Healing",
+    "Jordan's practice",
+    "https://www.sanctuaryofartandhealing.com"
+   ],
    [
     "Martial Arts and Wellness on Instagram",
     "Follow Jordan",
@@ -54,27 +65,27 @@
  "more": [
   {
    "tag": "SAME GUEST, LATER",
-   "title": "The Transformative Journey of Fighter Jordan Delagrange",
+   "title": "More Than Winning & Losing: Fighting, Identity & Starting Again with Jordan Delagrange",
    "url": "https://www.thetragedyacademy.com/the-transformative-journey-of-fighter-jordan-delagrange/",
-   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+   "img": "https://jay0997.github.io/ta-player/img/more/losingfightingidentity.jpg"
   },
   {
    "tag": "MARTIAL ARTS",
    "title": "Exploring Mentalism, Martial Arts, and Self-Discovery with Jon Pritchard",
    "url": "https://www.thetragedyacademy.com/exploring-mentalism-martial-arts-and-self-discovery-with-jon-pritchard/",
-   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+   "img": "https://jay0997.github.io/ta-player/img/more/jonpritchard.jpg"
   },
   {
    "tag": "FIGHTER'S PHILOSOPHY",
    "title": "Fighter's Philosophy: How Bobby Maximus Knocks Out Fear with Kindness",
    "url": "https://www.thetragedyacademy.com/fighters-philosophy-how-bobby-maximus-knocks-out-fear-with-kindness/",
-   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+   "img": "https://jay0997.github.io/ta-player/img/more/bobbymaximus.jpg"
   },
   {
    "tag": "MEDITATION",
-   "title": "Finding Calm Amidst Chaos with Ann Swanson",
+   "title": "Calm Amidst Chaos: Meditation for the Real World with Ann Swanson",
    "url": "https://www.thetragedyacademy.com/finding-calm-amidst-chaos-with-ann-swanson/",
-   "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"
+   "img": "https://jay0997.github.io/ta-player/img/more/annswanson.jpg"
   }
  ]
 }
