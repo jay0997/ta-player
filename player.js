@@ -1093,7 +1093,9 @@
     '18a0cbc3-1120-443f-a6b7-c8c9c499bbf8': 'ep001', // Tapanga Lee
     '2d867385-67a5-4d4f-9a8d-cac0796b6043': 'ep002', // Jazmine Brown
     'cb2114c0-01bb-4914-9d41-761eff481ae5': 'ep010', // Jordan Delagrange
-    'ded48723-8f9c-4d92-a96f-602ab9361bdb': 'ep012' // Christine Twyman
+    'ded48723-8f9c-4d92-a96f-602ab9361bdb': 'ep012', // Christine Twyman
+    '93b5b910-9ca6-40d3-b509-7152cdef25cc': 'ep004', // Sarah Donna
+    'f76250b6-bea2-493f-a552-08479d04d38c': 'ep005' // Mike Barker
   };
   var FULL_CSS = '.post-content > img:has(+ .post-content-body [data-ta-player]){display:none !important}' +
     '.row:has(.post-content [data-ta-player])>.col-lg-7{flex:0 0 100%;max-width:100%}' +
