@@ -1,31 +1,105 @@
 {
  "kit": {
-  "queue": 111, "episode": "EP006", "archiveId": "0a10ae34-91ea-484a-8a1e-5aa7be857faa",
+  "queue": 111,
+  "episode": "EP006",
+  "archiveId": "0a10ae34-91ea-484a-8a1e-5aa7be857faa",
   "oldPage": "https://www.thetragedyacademy.com/cultivating-creativity-compassion-niloos-artistic-journey/",
-  "gary": false, "room": false,
+  "gary": false,
+  "room": false,
   "notes": "Solo Jay with Niloo. Gary not on: show notes say only Jay and the words never mention Gary. Links are the three from the current show notes (Instagram, Facebook, A Tribe Called Love). The Shahya collaboration after the conversation is mentioned in the notes; not covered in the lessons. Speaker letters in the archive words are sometimes swapped (Niloo heard on the J track early on).",
-  "atRelease": ["folder", "youtube", "audio", "video", "page", "images: cover, guest, poster, share"]
+  "atRelease": [
+   "folder",
+   "youtube",
+   "audio",
+   "video",
+   "page",
+   "images: cover, guest, poster, share"
+  ],
+  "released": true
  },
- "folder": null,
+ "folder": "ep006",
  "number": 6,
- "title": "Cultivating Creativity & Compassion",
- "subtitle": "Niloo on Comedy, Music & Checking In",
+ "title": "Make Room for Feeling",
+ "subtitle": "Comedy, Music & Compassion",
  "guest": "Niloo",
  "guestShort": "Niloo",
- "speakers": ["Jay", "Niloo"],
- "youtube": null, "audio": null, "video": null, "page": null,
+ "speakers": [
+  "Jay",
+  "Niloo"
+ ],
+ "youtube": "WI6zCCHcLao",
+ "audio": "https://hosting-media.riverside.com/media/clips/6b316f5bffefe10e3e164e63/the-tragedy-academy-podcast-2026-12-27__20-4-43.mp3",
+ "video": "https://hosting-media.riverside.com/media/clips/6b316f5bffefe10e3e164e63/the-tragedy-academy-podcast-2026-12-27__20-4-43.mp4",
+ "page": "https://www.thetragedyacademy.com/cultivating-creativity-compassion-niloos-artistic-journey-1/",
  "blurb": "Niloo keeps an alarm three days a week to check on an elderly friend and her cat. Comedy that punches up, Persian roots, crying as a biological function, animal rescue, and why the words we choose matter.",
  "guestCard": {
   "photo": "guest.jpg",
   "role": "Actor, vocalist & stand-up comic",
   "bio": "Niloo is an actor, vocalist, and stand-up comic in Los Angeles. Her musical projects include 26 Orchestra and A Tribe Called Love, and she works in animal rescue and produces the comedy show That's Funny Niloo.",
-  "links": [["Instagram", "https://www.instagram.com/thats_funny_niloo/"], ["Facebook", "https://www.facebook.com/thatsfunnyniloo"], ["A Tribe Called Love", "https://www.instagram.com/a_tribe_called_love/"]]
+  "links": [
+   [
+    "Instagram",
+    "https://www.instagram.com/thats_funny_niloo/"
+   ],
+   [
+    "Facebook",
+    "https://www.facebook.com/thatsfunnyniloo"
+   ],
+   [
+    "A Tribe Called Love",
+    "https://www.instagram.com/a_tribe_called_love/"
+   ]
+  ],
+  "profile": "https://www.thetragedyacademy.com/guests/niloo/"
  },
- "resources": {"links": [["That's Funny Niloo on Instagram", "Follow Niloo", "https://www.instagram.com/thats_funny_niloo/"], ["That's Funny Niloo on Facebook", "Niloo's comedy page", "https://www.facebook.com/thatsfunnyniloo"], ["A Tribe Called Love", "Music collective with conscious lyrics", "https://www.instagram.com/a_tribe_called_love/"]]},
+ "resources": {
+  "links": [
+   [
+    "That's Funny Niloo on Instagram",
+    "Follow Niloo",
+    "https://www.instagram.com/thats_funny_niloo/"
+   ],
+   [
+    "That's Funny Niloo on Facebook",
+    "Niloo's comedy page",
+    "https://www.facebook.com/thatsfunnyniloo"
+   ],
+   [
+    "A Tribe Called Love",
+    "Music collective with conscious lyrics",
+    "https://www.instagram.com/a_tribe_called_love/"
+   ],
+   [
+    "“Niloo” by Shahya",
+    "The song after the sign-off",
+    "https://music.apple.com/us/album/niloo-single/1754029751"
+   ]
+  ]
+ },
  "more": [
-  {"tag": "COMEDY", "title": "Behind the Mask: Aaron Gold's Journey of Comedy and Candidness", "url": "https://www.thetragedyacademy.com/behind-the-mask-aaron-golds-journey-of-comedy-and-candidness/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
-  {"tag": "ANIMALS", "title": "Daniel Maigler on Mental Health, Emotional Support Animals, and Authenticity", "url": "https://www.thetragedyacademy.com/daniel-maigler-on-mental-health-emotional-support-animals-and-authenticity/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
-  {"tag": "IMMIGRANT EXPERIENCE", "title": "Navigating the Immigrant Experience: A Conversation with Krishnni Khanna", "url": "https://www.thetragedyacademy.com/navigating-the-immigrant-experience-a-conversation-with-krishnni-khanna/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"},
-  {"tag": "MUSIC", "title": "Unraveling the Healing Power of Music with Emma G", "url": "https://www.thetragedyacademy.com/unraveling-the-healing-power-of-music-with-emma-g/", "img": "https://media.podpage.com/podcasts/13064709483445/images/2aa44f71-4c1f-524c-bbb3-488ad1046fb1.jpg"}
+  {
+   "tag": "COMEDY",
+   "title": "Humor With Nothing to Hide: Comedy, Depression & Being Seen with Aaron Gold",
+   "url": "https://www.thetragedyacademy.com/behind-the-mask-aaron-golds-journey-of-comedy-and-candidness/",
+   "img": "https://jay0997.github.io/ta-player/img/more/withaarongold.jpg"
+  },
+  {
+   "tag": "ANIMALS",
+   "title": "Connection That Carries Us: Mental Health & Animal Companions with Daniel Maigler",
+   "url": "https://www.thetragedyacademy.com/daniel-maigler-on-mental-health-emotional-support-animals-and-authenticity/",
+   "img": "https://jay0997.github.io/ta-player/img/more/danielmaigler.jpg"
+  },
+  {
+   "tag": "IMMIGRANT EXPERIENCE",
+   "title": "The Immigrant Experience: Identity, Belonging & Writing with Krishnni Khanna",
+   "url": "https://www.thetragedyacademy.com/navigating-the-immigrant-experience-a-conversation-with-krishnni-khanna/",
+   "img": "https://jay0997.github.io/ta-player/img/more/krishnni.jpg"
+  },
+  {
+   "tag": "MUSIC",
+   "title": "Finding Words Through Music: Songwriting, Youth & Self-Expression with Emma G",
+   "url": "https://www.thetragedyacademy.com/unraveling-the-healing-power-of-music-with-emma-g/",
+   "img": "https://jay0997.github.io/ta-player/img/more/withemmag.jpg"
+  }
  ]
 }
